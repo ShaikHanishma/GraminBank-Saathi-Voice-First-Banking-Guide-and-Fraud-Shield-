@@ -1,0 +1,182 @@
+{
+  "_verify_comment": "verify before release: Verify RBI KYC Master Direction updates for OVD rules and Video KYC.",
+  "services": [
+    {
+      "id": "savings_account",
+      "name": {
+        "en": "New Savings Account",
+        "te": "కొత్త సేవింగ్స్ ఖాతా",
+        "hi": "नया बचत खाता"
+      },
+      "summary": {
+        "en": "Basic documents needed to open a regular or PMJDY zero-balance savings account safely at a bank branch or Bank Mitra.",
+        "te": "బ్యాంకు శాఖలో లేదా బ్యాంక్ మిత్ర వద్ద సాధారణ లేదా PMJDY జీరో-బ్యాలెన్స్ ఖాతా తెరవడానికి అవసరమైన పత్రాలు.",
+        "hi": "बैंक शाखा या बैंक मित्र के पास सामान्य या पीएमजेडीवाई जीरो-बैलेंस बचत खाता खोलने के लिए जरूरी दस्तावेज़।"
+      },
+      "items": [
+        {
+          "id": "sa_id",
+          "required": true,
+          "label": {
+            "en": "One Officially Valid Document (OVD): Aadhaar (voluntary/DBT), Voter ID, Driving Licence, Passport, or NREGA Job Card",
+            "te": "ఒక అధికారిక గుర్తింపు పత్రం (OVD): ఆధార్, ఓటర్ ఐడి, డ్రైవింగ్ లైసెన్స్, పాస్‌పోర్ట్ లేదా NREGA జాబ్ కార్డ్",
+            "hi": "एक आधिकारिक वैध दस्तावेज़ (OVD): आधार, वोटर आईडी, ड्राइविंग लाइसेंस, पासपोर्ट या नरेगा जॉब कार्ड"
+          }
+        },
+        {
+          "id": "sa_addr",
+          "required": true,
+          "label": {
+            "en": "Current Address Proof (if different from OVD address: recent utility bill <= 2 months or municipal tax receipt)",
+            "te": "ప్రస్తుత చిరునామా రుజువు (OVD లో ఉన్న చిరునామా వేరైతే: ఇటీవలి విద్యుత్/నీటి బిల్లు)",
+            "hi": "वर्तमान पता प्रमाण (यदि OVD से अलग हो: 2 माह तक का बिजली/पानी बिल)"
+          }
+        },
+        {
+          "id": "sa_pan",
+          "required": false,
+          "label": {
+            "en": "PAN Card (or Form 60 declaration if you do not have a PAN)",
+            "te": "పాన్ కార్డు (లేదా పాన్ లేకపోతే ఫారం 60 డిక్లరేషన్)",
+            "hi": "पैन कार्ड (या पैन न होने पर फॉर्म 60 घोषणा पत्र)"
+          }
+        },
+        {
+          "id": "sa_photo",
+          "required": true,
+          "label": {
+            "en": "2 recent passport-size photographs",
+            "te": "2 ఇటీవలి పాస్‌పోర్ట్ సైజు ఫోటోలు",
+            "hi": "2 हाल ही के पासपोर्ट साइज फोटो"
+          }
+        },
+        {
+          "id": "sa_nominee",
+          "required": false,
+          "label": {
+            "en": "Nominee details (Name, age, relationship) — strongly recommended for family safety",
+            "te": "నామినీ వివరాలు (పేరు, వయస్సు, బంధుత్వం) — కుటుంబ భద్రతకు ఎంతో ముఖ్యం",
+            "hi": "नॉमिनी का विवरण (नाम, आयु, संबंध) — परिवार की सुरक्षा के लिए बेहद जरूरी"
+          }
+        }
+      ],
+      "safety_note": {
+        "en": "This app does not upload or store your Aadhaar/PAN. Carry copies only to your bank branch and never share OTPs with agents.",
+        "te": "ఈ యాప్ మీ ఆధార్/పాన్ నిల్వ చేయదు. పత్రాల కాపీలను బ్యాంకు శాఖకు మాత్రమే తీసుకెళ్లండి.",
+        "hi": "यह ऐप आपका आधार/पैन स्टोर नहीं करता। दस्तावेज़ केवल बैंक शाखा में ले जाएं और कभी ओटीपी साझा न करें।"
+      }
+    },
+    {
+      "id": "loan",
+      "name": {
+        "en": "Bank Loan (KCC / MUDRA / Micro Loan)",
+        "te": "బ్యాంక్ రుణం (KCC / ముద్రా / చిన్న రుణం)",
+        "hi": "बैंक ऋण (KCC / मुद्रा / सूक्ष्म ऋण)"
+      },
+      "summary": {
+        "en": "Checklist for agricultural, micro-business, or SHG bank loans. Never pay upfront 'processing cash' to strangers on phone.",
+        "te": "వ్యవసాయ, చిన్న వ్యాపార లేదా SHG బ్యాంకు రుణాల కోసం పత్రాల జాబితా. ఫోన్‌లో ఎవరికీ ముందుగా రుసుము చెల్లించకండి.",
+        "hi": "कृषि, छोटे व्यवसाय या एसएचजी बैंक ऋण के लिए जरूरी दस्तावेज़। फोन पर कभी किसी को अग्रिम शुल्क न दें।"
+      },
+      "items": [
+        {
+          "id": "ln_kyc",
+          "required": true,
+          "label": {
+            "en": "Identity & Address KYC (Aadhaar / Voter ID / Passport) + PAN / Form 60",
+            "te": "గుర్తింపు & చిరునామా KYC + పాన్ లేదా ఫారం 60",
+            "hi": "पहचान और पता केवाईसी + पैन या फॉर्म 60"
+          }
+        },
+        {
+          "id": "ln_photo",
+          "required": true,
+          "label": {
+            "en": "2 passport-size photos of applicant (and co-applicant if applicable)",
+            "te": "దరఖాస్తుదారుని 2 పాస్‌పోర్ట్ ఫోటోలు",
+            "hi": "आवेदक के 2 पासपोर्ट साइज फोटो"
+          }
+        },
+        {
+          "id": "ln_passbook",
+          "required": true,
+          "label": {
+            "en": "Bank passbook / last 6 months statement showing savings & transactions",
+            "te": "బ్యాంక్ పాస్‌బుక్ / గత 6 నెలల స్టేట్‌మెంట్",
+            "hi": "बैंक पासबुक / पिछले 6 महीनों का स्टेटमेंट"
+          }
+        },
+        {
+          "id": "ln_purpose",
+          "required": true,
+          "label": {
+            "en": "Purpose proof: Land record/tenancy proof for KCC OR Business plan/equipment quotation for MUDRA",
+            "te": "రుణ ఉద్దేశ్య పత్రం: KCC కోసం భూమి/కౌలు రికార్డు లేదా ముద్రా కోసం వ్యాపార కొటేషన్",
+            "hi": "ऋण उद्देश्य प्रमाण: केसीसी के लिए भूमि/बटाई रिकॉर्ड या मुद्रा के लिए व्यवसाय कोटेशन"
+          }
+        },
+        {
+          "id": "ln_no_dues",
+          "required": false,
+          "label": {
+            "en": "Existing loan repayment history or SHG resolution (if applying as group)",
+            "te": "పాత రుణాల చెల్లింపు వివరాలు లేదా SHG తీర్మాన పత్రం",
+            "hi": "मौजूदा ऋण चुकौती विवरण या एसएचजी प्रस्ताव की प्रति"
+          }
+        }
+      ],
+      "safety_note": {
+        "en": "Real bank loans are sanctioned at branches or official portals like JanSamarth — ignore WhatsApp/APK '2-minute loan' ads.",
+        "te": "అసలైన బ్యాంకు రుణాలు బ్యాంకు శాఖలు లేదా జన్‌సమర్థ్ ద్వారానే అందుతాయి — 2 నిమిషాల లోన్ యాప్‌లను నమ్మకండి.",
+        "hi": "असली बैंक लोन शाखाओं या जनसमर्थ जैसे आधिकारिक पोर्टल से ही मिलते हैं — फर्जी लोन ऐप्स से बचें।"
+      }
+    },
+    {
+      "id": "kyc_update",
+      "name": {
+        "en": "KYC Update / Re-KYC",
+        "te": "KYC అప్‌డేట్ / రీ-KYC",
+        "hi": "केवाईसी अपडेट / री-केवाईसी"
+      },
+      "summary": {
+        "en": "Banks periodically require Re-KYC to keep your account active. Re-KYC NEVER happens by clicking an SMS link or sharing OTP!",
+        "te": "ఖాతా యాక్టివ్‌గా ఉండటానికి బ్యాంకులు రీ-KYC అడుగుతాయి. కానీ SMS లింక్ నొక్కడం లేదా OTP చెప్పడం ద్వారా KYC ఎప్పటికీ జరగదు!",
+        "hi": "खाता सक्रिय रखने के लिए बैंक समय-समय पर री-केवाईसी मांगते हैं। लेकिन एसएमएस लिंक या ओटीपी से कभी केवाईसी नहीं होता!"
+      },
+      "items": [
+        {
+          "id": "kyc_self_decl",
+          "required": true,
+          "label": {
+            "en": "If NO change in address: Simple signed self-declaration (can be given at branch, BC point, or registered email/ATM/app)",
+            "te": "చిరునామా మారకపోతే: సంతకం చేసిన సాధారణ స్వీయ-ధృవీకరణ పత్రం",
+            "hi": "यदि पता नहीं बदला है: केवल हस्ताक्षरित स्व-घोषणा पत्र"
+          }
+        },
+        {
+          "id": "kyc_ovd",
+          "required": true,
+          "label": {
+            "en": "Copy of valid OVD (Aadhaar, Voter ID, Passport, Driving Licence, or NREGA Job Card) if address/details changed",
+            "te": "చిరునామా/వివరాలు మారితే: అధికారిక గుర్తింపు/చిరునామా పత్రం (OVD) కాపీ",
+            "hi": "पता/विवरण बदलने पर: वैध OVD दस्तावेज़ की प्रति"
+          }
+        },
+        {
+          "id": "kyc_passbook",
+          "required": false,
+          "label": {
+            "en": "Bank passbook & updated mobile number (only at branch/authorized BC, never over phone calls)",
+            "te": "బ్యాంక్ పాస్‌బుక్ మరియు ఫోన్ నంబర్ (కేవలం బ్యాంకులో మాత్రమే ఇవ్వండి, ఫోన్ కాల్స్‌లో కాదు)",
+            "hi": "बैंक पासबुक और मोबाइल नंबर (केवल शाखा में दें, फोन कॉल पर कभी नहीं)"
+          }
+        }
+      ],
+      "safety_note": {
+        "en": "WARNING: 'Your KYC is blocked, click link or call this number' is the #1 banking scam in India. Always visit your branch or official bank app.",
+        "te": "హెచ్చరిక: 'మీ KYC బ్లాక్ అయింది, ఈ లింక్ నొక్కండి' అనేది అతిపెద్ద మోసం. ఎల్లప్పుడూ నేరుగా బ్యాంకుకు వెళ్లండి.",
+        "hi": "चेतावनी: 'आपका केवाईसी बंद होने वाला है, लिंक पर क्लिक करें' भारत का सबसे आम बैंक फ्रॉड है। हमेशा अपनी शाखा जाएं।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "_verify_comment": "verify before release: Verify all scheme limits, interest rates, age brackets, and premiums against the latest Government of India / RBI / DFS circulars.",
+  "schemes": [
+    {
+      "id": "pmjdy",
+      "category": "bank_account",
+      "name": {
+        "en": "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+        "te": "ప్రధాన మంత్రి జన్ ధన్ యోజన (PMJDY)",
+        "hi": "प्रधानमंत्री जन धन योजना (PMJDY)"
+      },
+      "purpose": {
+        "en": "Zero-balance basic savings bank deposit account with RuPay debit card, accidental insurance cover, and direct benefit transfer (DBT) support.",
+        "te": "జీరో-బ్యాలెన్స్ ప్రాథమిక పొదుపు బ్యాంకు ఖాతా, రూపే డెబిట్ కార్డ్, ప్రమాద బీమా రక్షణ మరియు ప్రభుత్వ నగదు బదిలీ (DBT) సౌకర్యం.",
+        "hi": "जीरो-बैलेंस बेसिक बचत बैंक खाता, रूपे डेबिट कार्ड, दुर्घटना बीमा कवर और सरकारी लाभ (DBT) सीधे खाते में पाने की सुविधा।"
+      },
+      "eligibility": {
+        "en": "Any Indian resident aged 10 years and above who does not have a basic savings account (minors aged 10+ can open independently or with guardian).",
+        "te": "10 సంవత్సరాలు మరియు అంతకంటే ఎక్కువ వయస్సు గల భారతీయ పౌరులు ఎవరైనా ప్రాథమిక బ్యాంకు ఖాతా లేనివారు.",
+        "hi": "10 वर्ष या उससे अधिक आयु का कोई भी भारतीय नागरिक जिसके पास बेसिक बचत खाता नहीं है।"
+      },
+      "rules": {
+        "min_age": 10,
+        "max_age": 100,
+        "occupations": ["all", "farmer", "labourer", "homemaker", "student", "small_business", "artisan", "salaried"],
+        "income_ranges": ["below_1l", "1l_to_3l", "3l_to_5l", "above_5l"],
+        "farmer_boost": 1,
+        "woman_boost": 2
+      },
+      "documents": {
+        "en": ["Aadhaar card or any Officially Valid Document (Voter ID, Driving Licence, NREGA Job Card, Passport)", "2 passport-size photographs", "Small Account option available with self-attested photo if OVD is not immediately ready (valid 12 months, extendable)"],
+        "te": ["ఆధార్ కార్డు లేదా ఏదైనా అధికారిక గుర్తింపు పత్రం (ఓటర్ ఐడి, డ్రైవింగ్ లైసెన్స్, NREGA జాబ్ కార్డ్, పాస్‌పోర్ట్)", "2 పాస్‌పోర్ట్ సైజు ఫోటోలు", "పత్రాలు లేని పక్షంలో స్వీయ సంతకం చేసిన ఫోటోతో స్మాల్ అకౌంట్ సౌకర్యం"],
+        "hi": ["आधार कार्ड या कोई आधिकारिक पहचान पत्र (वोटर आईडी, ड्राइविंग लाइसेंस, नरेगा जॉब कार्ड, पासपोर्ट)", "2 पासपोर्ट साइज फोटो", "दस्तावेज़ न होने पर स्व-हस्ताक्षरित फोटो के साथ स्मॉल अकाउंट विकल्प"]
+      },
+      "how_to_apply": {
+        "en": "Visit your nearest bank branch or authorized Bank Mitra (Business Correspondent) kiosk with KYC documents and fill out the PMJDY account opening form.",
+        "te": "సమీపంలోని బ్యాంకు శాఖ లేదా బ్యాంక్ మిత్ర (BC) కేంద్రాన్ని సంప్రదించి KYC పత్రాలతో PMJDY దరఖాస్తు ఫారం పూరించండి.",
+        "hi": "नज़दीकी बैंक शाखा या बैंक मित्र (बीसी) केंद्र पर केवाईसी दस्तावेज़ों के साथ जाएं और पीएमजेडीवाई खाता फॉर्म भरें।"
+      },
+      "official_url": "https://pmjdy.gov.in",
+      "verify_note": "Verify latest terms, overdraft limits (up to Rs 10,000 subject to bank rules), and accident cover rules on the official website.",
+      "_verify_comment": "VERIFY: Check current RuPay accidental cover (Rs 2 lakh) and overdraft limit on pmjdy.gov.in before release."
+    },
+    {
+      "id": "pmjjby",
+      "category": "life_insurance",
+      "name": {
+        "en": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+        "te": "ప్రధాన మంత్రి జీవన్ జ్యోతి బీమా యోజన (PMJJBY)",
+        "hi": "प्रधानमंत्री जीवन ज्योति बीमा योजना (PMJJBY)"
+      },
+      "purpose": {
+        "en": "Low-cost one-year renewable term life insurance providing Rs 2 lakh cover on death due to any reason.",
+        "te": "ఏ కారణంతోనైనా మరణం సంభవించినప్పుడు రూ. 2 లక్షల జీవిత బీమా రక్షణ ఇచ్చే తక్కువ ఖర్చు వార్షిక బీమా పథకం.",
+        "hi": "किसी भी कारण से मृत्यु होने पर 2 लाख रुपये का जीवन बीमा कवर देने वाली कम प्रीमियम की वार्षिक बीमा योजना।"
+      },
+      "eligibility": {
+        "en": "Individuals aged 18 to 50 years having an active savings bank or post office account with auto-debit consent.",
+        "te": "ఆటో-డెబిట్ సమ్మతితో సేవింగ్స్ బ్యాంక్ లేదా పోస్టాఫీస్ ఖాతా ఉన్న 18 నుండి 50 సంవత్సరాల మధ్య వయస్సు గల వ్యక్తులు.",
+        "hi": "18 से 50 वर्ष की आयु के व्यक्ति जिनके पास ऑटो-डेबिट सहमति के साथ बचत बैंक या डाकघर खाता है।"
+      },
+      "rules": {
+        "min_age": 18,
+        "max_age": 50,
+        "occupations": ["all", "farmer", "labourer", "homemaker", "small_business", "artisan", "salaried"],
+        "income_ranges": ["below_1l", "1l_to_3l", "3l_to_5l", "above_5l"],
+        "farmer_boost": 1,
+        "woman_boost": 1
+      },
+      "documents": {
+        "en": ["Active Savings Bank / Post Office Account", "Aadhaar linked for KYC & auto-debit consent form", "Nominee details (Name, relationship, age)"],
+        "te": ["యాక్టివ్ సేవింగ్స్ బ్యాంక్ / పోస్ట్ ఆఫీస్ ఖాతా", "KYC కోసం ఆధార్ మరియు ఆటో-డెబిట్ సమ్మతి ఫారం", "నామినీ వివరాలు"],
+        "hi": ["सक्रिय बचत बैंक / डाकघर खाता", "केवाईसी के लिए आधार और ऑटो-डेबिट सहमति फॉर्म", "नॉमिनी का विवरण"]
+      },
+      "how_to_apply": {
+        "en": "Enroll through your bank branch, Bank Mitra, or official net-banking/mobile banking app by submitting the auto-debit consent form (annual premium approx Rs 436; verify current rate).",
+        "te": "మీ బ్యాంకు శాఖ, బ్యాంక్ మిత్ర లేదా అధికారిక బ్యాంక్ యాప్ ద్వారా ఆటో-డెబిట్ సమ్మతి ఫారం సమర్పించి చేరవచ్చు.",
+        "hi": "अपनी बैंक शाखा, बैंक मित्र या आधिकारिक बैंक ऐप के माध्यम से ऑटो-डेबिट सहमति फॉर्म जमा करके नामांकन करें।"
+      },
+      "official_url": "https://jansuraksha.gov.in",
+      "verify_note": "Verify latest terms and current annual premium (approx Rs 436) on the official website.",
+      "_verify_comment": "VERIFY: Annual premium (Rs 436) and pro-rata quarter slabs on jansuraksha.gov.in."
+    },
+    {
+      "id": "pmsby",
+      "category": "accident_insurance",
+      "name": {
+        "en": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+        "te": "ప్రధాన మంత్రి సురక్షా బీమా యోజన (PMSBY)",
+        "hi": "प्रधानमंत्री सुरक्षा बीमा योजना (PMSBY)"
+      },
+      "purpose": {
+        "en": "Affordable accidental death and disability insurance offering up to Rs 2 lakh cover for accidental death or full disability (Rs 1 lakh for partial disability).",
+        "te": "ప్రమాదవశాత్తు మరణం లేదా శాశ్వత పూర్తి అంగవైకల్యానికి రూ. 2 లక్షలు (పాక్షిక అంగవైకల్యానికి రూ. 1 లక్ష) ఇచ్చే తక్కువ ఖర్చు ప్రమాద బీమా.",
+        "hi": "दुर्घटना में मृत्यु या पूर्ण स्थायी विकलांगता पर 2 लाख रुपये (आंशिक विकलांगता पर 1 लाख) का किफायती दुर्घटना बीमा।"
+      },
+      "eligibility": {
+        "en": "People aged 18 to 70 years with an active savings bank or post office account and auto-debit consent.",
+        "te": "యాక్టివ్ సేవింగ్స్ ఖాతా మరియు ఆటో-డెబిట్ సమ్మతి ఉన్న 18 నుండి 70 సంవత్సరాల మధ్య వయస్సు గలవారు.",
+        "hi": "18 से 70 वर्ष की आयु के लोग जिनके पास सक्रिय बचत खाता और ऑटो-डेबिट सहमति है।"
+      },
+      "rules": {
+        "min_age": 18,
+        "max_age": 70,
+        "occupations": ["all", "farmer", "labourer", "homemaker", "small_business", "artisan", "salaried"],
+        "income_ranges": ["below_1l", "1l_to_3l", "3l_to_5l", "above_5l"],
+        "farmer_boost": 2,
+        "woman_boost": 1
+      },
+      "documents": {
+        "en": ["Active Savings Bank / Post Office Account", "Aadhaar/KYC record at bank", "Signed PMSBY consent-cum-declaration form with nominee details"],
+        "te": ["యాక్టివ్ సేవింగ్స్ బ్యాంక్ ఖాతా", "బ్యాంకులో KYC/ఆధార్ వివరాలు", "నామినీ వివరాలతో PMSBY సమ్మతి ఫారం"],
+        "hi": ["सक्रिय बचत बैंक खाता", "बैंक में केवाईसी/आधार रिकॉर्ड", "नॉमिनी विवरण के साथ पीएमएसबीवाई सहमति फॉर्म"]
+      },
+      "how_to_apply": {
+        "en": "Apply at your bank branch, Bank Mitra, or official bank app. Annual premium is very low (approx Rs 20; verify current amount).",
+        "te": "బ్యాంకు శాఖ, బ్యాంక్ మిత్ర లేదా అధికారిక బ్యాంక్ యాప్ ద్వారా దరఖాస్తు చేయండి (వార్షిక ప్రీమియం సుమారు రూ. 20; ధృవీకరించండి).",
+        "hi": "अपनी बैंक शाखा, बैंक मित्र या आधिकारिक बैंक ऐप से आवेदन करें (वार्षिक प्रीमियम लगभग 20 रुपये; आधिकारिक साइट से जांचें)।"
+      },
+      "official_url": "https://jansuraksha.gov.in",
+      "verify_note": "Verify latest terms and current annual premium (approx Rs 20) on the official website.",
+      "_verify_comment": "VERIFY: Check current annual premium (Rs 20) and claim deadline on jansuraksha.gov.in."
+    },
+    {
+      "id": "apy",
+      "category": "pension",
+      "name": {
+        "en": "Atal Pension Yojana (APY)",
+        "te": "అటల్ పెన్షన్ యోజన (APY)",
+        "hi": "अटल पेंशन योजना (APY)"
+      },
+      "purpose": {
+        "en": "Guaranteed monthly pension of Rs 1,000 to Rs 5,000 after age 60 for unorganized sector workers, based on contribution and joining age.",
+        "te": "అసంఘటిత రంగ కార్మికులకు 60 సంవత్సరాల తర్వాత నెలవారీ రూ. 1,000 నుండి రూ. 5,000 వరకు హామీ పెన్షన్ అందించే పథకం.",
+        "hi": "असंगठित क्षेत्र के कामगारों को 60 वर्ष की आयु के बाद 1,000 से 5,000 रुपये मासिक गारंटीड पेंशन देने वाली योजना।"
+      },
+      "eligibility": {
+        "en": "Indian citizens aged 18 to 40 years with a savings bank/post office account. Non-income-taxpayers (verify current PFRDA tax-payer exclusion rule).",
+        "te": "సేవింగ్స్ ఖాతా ఉన్న 18 నుండి 40 సంవత్సరాల వయస్సు గల భారతీయ పౌరులు (ఆదాయపు పన్ను చెల్లింపుదారుల నియమం తనిఖీ చేయండి).",
+        "hi": "18 से 40 वर्ष के भारतीय नागरिक जिनके पास बचत खाता है (आयकर दाता नियम की आधिकारिक साइट पर जांच करें)।"
+      },
+      "rules": {
+        "min_age": 18,
+        "max_age": 40,
+        "occupations": ["all", "farmer", "labourer", "homemaker", "small_business", "artisan"],
+        "income_ranges": ["below_1l", "1l_to_3l", "3l_to_5l"],
+        "farmer_boost": 1,
+        "woman_boost": 1
+      },
+      "documents": {
+        "en": ["Savings bank or post office account", "Aadhaar and active mobile number for contribution alerts", "APY registration & auto-debit form with spouse/nominee details"],
+        "te": ["సేవింగ్స్ బ్యాంక్ లేదా పోస్ట్ ఆఫీస్ ఖాతా", "ఆధార్ మరియు మొబైల్ నంబర్", "జీవిత భాగస్వామి/నామినీ వివరాలతో APY నమోదు ఫారం"],
+        "hi": ["बचत बैंक या डाकघर खाता", "आधार और सक्रिय मोबाइल नंबर", "जीवनसाथी/नॉमिनी विवरण के साथ एपीवाई पंजीकरण फॉर्म"]
+      },
+      "how_to_apply": {
+        "en": "Enroll at your bank branch, Bank Mitra, or official net banking portal and pick a target pension slab (Rs 1,000 to Rs 5,000).",
+        "te": "బ్యాంకు శాఖ లేదా అధికారిక బ్యాంక్ పోర్టల్ ద్వారా APY లో చేరి మీ పెన్షన్ మొత్తాన్ని ఎంచుకోండి.",
+        "hi": "अपनी बैंक शाखा या आधिकारिक नेट बैंकिंग से जुड़ें और अपनी मासिक पेंशन राशि चुनें।"
+      },
+      "official_url": "https://www.npscra.nsdl.co.in/scheme-details.php",
+      "verify_note": "Verify latest terms, contribution chart, and income-tax payer eligibility rules on the official PFRDA/NPS website.",
+      "_verify_comment": "VERIFY: Check PFRDA circular on income-tax payer eligibility and updated APY contribution tables."
+    },
+    {
+      "id": "mudra_shishu",
+      "category": "business_loan",
+      "name": {
+        "en": "Pradhan Mantri MUDRA Yojana (PMMY) — Shishu",
+        "te": "ప్రధాన మంత్రి ముద్రా యోజన — శిశు (రూ. 50,000 వరకు)",
+        "hi": "प्रधानमंत्री मुद्रा योजना — शिशु (50,000 रुपये तक)"
+      },
+      "purpose": {
+        "en": "Collateral-free micro-enterprise loans up to Rs 50,000 for starting or running small non-farm businesses, shops, tailoring, dairy, or artisan trades.",
+        "te": "చిన్న వ్యాపారాలు, దుకాణాలు, టైలరింగ్, డైరీ లేదా చేతివృత్తుల కోసం రూ. 50,000 వరకు పూచీకత్తు లేని రుణం.",
+        "hi": "छोटे गैर-कृषि व्यवसाय, दुकान, सिलाई, डेयरी या कारीगरी शुरू करने के लिए 50,000 रुपये तक का बिना गारंटी ऋण।"
+      },
+      "eligibility": {
+        "en": "Any adult Indian citizen (18+) with a viable non-farm micro-enterprise or income-generating small business plan and clean credit history.",
+        "te": "చిన్న వ్యాపార ప్రణాళిక కలిగి ఉన్న 18+ భారతీయ పౌరులు.",
+        "hi": "18 वर्ष से अधिक आयु का कोई भी भारतीय नागरिक जिसके पास छोटे गैर-कृषि व्यवसाय की योजना हो।"
+      },
+      "rules": {
+        "min_age": 18,
+        "max_age": 65,
+        "occupations": ["small_business", "artisan", "homemaker", "all"],
+        "income_ranges": ["below_1l", "1l_to_3l", "3l_to_5l"],
+        "farmer_boost": 0,
+        "woman_boost": 3
+      },
+      "documents": {
+        "en": ["Identity & Address Proof (Aadhaar, Voter ID)", "Passport-size photos", "Simple business plan / quotation for equipment or stock", "Address proof of business place / local license if applicable"],
+        "te": ["గుర్తింపు మరియు చిరునామా పత్రాలు", "పాస్‌పోర్ట్ ఫోటోలు", "వ్యాపార ప్రణాళిక / పరికరాల కొటేషన్", "వ్యాపార స్థల వివరాలు"],
+        "hi": ["पहचान और पता प्रमाण", "पासपोर्ट फोटो", "व्यवसाय योजना / सामान या मशीन का कोटेशन", "व्यवसाय स्थान का प्रमाण"]
+      },
+      "how_to_apply": {
+        "en": "Apply directly at any public/private/RRB/small finance bank branch or via the official JanSamarth / Udyamimitra portal. Never pay middlemen.",
+        "te": "ఏదైనా బ్యాంకు శాఖలో లేదా అధికారిక జన్‌సమర్థ్ పోర్టల్ ద్వారా నేరుగా దరఖాస్తు చేయండి. మధ్యవర్తులకు డబ్బు చెల్లించవద్దు.",
+        "hi": "किसी भी बैंक शाखा या आधिकारिक जनसमर्थ पोर्टल से सीधे आवेदन करें। दलालों को पैसे न दें।"
+      },
+      "official_url": "https://www.mudra.org.in",
+      "verify_note": "Verify latest terms, interest rates, and JanSamarth portal instructions on the official website.",
+      "_verify_comment": "VERIFY: Check mudra.org.in and jansamarth.in for current PMMY guidelines."
+    },
+    {
+      "id": "mudra_kishor",
+      "category": "business_loan",
+      "name": {
+        "en": "Pradhan Mantri MUDRA Yojana (PMMY) — Kishor",
+        "te": "ప్రధాన మంత్రి ముద్రా యోజన — కిశోర్ (రూ. 50,001 - రూ. 5 లక్షలు)",
+        "hi": "प्रधानमंत्री मुद्रा योजना — किशोर (50,001 से 5 लाख रुपये)"
+      },
+      "purpose": {
+        "en": "Collateral-free business expansion loans above Rs 50,000 and up to Rs 5 lakh for existing micro-enterprises needing machinery, stock, or working capital.",
+        "te": "ఇప్పటికే ఉన్న చిన్న వ్యాపారాలను విస్తరించడానికి రూ. 50,001 నుండి రూ. 5 లక్షల వరకు రుణం.",
+        "hi": "पहले से चल रहे छोटे व्यवसायों के विस्तार, मशीन या कार्यशील पूंजी के लिए 50,001 से 5 लाख रुपये तक का ऋण।"
+      },
+      "eligibility": {
+        "en": "Existing small business owners, artisans, and women entrepreneurs aged 18+ seeking expansion capital without third-party collateral.",
+        "te": "వ్యాపార విస్తరణ కోసం చూస్తున్న 18+ చిన్న వ్యాపారులు మరియు మహిళా పారిశ్రామికవేత్తలు.",
+        "hi": "18 वर्ष से अधिक आयु के मौजूदा छोटे व्यापारी, कारीगर और महिला उद्यमी।"
+      },
+      "rules": {
+        "min_age": 18,
+        "max_age": 65,
+        "occupations": ["small_business", "artisan", "homemaker", "all"],
+        "income_ranges": ["1l_to_3l", "3l_to_5l", "above_5l"],
+        "farmer_boost": 0,
+        "woman_boost": 3
+      },
+      "documents": {
+        "en": ["KYC documents (ID + Address + PAN)", "Last 6 months bank statement", "Proof of existing business (Udyam registration / shop license / bills)", "Quotation for machinery or stock expansion"],
+        "te": ["KYC పత్రాలు మరియు పాన్", "గత 6 నెలల బ్యాంక్ స్టేట్‌మెంట్", "ప్రస్తుత వ్యాపార రుజువు (ఉద్యమ్ రిజిస్ట్రేషన్ మొదలైనవి)", "పరికరాలు/సరుకు కొటేషన్"],
+        "hi": ["केवाईसी दस्तावेज़ और पैन", "पिछले 6 महीने का बैंक स्टेटमेंट", "मौजूदा व्यवसाय का प्रमाण (उद्यम पंजीकरण आदि)", "मशीन या स्टॉक का कोटेशन"]
+      },
+      "how_to_apply": {
+        "en": "Submit application with your business cash-flow summary at your bank branch or through official JanSamarth portal.",
+        "te": "వ్యాపార వివరాలతో మీ బ్యాంకు శాఖ లేదా అధికారిక జన్‌సమర్థ్ పోర్టల్ ద్వారా దరఖాస్తు చేయండి.",
+        "hi": "व्यवसाय विवरण के साथ बैंक शाखा या आधिकारिक जनसमर्थ पोर्टल पर आवेदन करें।"
+      },
+      "official_url": "https://www.mudra.org.in",
+      "verify_note": "Verify latest terms and documentation rules on the official website.",
+      "_verify_comment": "VERIFY: Check mudra.org.in for current Kishor loan processing norms."
+    },
+    {
+      "id": "mudra_tarun",
+      "category": "business_loan",
+      "name": {
+        "en": "Pradhan Mantri MUDRA Yojana (PMMY) — Tarun",
+        "te": "ప్రధాన మంత్రి ముద్రా యోజన — తరుణ్ (రూ. 5 లక్షలు - రూ. 10 లక్షలు+)",
+        "hi": "प्रधानमंत्री मुद्रा योजना — तरुण (5 लाख से 10 लाख+ रुपये)"
+      },
+      "purpose": {
+        "en": "Growth-stage business loans from Rs 5 lakh up to Rs 10 lakh (with recent Tarun Plus extension up to Rs 20 lakh for repeat borrowers; verify latest limits) for established micro/small businesses.",
+        "te": "స్థాపిత చిన్న వ్యాపారాల వృద్ధి కోసం రూ. 5 లక్షల నుండి రూ. 10 లక్షల వరకు (కొత్త నియమాల ప్రకారం అర్హులకు మరింత ఎక్కువ; తనిఖీ చేయండి) వ్యాపార రుణం.",
+        "hi": "स्थापित छोटे व्यवसायों की वृद्धि के लिए 5 लाख से 10 लाख रुपये तक (पात्र पुराने उधारकर्ताओं के लिए तरुण प्लस सीमा आधिकारिक साइट पर जांचें) का ऋण।"
+      },
+      "eligibility": {
+        "en": "Established small business owners aged 21+ with solid sales records, Udyam registration, and good repayment track record.",
+        "te": "మంచి అమ్మకాల రికార్డు మరియు తిరిగి చెల్లింపు చరిత్ర ఉన్న 21+ స్థాపిత వ్యాపారులు.",
+        "hi": "अच्छे बिक्री रिकॉर्ड और चुकौती इतिहास वाले 21+ स्थापित छोटे व्यवसाय मालिक।"
+      },
+      "rules": {
+        "min_age": 21,
+        "max_age": 65,
+        "occupations": ["small_business", "artisan"],
+        "income_ranges": ["3l_to_5l", "above_5l"],
+        "farmer_boost": 0,
+        "woman_boost": 2
+      },
+      "documents": {
+        "en": ["KYC documents & PAN", "Udyam Registration & business financials (2 years ITR / cash flow)", "Last 12 months bank statement", "Project report and quotations"],
+        "te": ["KYC మరియు పాన్", "ఉద్యమ్ రిజిస్ట్రేషన్ మరియు వ్యాపార ఆర్థిక వివరాలు", "గత 12 నెలల బ్యాంక్ స్టేట్‌మెంట్", "ప్రాజెక్ట్ రిపోర్ట్"],
+        "hi": ["केवाईसी और पैन", "उद्यम पंजीकरण और वित्तीय विवरण", "पिछले 12 महीने का बैंक स्टेटमेंट", "प्रोजेक्ट रिपोर्ट और कोटेशन"]
+      },
+      "how_to_apply": {
+        "en": "Apply at your bank's MSME desk or via official JanSamarth portal with project financials.",
+        "te": "బ్యాంక్ MSME విభాగంలో లేదా అధికారిక జన్‌సమర్థ్ పోర్టల్ ద్వారా దరఖాస్తు చేయండి.",
+        "hi": "बैंक के एमएसएमई डेस्क या आधिकारिक जनसमर्थ पोर्टल से आवेदन करें।"
+      },
+      "official_url": "https://www.mudra.org.in",
+      "verify_note": "Verify latest terms including Tarun / Tarun Plus upper limits on the official website.",
+      "_verify_comment": "VERIFY: Budget/DFS updates on Tarun and Tarun Plus (up to Rs 20 lakh for repeat borrowers) on mudra.org.in."
+    },
+    {
+      "id": "kcc",
+      "category": "agriculture",
+      "name": {
+        "en": "Kisan Credit Card (KCC)",
+        "te": "కిసాన్ క్రెడిట్ కార్డ్ (KCC)",
+        "hi": "किसान क्रेडिट कार्ड (KCC)"
+      },
+      "purpose": {
+        "en": "Timely, affordable short-term credit for seeds, fertilizers, crop cultivation, post-harvest expenses, dairy, poultry, and fisheries with RuPay KCC card.",
+        "te": "విత్తనాలు, ఎరువులు, పంట సాగు, పశుపోషణ మరియు మత్స్య సాగు కోసం తక్కువ వడ్డీతో సకాలంలో వ్యవసాయ రుణ సౌకర్యం.",
+        "hi": "बीज, खाद, खेती, पशुपालन और मत्स्य पालन के लिए कम ब्याज दर पर समय पर कृषि ऋण सुविधा।"
+      },
+      "eligibility": {
+        "en": "Farmers (owner-cultivators), tenant farmers, oral lessees, sharecroppers, SHGs/JLGs of farmers, and animal husbandry / fisheries farmers.",
+        "te": "రైతులు, కౌలు రైతులు, రైతు స్వయం సహాయక సంఘాలు (SHG/JLG), పాడి మరియు మత్స్య రైతులు.",
+        "hi": "किसान, बटाईदार, पट्टेदार किसान, किसान स्वयं सहायता समूह तथा पशुपालन व मत्स्य किसान।"
+      },
+      "rules": {
+        "min_age": 18,
+        "max_age": 75,
+        "occupations": ["farmer"],
+        "income_ranges": ["below_1l", "1l_to_3l", "3l_to_5l", "above_5l"],
+        "farmer_boost": 5,
+        "woman_boost": 1
+      },
+      "documents": {
+        "en": ["KYC documents (Aadhaar, Voter ID)", "Land ownership / tenancy / cultivation proof (RoR / Pahani / lease certificate)", "Passport-size photographs", "Filled KCC application form"],
+        "te": ["KYC పత్రాలు", "భూమి పట్టా / పాస్‌బుక్ / కౌలు ధృవీకరణ పత్రం", "పాస్‌పోర్ట్ ఫోటోలు", "KCC దరఖాస్తు ఫారం"],
+        "hi": ["केवाईसी दस्तावेज़", "भूमि रिकॉर्ड / खतौनी / बटाई या पट्टा प्रमाण", "पासपोर्ट फोटो", "केसीसी आवेदन फॉर्म"]
+      },
+      "how_to_apply": {
+        "en": "Apply at your nearest Cooperative Bank, Regional Rural Bank, or Public/Private bank branch, or through your village CSC/PM-KISAN KCC camp.",
+        "te": "సమీపంలోని సహకార బ్యాంకు, గ్రామీణ బ్యాంకు లేదా కమర్షియల్ బ్యాంకు శాఖలో లేదా CSC కేంద్రం ద్వారా దరఖాస్తు చేయండి.",
+        "hi": "नज़दीकी सहकारी बैंक, ग्रामीण बैंक, वाणिज्यिक बैंक शाखा या सीएससी केंद्र के माध्यम से आवेदन करें।"
+      },
+      "official_url": "https://www.nabard.org",
+      "verify_note": "Verify latest terms, interest subvention, and collateral-free KCC limits on official bank/RBI/NABARD websites.",
+      "_verify_comment": "VERIFY: Check current RBI collateral-free KCC limit (Rs 1.6L / Rs 2L updates) and interest subvention scheme guidelines."
+    },
+    {
+      "id": "ssy",
+      "category": "girl_child_savings",
+      "name": {
+        "en": "Sukanya Samriddhi Yojana (SSY)",
+        "te": "సుకన్య సమృద్ధి యోజన (SSY)",
+        "hi": "सुकन्या समृद्धि योजना (SSY)"
+      },
+      "purpose": {
+        "en": "Long-term high-interest small savings account for a girl child's higher education and future financial security, backed by Government of India.",
+        "te": "ఆడపిల్లల ఉన్నత చదువులు మరియు భవిష్యత్తు భద్రత కోసం కేంద్ర ప్రభుత్వ మద్దతుతో అధిక వడ్డీ ఇచ్చే దీర్ఘకాలిక పొదుపు ఖాతా.",
+        "hi": "बेटी की उच्च शिक्षा और भविष्य की आर्थिक सुरक्षा के लिए भारत सरकार समर्थित उच्च ब्याज वाली दीर्घकालिक बचत योजना।"
+      },
+      "eligibility": {
+        "en": "Parents or legal guardians of a girl child below 10 years of age (max 2 accounts per family, with exceptions for twins/triplets).",
+        "te": "10 సంవత్సరాల లోపు ఆడపిల్ల తల్లిదండ్రులు లేదా చట్టపరమైన సంరక్షకులు (కుటుంబానికి గరిష్టంగా 2 ఖాతాలు).",
+        "hi": "10 वर्ष से कम आयु की बालिका के माता-पिता या कानूनी अभिभावक (एक परिवार में अधिकतम 2 खाते)।"
+      },
+      "rules": {
+        "min_age": 18,
+        "max_age": 60,
+        "occupations": ["all", "farmer", "labourer", "homemaker", "small_business", "artisan", "salaried"],
+        "income_ranges": ["below_1l", "1l_to_3l", "3l_to_5l", "above_5l"],
+        "farmer_boost": 1,
+        "woman_boost": 3
+      },
+      "documents": {
+        "en": ["Girl child's Birth Certificate", "Parent/Guardian's KYC (ID and Address proof)", "SSY Account Opening Form", "Minimum initial deposit (Rs 250; verify latest minimum/maximum limits)"],
+        "te": ["ఆడపిల్ల జనన ధృవీకరణ పత్రం", "తల్లిదండ్రుల/సంరక్షకుల KYC పత్రాలు", "SSY దరఖాస్తు ఫారం", "కనీస డిపాజిట్ (రూ. 250 నుండి)"],
+        "hi": ["बालिका का जन्म प्रमाण पत्र", "माता-पिता/अभिभावक के केवाईसी दस्तावेज़", "एसएसवाई खाता खोलने का फॉर्म", "न्यूनतम जमा राशि (250 रुपये से शुरू)"]
+      },
+      "how_to_apply": {
+        "en": "Open at any India Post Office or authorized public/private bank branch with the girl child's birth certificate.",
+        "te": "సమీప పోస్టాఫీస్ లేదా అధీకృత బ్యాంకు శాఖలో ఆడపిల్ల జనన ధృవీకరణ పత్రంతో ఖాతా తెరవండి.",
+        "hi": "किसी भी डाकघर या अधिकृत बैंक शाखा में बेटी के जन्म प्रमाण पत्र के साथ खाता खुलवाएं।"
+      },
+      "official_url": "https://www.nsiindia.gov.in",
+      "verify_note": "Verify latest quarterly interest rate and withdrawal rules on the official National Savings Institute / India Post website.",
+      "_verify_comment": "VERIFY: Quarterly Ministry of Finance interest rate notification on nsiindia.gov.in."
+    },
+    {
+      "id": "shg_bank_linkage",
+      "category": "women_collective",
+      "name": {
+        "en": "SHG-Bank Linkage Programme (DAY-NRLM)",
+        "te": "మహిళా స్వయం సహాయక సంఘాల (SHG) బ్యాంక్ లింకేజ్ పథకం",
+        "hi": "स्वयं सहायता समूह (SHG) बैंक लिंकेज कार्यक्रम (DAY-NRLM)"
+      },
+      "purpose": {
+        "en": "Group savings and collateral-free collective bank credit for women's Self-Help Groups (SHGs) to support livelihoods, agriculture, and small enterprises with lower interest rates.",
+        "te": "మహిళా స్వయం సహాయక సంఘాలకు (SHGs) సమూహ పొదుపు, పూచీకత్తు లేని బ్యాంకు రుణాలు మరియు తక్కువ వడ్డీ రాయితీలతో జీవనోపాధి మద్దతు.",
+        "hi": "महिला स्वयं सहायता समूहों (SHG) को समूह बचत और आजीविका व छोटे उद्यमों के लिए कम ब्याज पर बिना गारंटी बैंक ऋण।"
+      },
+      "eligibility": {
+        "en": "Active rural/semi-urban Self-Help Groups (typically 10-20 women members) maintaining regular savings and meeting books (Panchasutra) for 6+ months.",
+        "te": "కనీసం 6 నెలలుగా క్రమమైన పొదుపు మరియు రికార్డులు (పంచసూత్రాలు) నిర్వహిస్తున్న మహిళా స్వయం సహాయక సంఘాలు.",
+        "hi": "कम से कम 6 माह से नियमित बचत और रजिस्टर (पंचसूत्र) रखने वाले सक्रिय महिला स्वयं सहायता समूह।"
+      },
+      "rules": {
+        "min_age": 18,
+        "max_age": 65,
+        "occupations": ["homemaker", "small_business", "farmer", "artisan", "labourer", "all"],
+        "income_ranges": ["below_1l", "1l_to_3l", "3l_to_5l"],
+        "farmer_boost": 2,
+        "woman_boost": 5
+      },
+      "documents": {
+        "en": ["SHG Resolution copy to open account / apply for credit linkage", "KYC of SHG office bearers (President, Secretary, Treasurer)", "SHG attendance, savings, and loan ledger books", "Grading / VO recommendation under NRLM / SRLM"],
+        "te": ["SHG తీర్మాన పత్రం", "సంఘ నాయకుల (అధ్యక్ష, కార్యదర్శి, కోశాధికారి) KYC", "పొదుపు మరియు సమావేశ రికార్డులు", "NRLM/SRLM గ్రేడింగ్ సిఫార్సు"],
+        "hi": ["एसएचजी प्रस्ताव की प्रति", "समूह पदाधिकारियों के केवाईसी दस्तावेज़", "बचत, बैठक और ऋण रजिस्टर", "एनआरएलएम/एसआरएलएम ग्रेडिंग अनुशंसा"]
+      },
+      "how_to_apply": {
+        "en": "Contact your Village Organization (VO), NRLM/SRLM Block Mission office, or nearest rural bank branch with your group's books and resolution.",
+        "te": "మీ గ్రామ సంఘం (VO), వెలుగు/SERP/NRLM కార్యాలయం లేదా సమీప గ్రామీణ బ్యాంకును సంప్రదించండి.",
+        "hi": "अपने ग्राम संगठन (VO), एनआरएलएम ब्लॉक कार्यालय या नज़दीकी ग्रामीण बैंक शाखा से संपर्क करें।"
+      },
+      "official_url": "https://aajeevika.gov.in",
+      "verify_note": "Verify latest terms, collateral-free group loan ceiling, and interest subvention rules on the official DAY-NRLM / RBI website.",
+      "_verify_comment": "VERIFY: Check RBI Master Circular on SHG-Bank Linkage & DAY-NRLM collateral-free limit (Rs 10L/20L norms)."
+    }
+  ]
+}

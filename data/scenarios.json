@@ -1,0 +1,266 @@
+{
+  "golden_rule": {
+    "en": "Golden Rule: No bank, RBI official, or police officer EVER asks for your OTP, ATM PIN, UPI PIN, CVV, or password.",
+    "te": "బంగారు నియమం: ఏ బ్యాంకు, ఆర్‌బిఐ అధికారి లేదా పోలీసు ఎప్పుడూ మీ OTP, ATM PIN, UPI PIN, CVV లేదా పాస్‌వర్డ్ అడగరు.",
+    "hi": "सुनहरा नियम: कोई भी बैंक, RBI अधिकारी या पुलिस कभी आपका OTP, ATM PIN, UPI PIN, CVV या पासवर्ड नहीं मांगती।"
+  },
+  "rehearsal_phrase": {
+    "en": "I will call my bank myself",
+    "te": "నేను నా బ్యాంకుకు నేనే ఫోన్ చేస్తాను",
+    "hi": "मैं खुद अपने बैंक को फोन करूंगा"
+  },
+  "scenarios": [
+    {
+      "id": "scam_01_fake_kyc_call",
+      "topic": "fake_kyc_call",
+      "correct_action": "report",
+      "acceptable_actions": ["report", "ignore"],
+      "title": {
+        "en": "Fake KYC Expiry Phone Call",
+        "te": "నకిలీ KYC గడువు ముగిసిందనే ఫోన్ కాల్",
+        "hi": "फर्जी केवाईसी समाप्ति फोन कॉल"
+      },
+      "prompt": {
+        "en": "A caller claiming to be from your bank says: 'Your bank account will freeze in 2 hours because KYC expired. Tell me your Aadhaar number and the OTP sent to your phone to update it immediately.'",
+        "te": "ఒకరు ఫోన్ చేసి 'మీ KYC గడువు ముగిసింది, 2 గంటల్లో ఖాతా బ్లాక్ అవుతుంది. వెంటనే ఆధార్ నంబర్ మరియు మీ ఫోన్‌కు వచ్చిన OTP చెప్పండి' అంటున్నారు.",
+        "hi": "एक कॉलर खुद को बैंक से बताकर कहता है: 'आपका केवाईसी खत्म हो गया है, 2 घंटे में खाता बंद हो जाएगा। अभी आधार नंबर और फोन पर आया ओटीपी बताएं।'"
+      },
+      "explanation": {
+        "en": "Scam! Banks NEVER complete KYC over random phone calls or ask for OTP. Hang up, verify only at your branch or official number on your passbook, and report the caller on 1930 or cybercrime.gov.in.",
+        "te": "ఇది మోసం! బ్యాంకులు ఫోన్ కాల్‌లో KYC చేయవు మరియు OTP అడగవు. కాల్ కట్ చేసి 1930 కు లేదా cybercrime.gov.in లో ఫిర్యాదు చేయండి.",
+        "hi": "यह धोखाधड़ी है! बैंक कभी फोन कॉल पर केवाईसी नहीं करते और न ही ओटीपी मांगते हैं। कॉल काटें और 1930 या cybercrime.gov.in पर रिपोर्ट करें।"
+      }
+    },
+    {
+      "id": "scam_02_otp_request",
+      "topic": "otp_request",
+      "correct_action": "report",
+      "acceptable_actions": ["report", "ignore"],
+      "title": {
+        "en": "Urgent OTP Request to 'Cancel' Debit",
+        "te": "డబ్బు కట్ ఆపడానికి OTP అడగడం",
+        "hi": "पैसे कटने से 'रोकने' के लिए ओटीपी मांगना"
+      },
+      "prompt": {
+        "en": "Someone calls saying Rs 9,500 is about to be deducted from your account by mistake, and asks you to read out the 6-digit OTP that just arrived so they can 'cancel' the transaction.",
+        "te": "పొరపాటున మీ ఖాతా నుండి రూ. 9,500 కట్ అవుతున్నాయని, దానిని ఆపడానికి ఇప్పుడే వచ్చిన 6 అంకెల OTP చెప్పాలని ఒకరు అడుగుతున్నారు.",
+        "hi": "कोई फोन करके कहता है कि गलती से आपके खाते से 9,500 रुपये कटने वाले हैं, इसे रद्द करने के लिए अभी आया 6 अंकों का ओटीपी बताएं।"
+      },
+      "explanation": {
+        "en": "Classic OTP trap! Reading the OTP actually AUTHORIZES the fraudster to steal your money. Never share any OTP—even to 'cancel' a payment. Hang up and report on 1930.",
+        "te": "ఇది OTP ఉచ్చు! OTP చెబితే మోసగాడికి మీ డబ్బు దోచుకోవడానికి అనుమతి ఇచ్చినట్లే అవుతుంది. వెంటనే 1930 కు రిపోర్ట్ చేయండి.",
+        "hi": "यह ओटीपी जाल है! ओटीपी बताने का मतलब है आप खुद पैसे निकालने की अनुमति दे रहे हैं। कभी ओटीपी न बताएं और 1930 पर रिपोर्ट करें।"
+      }
+    },
+    {
+      "id": "scam_03_lottery_sms",
+      "topic": "lottery_sms",
+      "correct_action": "ignore",
+      "acceptable_actions": ["ignore", "report"],
+      "title": {
+        "en": "Fake Lottery / Prize Winner SMS",
+        "te": "నకిలీ లాటరీ / బహుమతి గెలుచుకున్న SMS",
+        "hi": "फर्जी लॉटरी / इनाम जीतने का एसएमएस"
+      },
+      "prompt": {
+        "en": "You receive a WhatsApp message: 'Congratulations! Your mobile number won Rs 25,00,000 in Lucky Draw. Send Rs 2,500 tax/processing fee via UPI to claim.'",
+        "te": "మీకు వాట్సాప్ మెసేజ్ వచ్చింది: 'అభినందనలు! మీ నంబర్ రూ. 25,00,000 లాటరీ గెలుచుకుంది. తీసుకోవడానికి రూ. 2,500 ప్రాసెసింగ్ ఫీజు పంపండి.'",
+        "hi": "आपको व्हाट्सएप संदेश मिलता है: 'बधाई हो! आपके नंबर ने 25,00,000 रुपये की लॉटरी जीती है। इनाम पाने के लिए UPI से 2,500 रुपये टैक्स भेजें।'"
+      },
+      "explanation": {
+        "en": "Advance-fee scam! You cannot win a lottery you never entered, and real prizes never require paying upfront fees. Block, ignore, or report the sender.",
+        "te": "ఇది నకిలీ బహుమతి మోసం! మీరు పాల్గొనని లాటరీ ఎప్పటికీ గెలవరు. డబ్బు పంపకండి.",
+        "hi": "यह अग्रिम शुल्क ठगी है! बिना खेले कोई लॉटरी नहीं निकलती और असली इनाम के लिए पहले पैसे नहीं देने पड़ते।"
+      }
+    },
+    {
+      "id": "scam_04_electricity_threat",
+      "topic": "electricity_disconnection",
+      "correct_action": "report",
+      "acceptable_actions": ["report", "ignore"],
+      "title": {
+        "en": "Electricity Disconnection Threat SMS",
+        "te": "విద్యుత్ కనెక్షన్ కట్ చేస్తామనే బెదిరింపు SMS",
+        "hi": "बिजली कनेक्शन काटने की धमकी वाला एसएमएस"
+      },
+      "prompt": {
+        "en": "An SMS from an unknown 10-digit mobile number warns: 'Dear consumer, your electricity power will be disconnected tonight at 9:30 PM because previous month bill was not updated. Immediately call 98XXXXXXXX.'",
+        "te": "తెలియని 10 అంకెల నంబర్ నుండి SMS: 'మీ కరెంటు బిల్లు అప్‌డేట్ కాలేదు, ఈ రాత్రి 9:30 కి కరెంటు కట్ చేస్తాము. వెంటనే 98XXXXXXXX కు కాల్ చేయండి.'",
+        "hi": "एक अनजान मोबाइल नंबर से एसएमएस आता है: 'आपका पिछला बिजली बिल अपडेट नहीं हुआ है, आज रात 9:30 बजे बिजली काट दी जाएगी। तुरंत 98XXXXXXXX पर कॉल करें।'"
+      },
+      "explanation": {
+        "en": "Urgency scam! Electricity boards do not threaten same-night disconnection via personal mobile numbers. Calling that number leads to remote-app or payment traps. Check your official DISCOM app/bill or report on 1930.",
+        "te": "ఇది భయపెట్టే మోసం! విద్యుత్ సంస్థలు వ్యక్తిగత మొబైల్ నంబర్ల నుండి రాత్రికి కరెంట్ కట్ చేస్తామని బెదిరించవు.",
+        "hi": "यह डर दिखाकर ठगने की चाल है! बिजली विभाग व्यक्तिगत मोबाइल नंबर से ऐसी धमकी नहीं देता। हमेशा आधिकारिक ऐप या ऑफिस में जांचें।"
+      }
+    },
+    {
+      "id": "scam_05_remote_access",
+      "topic": "remote_access_app",
+      "correct_action": "report",
+      "acceptable_actions": ["report", "ignore"],
+      "title": {
+        "en": "Remote-Access Screen-Sharing App Request",
+        "te": "స్క్రీన్ షేరింగ్ (రిమోట్ యాక్సెస్) యాప్ ఇన్‌స్టాల్ చేయమనడం",
+        "hi": "रिमोट-एक्सेस (स्क्रीन शेयरिंग) ऐप इंस्टॉल करने को कहना"
+      },
+      "prompt": {
+        "en": "A 'helpline executive' tells you to download AnyDesk / TeamViewer / QuickSupport from the Play Store and read out the 9-digit session code so they can fix your banking problem.",
+        "te": "ఒక 'హెల్ప్‌లైన్ ఉద్యోగి' మీ బ్యాంకు సమస్య పరిష్కరించడానికి AnyDesk లేదా QuickSupport యాప్ డౌన్‌లోడ్ చేసి 9 అంకెల కోడ్ చెప్పమంటున్నారు.",
+        "hi": "एक 'हेल्पलाइन कर्मचारी' आपकी बैंक समस्या ठीक करने के लिए AnyDesk या QuickSupport ऐप डाउनलोड करके 9 अंकों का कोड बताने को कहता है।"
+      },
+      "explanation": {
+        "en": "Dangerous screen-hijack scam! Remote-access apps let fraudsters see your screen, capture OTPs, and control your UPI/bank app. NEVER install remote-access apps for strangers.",
+        "te": "చాలా ప్రమాదకరమైన మోసం! ఈ యాప్‌ల ద్వారా మోసగాళ్లు మీ ఫోన్ స్క్రీన్ చూసి OTP లను దొంగిలిస్తారు. ఎప్పటికీ ఇన్‌స్టాల్ చేయకండి.",
+        "hi": "बेहद खतरनाक स्कैम! रिमोट ऐप से ठग आपके फोन की पूरी स्क्रीन और ओटीपी देख सकते हैं। किसी के कहने पर ऐसा ऐप कभी न डालें।"
+      }
+    },
+    {
+      "id": "scam_06_fake_customer_care",
+      "topic": "fake_customer_care",
+      "correct_action": "ignore",
+      "acceptable_actions": ["ignore", "report"],
+      "title": {
+        "en": "Fake Customer-Care Number on Web Search",
+        "te": "గూగుల్ సెర్చ్‌లో దొరికిన నకిలీ కస్టమర్ కేర్ నంబర్",
+        "hi": "इंटरनेट सर्च में मिला फर्जी कस्टमर केयर नंबर"
+      },
+      "prompt": {
+        "en": "You searched online for your bank's helpline, called the first number shown in an ad, and the person asks for your debit card 16-digit number, expiry date, and CVV to 'refund a failed charge'.",
+        "te": "మీరు ఇంటర్నెట్‌లో వెతికి ఒక నంబర్‌కు కాల్ చేశారు. అవతలి వ్యక్తి విఫలమైన డబ్బును తిరిగి ఇవ్వడానికి మీ డెబిట్ కార్డు 16 అంకెలు, గడువు తేదీ మరియు CVV అడుగుతున్నారు.",
+        "hi": "आपने इंटरनेट पर खोजकर एक हेल्पलाइन नंबर पर कॉल किया, और सामने वाला व्यक्ति रिफंड के लिए आपके डेबिट कार्ड का नंबर, एक्सपायरी डेट और CVV मांग रहा है।"
+      },
+      "explanation": {
+        "en": "Fake helpline! Scammers put fake phone numbers in search ads and maps. Never share card number, expiry, or CVV. Only use numbers printed on the back of your card/passbook or official bank site.",
+        "te": "ఇది నకిలీ హెల్ప్‌లైన్! మోసగాళ్లు ప్రకటనలలో నకిలీ నంబర్లు పెడతారు. కార్డు వివరాలు మరియు CVV ఎవరికీ చెప్పకండి.",
+        "hi": "यह फर्जी हेल्पलाइन है! ठग सर्च विज्ञापनों में अपने नंबर डालते हैं। कभी कार्ड नंबर या CVV न दें, केवल पासबुक या आधिकारिक साइट से नंबर लें।"
+      }
+    },
+    {
+      "id": "scam_07_qr_collect",
+      "topic": "qr_collect_scam",
+      "correct_action": "report",
+      "acceptable_actions": ["report", "ignore"],
+      "title": {
+        "en": "QR Code Scam to 'Receive' Money",
+        "te": "డబ్బు 'పొందడానికి' QR కోడ్ స్కాన్ చేయమనడం",
+        "hi": "पैसे 'पाने' के लिए QR कोड स्कैन करने का झांसा"
+      },
+      "prompt": {
+        "en": "A buyer on an online marketplace says they are sending Rs 4,000 for your tractor part. They send a QR code on WhatsApp and say: 'Scan this QR code and enter your UPI PIN to receive the Rs 4,000.'",
+        "te": "మీ వస్తువు కొంటానన్న వ్యక్తి రూ. 4,000 పంపడానికి బదులుగా ఒక QR కోడ్ పంపి 'డబ్బు మీ ఖాతాలోకి రావడానికి ఈ QR స్కాన్ చేసి UPI PIN కొట్టండి' అంటున్నారు.",
+        "hi": "एक खरीदार आपको 4,000 रुपये भेजने के बजाय व्हाट्सएप पर QR कोड भेजकर कहता है: 'पैसे प्राप्त करने के लिए यह QR स्कैन करें और अपना UPI PIN डालें।'"
+      },
+      "explanation": {
+        "en": "UPI Trap! You NEVER scan a QR code or enter your UPI PIN to RECEIVE money. Entering your UPI PIN ALWAYS sends money OUT of your bank account!",
+        "te": "ఇది UPI మోసం! డబ్బు తీసుకోవడానికి ఎప్పుడూ QR స్కాన్ చేయనవసరం లేదు మరియు UPI PIN కొట్టకూడదు. PIN కొడితే మీ ఖాతా నుండి డబ్బు కట్ అవుతుంది!",
+        "hi": "यह UPI ठगी है! पैसे पाने के लिए कभी QR स्कैन नहीं करना होता और न ही UPI PIN डालना होता है। पिन डालने से हमेशा आपके खाते से पैसे कटते हैं!"
+      }
+    },
+    {
+      "id": "scam_08_job_offer_fee",
+      "topic": "job_offer_fee",
+      "correct_action": "ignore",
+      "acceptable_actions": ["ignore", "report"],
+      "title": {
+        "en": "Fake Job Offer Asking Registration Fee",
+        "te": "ఉద్యోగం పేరిట రిజిస్ట్రేషన్ ఫీజు అడిగే మోసం",
+        "hi": "नौकरी दिलाने के नाम पर रजिस्ट्रेशन फीस की मांग"
+      },
+      "prompt": {
+        "en": "An SMS offers a guaranteed data-entry or bank clerk job with Rs 32,000 salary and asks you to pay Rs 1,500 'uniform and document verification fee' first to a personal UPI ID.",
+        "te": "నెలకు రూ. 32,000 జీతంతో గ్యారంటీ ఉద్యోగం ఇస్తామని, ముందుగా వ్యక్తిగత UPI ఐడికి రూ. 1,500 'డాక్యుమెంట్ వెరిఫికేషన్ ఫీజు' పంపమని మెసేజ్ వచ్చింది.",
+        "hi": "एक एसएमएस में 32,000 रुपये वेतन वाली पक्की नौकरी का वादा करके पहले एक निजी UPI आईडी पर 1,500 रुपये 'दस्तावेज़ जांच शुल्क' भेजने को कहा जा रहा है।"
+      },
+      "explanation": {
+        "en": "Job scam! Genuine banks and government offices never offer jobs via random SMS or collect fees to personal UPI IDs. Ignore and report fraudulent job links.",
+        "te": "నకిలీ ఉద్యోగ మోసం! నిజమైన సంస్థలు SMS ద్వారా ఉద్యోగాలు ఇచ్చి వ్యక్తిగత UPI లకు డబ్బు అడగవు.",
+        "hi": "यह नौकरी फ्रॉड है! असली बैंक या सरकारी दफ्तर एसएमएस से नौकरी नहीं देते और निजी UPI पर फीस नहीं मांगते।"
+      }
+    },
+    {
+      "id": "scam_09_fake_loan_app",
+      "topic": "fake_loan_app",
+      "correct_action": "report",
+      "acceptable_actions": ["report", "ignore"],
+      "title": {
+        "en": "Unverified Instant Loan App Seeking Contacts",
+        "te": "కాంటాక్ట్స్, ఫోటోలు అడిగే నకిలీ తక్షణ లోన్ యాప్",
+        "hi": "कॉन्टैक्ट और गैलरी की अनुमति मांगने वाला फर्जी लोन ऐप"
+      },
+      "prompt": {
+        "en": "A social media ad offers 'Instant Rs 25,000 loan in 2 minutes, no documents!' via a downloaded APK file, and the app asks permission to read all your Contacts, SMS, and Photo Gallery.",
+        "te": "సోషల్ మీడియాలో '2 నిమిషాల్లో రూ. 25,000 లోన్' ప్రకటన చూసి APK డౌన్‌లోడ్ చేస్తే, అది మీ కాంటాక్ట్స్, ఫోటో గ్యాలరీ అనుమతి అడుగుతోంది.",
+        "hi": "एक विज्ञापन में '2 मिनट में 25,000 रुपये का लोन' दिखाकर APK डाउनलोड करवाया गया, और ऐप आपके सभी कॉन्टैक्ट, एसएमएस व फोटो गैलरी की अनुमति मांग रहा है।"
+      },
+      "explanation": {
+        "en": "Predatory fake loan app! Never install APK files outside official stores or grant contacts/gallery access to loan apps—fraudsters use them for blackmail and exorbitant interest. Check RBI Sachet (sachet.rbi.org.in) for legitimate lenders.",
+        "te": "ఇది నకిలీ లోన్ యాప్ ఉచ్చు! APK ఫైల్స్ ఇన్‌స్టాల్ చేసి కాంటాక్ట్స్ అనుమతి ఇస్తే బ్లాక్‌మెయిల్ చేస్తారు. RBI Sachet లో తనిఖీ చేయండి.",
+        "hi": "यह फर्जी लोन ऐप जाल है! कभी बाहर से APK न डालें और कॉन्टैक्ट/गैलरी की अनुमति न दें—ठग इसका उपयोग ब्लैकमेल के लिए करते हैं।"
+      }
+    },
+    {
+      "id": "scam_10_sim_swap",
+      "topic": "sim_swap",
+      "correct_action": "report",
+      "acceptable_actions": ["report"],
+      "title": {
+        "en": "Suspicious Calls + Sudden 'No Service' (SIM Swap)",
+        "te": "అనుమానాస్పద కాల్స్ తర్వాత ఫోన్‌లో 'No Service' రావడం (SIM స్వాప్)",
+        "hi": "संदिग्ध कॉल के बाद अचानक 'No Service' आना (सिम स्वैप)"
+      },
+      "prompt": {
+        "en": "Earlier today someone asked you to dial *401*... or forward an SMS from your telecom operator. Now your mobile suddenly shows 'No Signal / Emergency Calls Only' for hours even where network is strong.",
+        "te": "ఈరోజు ఉదయం ఒకరు *401* డయల్ చేయమన్నారు. ఇప్పుడు మీ ఫోన్‌లో పూర్తి సిగ్నల్ ఉండే చోట కూడా గంటల తరబడి 'No Service' చూపిస్తోంది.",
+        "hi": "आज किसी ने आपसे *401* डायल करने या टेलीकॉम मैसेज फॉरवर्ड करने को कहा। अब अच्छे नेटवर्क वाले इलाके में भी आपके फोन में 'No Service' दिख रहा है।"
+      },
+      "explanation": {
+        "en": "Possible SIM-Swap attack! Fraudsters deactivate your SIM to receive your bank OTPs on a duplicate SIM. IMMEDIATELY use another phone to call your bank (freeze account) and your telecom operator, and report on 1930.",
+        "te": "ఇది SIM స్వాప్ మోసం కావచ్చు! వెంటనే వేరే ఫోన్ నుండి మీ బ్యాంకుకు ఫోన్ చేసి ఖాతాను తాత్కాలికంగా నిలిపివేయండి మరియు టెలికాం సంస్థకు, 1930 కు తెలపండి.",
+        "hi": "यह सिम स्वैप हमला हो सकता है! तुरंत दूसरे फोन से अपने बैंक को कॉल करके खाता फ्रीज़ कराएं, टेलीकॉम कंपनी से संपर्क करें और 1930 पर रिपोर्ट करें।"
+      }
+    },
+    {
+      "id": "scam_11_upi_refund",
+      "topic": "upi_refund_scam",
+      "correct_action": "ignore",
+      "acceptable_actions": ["ignore", "report"],
+      "title": {
+        "en": "UPI 'Mistaken Transfer' Refund Collect Request",
+        "te": "పొరపాటున డబ్బు పంపించామంటూ UPI రిఫండ్ రిక్వెస్ట్ మోసం",
+        "hi": "गलती से पैसे भेजने का झांसा और UPI कलेक्ट रिक्वेस्ट"
+      },
+      "prompt": {
+        "en": "A stranger sends a fake SMS saying Rs 5,000 was credited to you by mistake, calls crying to return it urgently, and sends a UPI 'Collect Request' in your UPI app asking you to tap 'Pay' and enter your PIN.",
+        "te": "ఒక వ్యక్తి 'పొరపాటున రూ. 5,000 మీకు పంపాను, తిరిగి ఇవ్వండి' అని ఏడుస్తూ, మీ UPI యాప్‌లో 'Pay' నొక్కి PIN ఎంటర్ చేయమని రిక్వెస్ట్ పంపాడు.",
+        "hi": "एक अनजान व्यक्ति कहता है कि उसने गलती से आपको 5,000 रुपये भेज दिए हैं, और पैसे वापस करने के लिए आपके UPI ऐप पर 'Pay' करने की रिक्वेस्ट भेजता है।"
+      },
+      "explanation": {
+        "en": "Scam! First check your actual bank balance inside your official bank/passbook (never trust SMS alone). And even if money arrived, NEVER approve a 'Pay / Collect' request—ask them to go through their bank, and reject/report the collect request.",
+        "te": "ఇది మోసం! ముందుగా మీ అసలైన బ్యాంక్ బ్యాలెన్స్ తనిఖీ చేయండి (కేవలం SMS నమ్మవద్దు). ఎవరి 'Pay' రిక్వెస్ట్‌కు PIN కొట్టకండి.",
+        "hi": "धोखाधड़ी! केवल एसएमएस पर भरोसा न करें—अपना असली बैंक बैलेंस देखें, और कभी किसी अजनबी की UPI 'Pay/Collect' रिक्वेस्ट पर पिन न डालें।"
+      }
+    },
+    {
+      "id": "scam_12_phishing_link",
+      "topic": "phishing_link",
+      "correct_action": "report",
+      "acceptable_actions": ["report", "ignore"],
+      "title": {
+        "en": "Urgent Shortened Phishing Link for PAN/Account Freeze",
+        "te": "పాన్/ఖాతా బ్లాక్ అవుతుందని షార్ట్ లింక్ (Phishing) SMS",
+        "hi": "पैन/खाता बंद होने का डर दिखाने वाला फिशिंग लिंक एसएमएस"
+      },
+      "prompt": {
+        "en": "SMS alert: 'Dear Customer your SBI YONO account suspended today. Update PAN immediately at http://bit.ly/sbi-pan-kyc-update99 to avoid penalty.'",
+        "te": "SMS: 'మీ SBI యోనో ఖాతా ఈరోజు నిలిపివేయబడింది. జరిమానా తప్పించుకోవడానికి వెంటనే http://bit.ly/sbi-pan-kyc-update99 పై క్లిక్ చేసి పాన్ అప్‌డేట్ చేయండి.'",
+        "hi": "एसएमएस: 'प्रिय ग्राहक आपका एसबीआई योनो खाता आज बंद कर दिया गया है। जुर्माने से बचने के लिए तुरंत http://bit.ly/sbi-pan-kyc-update99 पर पैन अपडेट करें।'"
+      },
+      "explanation": {
+        "en": "Phishing link! Notice multiple red flags: http:// (no HTTPS), shortened bit.ly link, urgency/fear, and not an official sbi.co.in domain. Never click it—report via 1930 or cybercrime.gov.in (and Chakshu portal on Sanchar Saathi).",
+        "te": "ఇది ఫిషింగ్ లింక్! http://, షార్ట్ లింక్ bit.ly, భయపెట్టడం వంటివి మోసపు గుర్తులు. అసలు క్లిక్ చేయకండి—1930 కు రిపోర్ట్ చేయండి.",
+        "hi": "यह फिशिंग लिंक है! इसमें कई खतरे हैं: बिना HTTPS (http://), छोटा लिंक bit.ly, और नकली डोमेन। कभी क्लिक न करें और 1930 पर रिपोर्ट करें।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="GraminBank Saathi shield emblem">
+  <rect width="512" height="512" rx="96" fill="#0F5132"/>
+  <path d="M256 64 L416 128 V248 C416 346 346 426 256 456 C166 426 96 346 96 248 V128 Z" fill="#FFFBF5"/>
+  <path d="M256 96 L384 148 V246 C384 326 328 392 256 418 C184 392 128 326 128 246 V148 Z" fill="#D1FAE5"/>
+  <circle cx="256" cy="236" r="68" fill="#0F5132"/>
+  <path d="M228 206 H284 M228 228 H284 M256 206 C272 206 276 232 252 240 L282 276" stroke="#FFFBF5" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="356" cy="364" r="44" fill="#B45309"/>
+  <path d="M356 342 V372 M340 364 C340 374 372 374 372 364 M356 382 V390" stroke="#FFFBF5" stroke-width="7" stroke-linecap="round" fill="none"/>
+</svg>

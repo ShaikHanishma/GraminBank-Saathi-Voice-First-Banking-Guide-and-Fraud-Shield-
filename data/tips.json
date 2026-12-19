@@ -1,0 +1,2658 @@
+{
+  "total_tips": 66,
+  "categories": [
+    "crr",
+    "imps",
+    "kyc",
+    "neft",
+    "npa",
+    "repo_rate",
+    "rtgs",
+    "safety",
+    "schemes",
+    "slr",
+    "upi"
+  ],
+  "tips": [
+    {
+      "id": "tip_01",
+      "day_index": 1,
+      "category": "repo_rate",
+      "title": {
+        "en": "What is Repo Rate?",
+        "te": "రెపో రేట్ అంటే ఏమిటి?",
+        "hi": "रेपो रेट क्या है?"
+      },
+      "body": {
+        "en": "Repo rate is the interest rate at which the Reserve Bank of India (RBI) lends short-term money to commercial banks.",
+        "te": "రెపో రేట్ అంటే రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా (RBI) సాధారణ బ్యాంకులకు స్వల్పకాలిక రుణాలు ఇచ్చే వడ్డీ రేటు.",
+        "hi": "रेपो रेट वह ब्याज दर है जिस पर भारतीय रिज़र्व बैंक (RBI) वाणिज्यिक बैंकों को अल्पकालिक कर्ज देता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Who sets the Repo Rate in India?",
+          "te": "భారతదేశంలో రెపో రేట్‌ను ఎవరు నిర్ణయిస్తారు?",
+          "hi": "भारत में रेपो रेट कौन तय करता है?"
+        },
+        "options": {
+          "en": [
+            "Reserve Bank of India (RBI)",
+            "Local Gram Panchayat",
+            "Private Telecom Companies"
+          ],
+          "te": [
+            "రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా (RBI)",
+            "గ్రామ పంచాయతీ",
+            "ప్రైవేట్ టెలికాం కంపెనీలు"
+          ],
+          "hi": [
+            "भारतीय रिज़र्व बैंक (RBI)",
+            "ग्राम पंचायत",
+            "निजी टेलीकॉम कंपनियां"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_02",
+      "day_index": 2,
+      "category": "repo_rate",
+      "title": {
+        "en": "How Repo Rate Affects Loan EMIs",
+        "te": "రెపో రేట్ మీ రుణ EMI పై ఎలా ప్రభావం చూపుతుంది?",
+        "hi": "रेपो रेट का आपकी लोन EMI पर असर"
+      },
+      "body": {
+        "en": "When RBI raises the repo rate, banks face higher borrowing costs and may increase loan EMIs; when RBI lowers it, new loans can get cheaper.",
+        "te": "RBI రెపో రేట్ పెంచితే బ్యాంకుల రుణ వడ్డీ రేట్లు మరియు EMI లు పెరగవచ్చు; తగ్గిస్తే రుణాలు చౌకగా లభిస్తాయి.",
+        "hi": "जब RBI रेपो रेट बढ़ाता है तो बैंकों के कर्ज महंगे हो सकते हैं और EMI बढ़ सकती है; घटने पर लोन सस्ते हो सकते हैं।"
+      },
+      "quiz": {
+        "question": {
+          "en": "If RBI cuts the repo rate, what usually happens over time?",
+          "te": "RBI రెపో రేట్ తగ్గిస్తే సాధారణంగా ఏమి జరుగుతుంది?",
+          "hi": "यदि RBI रेपो रेट घटाता है तो आम तौर पर क्या होता है?"
+        },
+        "options": {
+          "en": [
+            "Loan interest rates may become lower",
+            "Your PIN stops working",
+            "ATM fees double automatically"
+          ],
+          "te": [
+            "రుణ వడ్డీ రేట్లు తగ్గవచ్చు",
+            "మీ పిన్ పనిచేయడం ఆగిపోతుంది",
+            "ATM ఛార్జీలు రెట్టింపు అవుతాయి"
+          ],
+          "hi": [
+            "लोन की ब्याज दरें कम हो सकती हैं",
+            "आपका पिन बंद हो जाता है",
+            "ATM शुल्क अपने आप दोगुना हो जाता है"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_03",
+      "day_index": 3,
+      "category": "repo_rate",
+      "title": {
+        "en": "Repo Rate and Fixed Deposit Returns",
+        "te": "రెపో రేట్ మరియు FD వడ్డీ రేట్లు",
+        "hi": "रेपो रेट और FD ब्याज दरें"
+      },
+      "body": {
+        "en": "Higher repo rates often push banks to offer better interest on Fixed Deposits (FDs) to attract savers' money.",
+        "te": "రెపో రేట్ ఎక్కువగా ఉన్నప్పుడు బ్యాంకులు డిపాజిటర్లను ఆకర్షించడానికి FD వడ్డీ రేట్లను పెంచుతాయి.",
+        "hi": "रेपो रेट अधिक होने पर बैंक ग्राहकों को आकर्षित करने के लिए FD पर बेहतर ब्याज दे सकते हैं।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Why do FD rates often rise when the repo rate increases?",
+          "te": "రెపో రేట్ పెరిగినప్పుడు FD రేట్లు ఎందుకు పెరుగుతాయి?",
+          "hi": "रेपो रेट बढ़ने पर FD दरें अक्सर क्यों बढ़ती हैं?"
+        },
+        "options": {
+          "en": [
+            "Banks compete for customer deposits",
+            "Cash expires in 30 days",
+            "RBI bans savings accounts"
+          ],
+          "te": [
+            "డిపాజిట్ల కోసం బ్యాంకులు పోటీపడతాయి",
+            "నగదు 30 రోజుల్లో చెల్లదు",
+            "RBI పొదుపు ఖాతాలను నిషేధిస్తుంది"
+          ],
+          "hi": [
+            "बैंक ग्राहकों की जमा राशि के लिए प्रतिस्पर्धा करते हैं",
+            "नकदी 30 दिन में बेकार हो जाती है",
+            "RBI बचत खाते बंद कर देता है"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_04",
+      "day_index": 4,
+      "category": "repo_rate",
+      "title": {
+        "en": "Repo Rate vs Reverse Repo / SDF",
+        "te": "రెపో రేట్ vs రివర్స్ రెపో / SDF",
+        "hi": "रेपो रेट बनाम रिवर्स रेपो / SDF"
+      },
+      "body": {
+        "en": "Repo is the rate when banks borrow from RBI, whereas Reverse Repo / Standing Deposit Facility (SDF) is when banks park surplus money with RBI.",
+        "te": "బ్యాంకులు RBI నుండి అప్పు తీసుకునే రేటు రెపో; అదనపు డబ్బును RBI వద్ద దాచే రేటు రివర్స్ రెపో / SDF.",
+        "hi": "रेपो वह दर है जिस पर बैंक RBI से कर्ज लेते हैं, जबकि रिवर्स रेपो/SDF पर बैंक अपना अतिरिक्त पैसा RBI के पास रखते हैं।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Which statement correctly describes Repo Rate?",
+          "te": "రెపో రేట్‌ను సరిగ్గా వివరించేది ఏది?",
+          "hi": "रेपो रेट का सही अर्थ क्या है?"
+        },
+        "options": {
+          "en": [
+            "Banks borrow short-term funds from RBI",
+            "Customers borrow from mobile shops",
+            "Farmers pay land tax"
+          ],
+          "te": [
+            "బ్యాంకులు RBI నుండి స్వల్పకాలిక నిధులు పొందడం",
+            "కస్టమర్లు మొబైల్ షాపులో అప్పు తీసుకోవడం",
+            "రైతులు భూమి పన్ను చెల్లించడం"
+          ],
+          "hi": [
+            "बैंक RBI से अल्पकालिक धन उधार लेते हैं",
+            "ग्राहक दुकान से उधार लेते हैं",
+            "किसान भूमि कर देते हैं"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_05",
+      "day_index": 5,
+      "category": "repo_rate",
+      "title": {
+        "en": "Why RBI Raises Repo Rate During Inflation",
+        "te": "ధరలు పెరిగినప్పుడు RBI రెపో రేట్ ఎందుకు పెంచుతుంది?",
+        "hi": "महंगाई में RBI रेपो रेट क्यों बढ़ाता है?"
+      },
+      "body": {
+        "en": "When prices of food and goods rise fast (inflation), RBI may raise the repo rate to cool excess borrowing and steady prices.",
+        "te": "నిత్యావసర ధరలు (ద్రవ్యోల్బణం) వేగంగా పెరిగినప్పుడు, RBI రెపో రేట్ పెంచి అదనపు రుణాలను నియంత్రిస్తుంది.",
+        "hi": "जब महंगाई तेजी से बढ़ती है, तो RBI अधिक उधारी कम करने और कीमतें संभालने के लिए रेपो रेट बढ़ा सकता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What is a primary reason RBI increases the repo rate?",
+          "te": "RBI రెపో రేట్ పెంచడానికి ప్రధాన కారణం ఏమిటి?",
+          "hi": "RBI द्वारा रेपो रेट बढ़ाने का मुख्य कारण क्या है?"
+        },
+        "options": {
+          "en": [
+            "To control high inflation",
+            "To print bigger currency notes",
+            "To close rural branches"
+          ],
+          "te": [
+            "అధిక ద్రవ్యోల్బణాన్ని (ధరల పెరుగుదలను) నియంత్రించడానికి",
+            "పెద్ద నోట్లు ముద్రించడానికి",
+            "గ్రామీణ శాఖలను మూసివేయడానికి"
+          ],
+          "hi": [
+            "बढ़ती महंगाई को नियंत्रित करने के लिए",
+            "बड़े नोट छापने के लिए",
+            "ग्रामीण शाखाएं बंद करने के लिए"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_06",
+      "day_index": 6,
+      "category": "repo_rate",
+      "title": {
+        "en": "External Benchmark Linked Loans (EBLR)",
+        "te": "రెపో రేట్ ఆధారిత రుణాలు (EBLR)",
+        "hi": "रेपो लिंक्ड लोन (EBLR)"
+      },
+      "body": {
+        "en": "Many retail and MSME bank loans are directly linked to RBI's Repo Rate so rate changes pass transparently to borrowers.",
+        "te": "చాలా రిటైల్ మరియు MSME బ్యాంకు రుణాలు నేరుగా RBI రెపో రేటుతో అనుసంధానించబడి పారదర్శకంగా ఉంటాయి.",
+        "hi": "कई रिटेल और MSME बैंक लोन सीधे RBI रेपो रेट से जुड़े होते हैं ताकि ब्याज बदलाव पारदर्शी रहें।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What does a Repo-linked loan mean for a borrower?",
+          "te": "రెపో ఆధారిత రుణం అంటే ఏమిటి?",
+          "hi": "रेपो-लिंक्ड लोन का क्या मतलब है?"
+        },
+        "options": {
+          "en": [
+            "Loan rate moves with official RBI repo rate changes",
+            "Loan never needs repayment",
+            "Only cash payments are allowed"
+          ],
+          "te": [
+            "RBI రెపో రేట్ మారితే వడ్డీ రేటు పారదర్శకంగా మారుతుంది",
+            "రుణం తిరిగి చెల్లించనవసరం లేదు",
+            "కేవలం నగదు మాత్రమే అనుమతి"
+          ],
+          "hi": [
+            "RBI रेपो रेट बदलने पर ब्याज दर पारदर्शी रूप से बदलती है",
+            "लोन चुकाना नहीं पड़ता",
+            "केवल नकद भुगतान होता है"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_07",
+      "day_index": 7,
+      "category": "npa",
+      "title": {
+        "en": "What is an NPA (Non-Performing Asset)?",
+        "te": "NPA (మొండి బకాయి) అంటే ఏమిటి?",
+        "hi": "NPA (गैर-निष्पादित परिसंपत्ति) क्या है?"
+      },
+      "body": {
+        "en": "When a borrower stops paying loan interest or principal for more than 90 days, the bank classifies that loan as a Non-Performing Asset (NPA).",
+        "te": "రుణగ్రహీత 90 రోజులకు పైగా వడ్డీ లేదా అసలు చెల్లించకపోతే, బ్యాంకు ఆ రుణాన్ని NPA (మొండి బకాయి) గా పరిగణిస్తుంది.",
+        "hi": "जब कोई उधारकर्ता 90 दिनों से अधिक समय तक लोन की किस्त या ब्याज नहीं चुकाता, तो बैंक उसे NPA मानता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "After how many overdue days is a typical bank loan classified as an NPA?",
+          "te": "సాధారణంగా ఎన్ని రోజులు బకాయి ఉంటే రుణాన్ని NPA గా వర్గీకరిస్తారు?",
+          "hi": "आम तौर पर कितने दिन बकाया रहने पर लोन को NPA माना जाता है?"
+        },
+        "options": {
+          "en": [
+            "More than 90 days",
+            "5 days",
+            "365 days"
+          ],
+          "te": [
+            "90 రోజులకు పైగా",
+            "5 రోజులు",
+            "365 రోజులు"
+          ],
+          "hi": [
+            "90 दिनों से अधिक",
+            "5 दिन",
+            "365 दिन"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_08",
+      "day_index": 8,
+      "category": "npa",
+      "title": {
+        "en": "Why Avoiding NPA Protects Your Credit Score",
+        "te": "NPA కాకుండా ఉండటం మీ క్రెడిట్ స్కోరును ఎలా కాపాడుతుంది?",
+        "hi": "NPA से बचना आपके क्रेडिट स्कोर को कैसे बचाता है?"
+      },
+      "body": {
+        "en": "Paying EMIs on time prevents NPA status, keeps your credit score healthy, and makes future KCC, MUDRA, or home loans easy to get.",
+        "te": "సకాలంలో EMI చెల్లిస్తే NPA రాదు, మీ క్రెడిట్ స్కోర్ బాగుండి భవిష్యత్తులో KCC లేదా ముద్రా రుణాలు సులభంగా వస్తాయి.",
+        "hi": "समय पर EMI भरने से खाता NPA नहीं होता, क्रेडिट स्कोर अच्छा रहता है और भविष्य में KCC या मुद्रा लोन आसानी से मिलता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "How does timely EMI repayment help you in the future?",
+          "te": "సకాలంలో EMI చెల్లించడం భవిష్యత్తులో ఎలా సహాయపడుతుంది?",
+          "hi": "समय पर EMI चुकाने से भविष्य में क्या फायदा होता है?"
+        },
+        "options": {
+          "en": [
+            "Easier approval for future loans at fair rates",
+            "Your bank closes your savings account",
+            "You lose RuPay insurance"
+          ],
+          "te": [
+            "భవిష్యత్తులో తక్కువ వడ్డీకి సులభంగా రుణాలు లభిస్తాయి",
+            "బ్యాంకు మీ ఖాతాను మూసివేస్తుంది",
+            "రూపే బీమా రద్దు అవుతుంది"
+          ],
+          "hi": [
+            "भविष्य में उचित ब्याज पर नया लोन आसानी से मिलता है",
+            "बैंक खाता बंद कर देता है",
+            "रूपे बीमा खत्म हो जाता है"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_09",
+      "day_index": 9,
+      "category": "npa",
+      "title": {
+        "en": "What to Do If Crop Loss Makes Repayment Hard",
+        "te": "పంట నష్టం వల్ల రుణం కట్టలేకపోతే ఏమి చేయాలి?",
+        "hi": "फसल नुकसान से किस्त भरना कठिन हो तो क्या करें?"
+      },
+      "body": {
+        "en": "Never disappear or ignore bank calls—visit your bank branch early to ask about official loan restructuring or crop-loss relief schemes.",
+        "te": "బ్యాంకు కాల్స్‌ను తప్పించుకోవద్దు—వెంటనే బ్యాంకు శాఖకు వెళ్లి రుణ పునర్నిర్మాణం లేదా పంట నష్ట ఉపశమనం గురించి అడగండి.",
+        "hi": "बैंक से संपर्क न तोड़ें—समय रहते बैंक शाखा जाकर ऋण पुनर्गठन (रिस्ट्रक्चरिंग) या राहत विकल्पों की बात करें।"
+      },
+      "quiz": {
+        "question": {
+          "en": "If a farmer faces genuine crop loss and cannot pay EMI on time, what is best?",
+          "te": "పంట నష్టం వల్ల రైతు సకాలంలో వాయిదా కట్టలేకపోతే ఏది ఉత్తమం?",
+          "hi": "फसल खराब होने पर समय पर किस्त न दे पाने पर क्या करना सबसे सही है?"
+        },
+        "options": {
+          "en": [
+            "Speak with the bank branch early about restructuring options",
+            "Ignore all notices and hide",
+            "Download a fake instant loan APK"
+          ],
+          "te": [
+            "బ్యాంకు శాఖలో అధికారులతో ముందుగానే మాట్లాడటం",
+            "నోటీసులను పట్టించుకోకపోవడం",
+            "నకిలీ లోన్ యాప్ డౌన్‌లోడ్ చేయడం"
+          ],
+          "hi": [
+            "समय रहते बैंक शाखा में जाकर राहत/पुनर्गठन पर बात करना",
+            "सभी नोटिस अनदेखा करना",
+            "फर्जी लोन ऐप डाउनलोड करना"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_10",
+      "day_index": 10,
+      "category": "npa",
+      "title": {
+        "en": "SMA-0, SMA-1, SMA-2 Early Warning Stages",
+        "te": "రుణ బకాయి హెచ్చరిక దశలు (SMA)",
+        "hi": "लोन बकाया के शुरुआती चरण (SMA)"
+      },
+      "body": {
+        "en": "Before becoming an NPA at 90+ days, overdue accounts pass Special Mention Account stages: SMA-0 (1-30 days), SMA-1 (31-60 days), and SMA-2 (61-90 days).",
+        "te": "90 రోజులకు NPA అయ్యే ముందు బకాయి ఖాతాలు SMA-0 (1-30 రోజులు), SMA-1 (31-60), SMA-2 (61-90 రోజులు) దశల్లో ఉంటాయి.",
+        "hi": "90 दिन में NPA बनने से पहले बकाया खाते SMA-0 (1-30 दिन), SMA-1 (31-60 दिन) और SMA-2 (61-90 दिन) चरण में होते हैं।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Which stage comes immediately before an account turns into an NPA?",
+          "te": "ఖాతా NPA గా మారడానికి ముందు ఏ దశ ఉంటుంది?",
+          "hi": "खाता NPA बनने से ठीक पहले कौन-सा चरण आता है?"
+        },
+        "options": {
+          "en": [
+            "SMA-2 (61-90 days overdue)",
+            "Instant profit bonus",
+            "Zero-balance waiver"
+          ],
+          "te": [
+            "SMA-2 (61-90 రోజుల బకాయి)",
+            "తక్షణ బోనస్",
+            "జీరో-బ్యాలెన్స్ మినహాయింపు"
+          ],
+          "hi": [
+            "SMA-2 (61-90 दिन बकाया)",
+            "तुरंत बोनस",
+            "जीरो बैलेंस छूट"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_11",
+      "day_index": 11,
+      "category": "npa",
+      "title": {
+        "en": "Never Use High-Cost Illegal Apps to Pay Bank EMI",
+        "te": "బ్యాంకు EMI కట్టడానికి అక్రమ యాప్‌ల వద్ద అప్పు చేయకండి",
+        "hi": "बैंक EMI के लिए अवैध लोन ऐप्स से कर्ज न लें"
+      },
+      "body": {
+        "en": "Borrowing from unverified mobile loan apps to pay a bank EMI creates a worse debt trap. Always negotiate directly with your bank.",
+        "te": "బ్యాంకు EMI కట్టడానికి నకిలీ మొబైల్ లోన్ యాప్‌లలో అప్పు చేస్తే మరింత పెద్ద అప్పుల ఊబిలో చిక్కుకుంటారు.",
+        "hi": "बैंक की EMI चुकाने के लिए अनजान लोन ऐप से कर्ज लेना और बड़े कर्ज व ब्लैकमेल के जाल में फंसा सकता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Why should you avoid unverified instant loan apps during cash trouble?",
+          "te": "డబ్బు ఇబ్బందిలో నకిలీ తక్షణ లోన్ యాప్‌లను ఎందుకు వాడకూడదు?",
+          "hi": "पैसे की तंगी में अनजान इंस्टेंट लोन ऐप से क्यों बचना चाहिए?"
+        },
+        "options": {
+          "en": [
+            "They charge extreme interest and misuse phone contacts",
+            "They are run by RBI directly",
+            "They erase old loans for free"
+          ],
+          "te": [
+            "అవి అధిక వడ్డీ వసూలు చేసి కాంటాక్ట్స్‌ను దుర్వినియోగం చేస్తాయి",
+            "అవి RBI నడిపేవి",
+            "అవి పాత అప్పులను ఉచితంగా మాఫీ చేస్తాయి"
+          ],
+          "hi": [
+            "वे भारी ब्याज लेते हैं और फोन कॉन्टैक्ट्स का दुरुपयोग करते हैं",
+            "वे RBI द्वारा चलाए जाते हैं",
+            "वे पुराने कर्ज मुफ्त में माफ करते हैं"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_12",
+      "day_index": 12,
+      "category": "npa",
+      "title": {
+        "en": "Check Your Loan Statement Regularly",
+        "te": "మీ రుణ స్టేట్‌మెంట్‌ను క్రమం తప్పకుండా తనిఖీ చేయండి",
+        "hi": "अपना लोन स्टेटमेंट नियमित रूप से जांचें"
+      },
+      "body": {
+        "en": "Reviewing your loan passbook or statement ensures every cash or UPI payment you made was properly credited and prevents accidental overdue flags.",
+        "te": "మీరు కట్టిన ప్రతి రూపాయి సరిగ్గా జమ అయిందో లేదో తెలుసుకోవడానికి మీ రుణ స్టేట్‌మెంట్‌ను క్రమం తప్పకుండా చూడండి.",
+        "hi": "अपना लोन स्टेटमेंट नियमित देखने से पुष्टि होती है कि आपकी भरी हुई हर किस्त सही खाते में जमा हुई है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Why is checking your loan passbook or statement helpful?",
+          "te": "రుణ పాస్‌బుక్ లేదా స్టేట్‌మెంట్ చూడటం ఎందుకు మంచిది?",
+          "hi": "लोन पासबुक या स्टेटमेंट देखना क्यों फायदेमंद है?"
+        },
+        "options": {
+          "en": [
+            "Confirms your repayments are recorded accurately",
+            "Increases interest automatically",
+            "Blocks UPI transfers"
+          ],
+          "te": [
+            "మీ చెల్లింపులు సరిగ్గా నమోదు అయ్యాయని నిర్ధారిస్తుంది",
+            "వడ్డీని ఆటోమేటిక్‌గా పెంచుతుంది",
+            "UPI ని బ్లాక్ చేస్తుంది"
+          ],
+          "hi": [
+            "पुष्टि होती है कि आपकी किस्तें सही दर्ज हुई हैं",
+            "ब्याज अपने आप बढ़ता है",
+            "UPI ब्लॉक हो जाता है"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_13",
+      "day_index": 13,
+      "category": "kyc",
+      "title": {
+        "en": "What Does KYC Mean?",
+        "te": "KYC అంటే ఏమిటి?",
+        "hi": "KYC का पूरा मतलब क्या है?"
+      },
+      "body": {
+        "en": "KYC stands for 'Know Your Customer'—a legal verification banks do using ID and address documents to protect accounts from misuse.",
+        "te": "KYC అంటే 'నో యువర్ కస్టమర్' (మీ ఖాతాదారుని తెలుసుకోండి)—బ్యాంకు ఖాతాలను మోసాల నుండి కాపాడటానికి గుర్తింపు ధృవీకరణ.",
+        "hi": "KYC का अर्थ 'नो योर कस्टमर' (अपने ग्राहक को जानें) है—खातों को दुरुपयोग से बचाने के लिए पहचान व पता सत्यापन।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What is the full form of KYC in banking?",
+          "te": "బ్యాంకింగ్‌లో KYC పూర్తి రూపం ఏమిటి?",
+          "hi": "बैंकिंग में KYC का पूरा नाम क्या है?"
+        },
+        "options": {
+          "en": [
+            "Know Your Customer",
+            "Keep Your Cash",
+            "Key Yearly Credit"
+          ],
+          "te": [
+            "నో యువర్ కస్టమర్ (Know Your Customer)",
+            "కీప్ యువర్ క్యాష్",
+            "కీ ఇయర్లీ క్రెడిట్"
+          ],
+          "hi": [
+            "नो योर कस्टमर (Know Your Customer)",
+            "कीप योर कैश",
+            "की ईयरली क्रेडिट"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_14",
+      "day_index": 14,
+      "category": "kyc",
+      "title": {
+        "en": "Accepted Officially Valid Documents (OVDs)",
+        "te": "అధికారికంగా చెల్లుబాటయ్యే గుర్తింపు పత్రాలు (OVDs)",
+        "hi": "मान्य आधिकारिक दस्तावेज़ (OVD)"
+      },
+      "body": {
+        "en": "Six OVDs accepted by Indian banks include Passport, Driving Licence, Voter ID, NREGA Job Card, NPR Letter, and proof of possession of Aadhaar.",
+        "te": "పాస్‌పోర్ట్, డ్రైవింగ్ లైసెన్స్, ఓటర్ ఐడి, NREGA జాబ్ కార్డ్, NPR లేఖ మరియు ఆధార్ — ఇవి బ్యాంకులు ఆమోదించే 6 OVD పత్రాలు.",
+        "hi": "पासपोर्ट, ड्राइविंग लाइसेंस, वोटर आईडी, नरेगा जॉब कार्ड, NPR पत्र और आधार बैंक द्वारा मान्य 6 आधिकारिक दस्तावेज़ हैं।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Which of these is an Officially Valid Document (OVD) for rural banking KYC?",
+          "te": "గ్రామీణ బ్యాంకింగ్ KYC కోసం చెల్లుబాటయ్యే OVD పత్రం ఏది?",
+          "hi": "ग्रामीण बैंकिंग KYC के लिए इनमें से कौन-सा दस्तावेज़ मान्य है?"
+        },
+        "options": {
+          "en": [
+            "MGNREGA Job Card / Voter ID / Aadhaar",
+            "Handwritten shop slip",
+            "Social media profile screenshot"
+          ],
+          "te": [
+            "MGNREGA జాబ్ కార్డ్ / ఓటర్ ఐడి / ఆధార్",
+            "చేతితో రాసిన దుకాణం బిల్లు",
+            "సోషల్ మీడియా స్క్రీన్‌షాట్"
+          ],
+          "hi": [
+            "नरेगा जॉब कार्ड / वोटर आईडी / आधार",
+            "हाथ से लिखी दुकान की पर्ची",
+            "सोशल मीडिया स्क्रीनशॉट"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_15",
+      "day_index": 15,
+      "category": "kyc",
+      "title": {
+        "en": "Re-KYC When Your Address Has Not Changed",
+        "te": "చిరునామా మారనప్పుడు సులభమైన రీ-KYC",
+        "hi": "पता न बदलने पर आसान री-KYC"
+      },
+      "body": {
+        "en": "If your address and KYC details have not changed, RBI allows you to submit a simple self-declaration instead of repeating full paperwork.",
+        "te": "మీ చిరునామా మారకపోతే, మళ్ళీ అన్ని పత్రాలు ఇవ్వాల్సిన అవసరం లేకుండా సాధారణ స్వీయ-ధృవీకరణ పత్రం ఇవ్వవచ్చని RBI తెలిపింది.",
+        "hi": "यदि आपका पता नहीं बदला है, तो RBI नियमों के अनुसार आप केवल एक साधारण स्व-घोषणा पत्र देकर री-KYC करा सकते हैं।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What can you submit for Re-KYC if your address has NOT changed?",
+          "te": "మీ చిరునామా మారనప్పుడు రీ-KYC కోసం ఏమి ఇవ్వవచ్చు?",
+          "hi": "यदि आपका पता नहीं बदला है तो री-KYC के लिए क्या दे सकते हैं?"
+        },
+        "options": {
+          "en": [
+            "A simple signed self-declaration",
+            "A new passport fee",
+            "Your ATM PIN"
+          ],
+          "te": [
+            "సంతకం చేసిన సాధారణ స్వీయ-ధృవీకరణ పత్రం",
+            "కొత్త పాస్‌పోర్ట్ ఫీజు",
+            "మీ ATM పిన్"
+          ],
+          "hi": [
+            "हस्ताक्षरित स्व-घोषणा पत्र",
+            "नया पासपोर्ट शुल्क",
+            "आपका ATM पिन"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_16",
+      "day_index": 16,
+      "category": "kyc",
+      "title": {
+        "en": "PAN Card or Form 60 Requirement",
+        "te": "పాన్ కార్డు లేదా ఫారం 60",
+        "hi": "पैन कार्ड या फॉर्म 60"
+      },
+      "body": {
+        "en": "If you do not have a PAN card while opening an account, you can submit Form 60 declaration at the bank branch.",
+        "te": "బ్యాంకు ఖాతా తెరిచేటప్పుడు మీ వద్ద పాన్ కార్డు లేకపోతే, ఫారం 60 డిక్లరేషన్ సమర్పించవచ్చు.",
+        "hi": "खाता खोलते समय यदि आपके पास पैन कार्ड नहीं है, तो आप बैंक में फॉर्म 60 जमा कर सकते हैं।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What can a villager submit at a bank if they do not yet have a PAN card?",
+          "te": "పాన్ కార్డు లేని వారు బ్యాంకులో దాని బదులు ఏమి ఇవ్వవచ్చు?",
+          "hi": "पैन कार्ड न होने पर ग्राहक बैंक में क्या जमा कर सकता है?"
+        },
+        "options": {
+          "en": [
+            "Form 60 declaration",
+            "A blank cheque signed by neighbor",
+            "Facebook ID"
+          ],
+          "te": [
+            "ఫారం 60 డిక్లరేషన్",
+            "పక్కింటి వారి చెక్కు",
+            "ఫేస్‌బుక్ ఐడి"
+          ],
+          "hi": [
+            "फॉर्म 60 घोषणा पत्र",
+            "पड़ोसी का खाली चेक",
+            "फेसबुक आईडी"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_17",
+      "day_index": 17,
+      "category": "kyc",
+      "title": {
+        "en": "KYC Never Happens via SMS Links or OTP Calls",
+        "te": "SMS లింక్‌లు లేదా OTP కాల్స్ ద్వారా KYC జరగదు",
+        "hi": "SMS लिंक या OTP कॉल से कभी KYC नहीं होता"
+      },
+      "body": {
+        "en": "Fraudsters send fake 'KYC expired' alerts. Genuine banks never ask for OTP, PIN, or remote apps to complete KYC.",
+        "te": "మోసగాళ్లు 'KYC గడువు ముగిసింది' అని నకిలీ మెసేజ్‌లు పంపుతారు. నిజమైన బ్యాంకులు KYC కోసం OTP లేదా రిమోట్ యాప్ అడగవు.",
+        "hi": "ठग 'KYC बंद होने वाला है' का डर दिखाते हैं। असली बैंक KYC के लिए कभी OTP या स्क्रीन-शेयरिंग ऐप नहीं मांगते।"
+      },
+      "quiz": {
+        "question": {
+          "en": "You receive an SMS link saying 'Click here to avoid KYC block'. What should you do?",
+          "te": "'KYC బ్లాక్ కాకుండా లింక్ క్లిక్ చేయండి' అనే SMS వస్తే ఏమి చేయాలి?",
+          "hi": "'KYC ब्लॉक से बचने के लिए लिंक क्लिक करें' जैसा SMS आए तो क्या करें?"
+        },
+        "options": {
+          "en": [
+            "Do not click; verify directly at your branch or official bank app",
+            "Click quickly and enter OTP",
+            "Call the random 10-digit mobile number in SMS"
+          ],
+          "te": [
+            "క్లిక్ చేయవద్దు; నేరుగా మీ బ్యాంకు శాఖలో తనిఖీ చేయండి",
+            "వెంటనే క్లిక్ చేసి OTP ఇవ్వండి",
+            "SMS లోని 10 అంకెల నంబర్‌కు కాల్ చేయండి"
+          ],
+          "hi": [
+            "क्लिक न करें; सीधे बैंक शाखा या आधिकारिक ऐप पर जांचें",
+            "तुरंत क्लिक करके OTP डालें",
+            "SMS में दिए अनजान नंबर पर कॉल करें"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_18",
+      "day_index": 18,
+      "category": "kyc",
+      "title": {
+        "en": "Update Mobile Number Safely at Branch",
+        "te": "బ్యాంకులో మొబైల్ నంబర్ సురక్షితంగా అప్‌డేట్ చేయడం",
+        "hi": "बैंक शाखा में मोबाइल नंबर सुरक्षित अपडेट करें"
+      },
+      "body": {
+        "en": "Keeping your current mobile number linked ensures you get real debit/credit SMS alerts and prevents account inactivity.",
+        "te": "మీ ప్రస్తుత మొబైల్ నంబర్ బ్యాంకుకు లింక్ అయి ఉంటే ఖాతా లావాదేవీల SMS అలర్ట్‌లు వెంటనే వస్తాయి.",
+        "hi": "खाते से आपका सही मोबाइल नंबर जुड़ा रहने पर हर लेनदेन का SMS अलर्ट तुरंत मिलता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Where should you update your bank-registered mobile number?",
+          "te": "బ్యాంకులో మీ మొబైల్ నంబర్‌ను ఎక్కడ అప్‌డేట్ చేయాలి?",
+          "hi": "बैंक में अपना मोबाइल नंबर कहां अपडेट कराना चाहिए?"
+        },
+        "options": {
+          "en": [
+            "At your bank branch, official ATM, or verified official bank app",
+            "On a WhatsApp video call with a stranger",
+            "By posting on social media"
+          ],
+          "te": [
+            "మీ బ్యాంకు శాఖ, అధికారిక ATM లేదా బ్యాంక్ యాప్‌లో",
+            "అపరిచితుడితో వాట్సాప్ వీడియో కాల్‌లో",
+            "సోషల్ మీడియాలో పోస్ట్ చేయడం ద్వారా"
+          ],
+          "hi": [
+            "अपनी बैंक शाखा, आधिकारिक ATM या बैंक ऐप पर",
+            "अजनबी से व्हाट्सएप कॉल पर",
+            "सोशल मीडिया पर पोस्ट करके"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_19",
+      "day_index": 19,
+      "category": "crr",
+      "title": {
+        "en": "What is Cash Reserve Ratio (CRR)?",
+        "te": "నగదు నిల్వ నిష్పత్తి (CRR) అంటే ఏమిటి?",
+        "hi": "नकद आरक्षित अनुपात (CRR) क्या है?"
+      },
+      "body": {
+        "en": "CRR is the share of total customer deposits that banks must keep safely in cash with the Reserve Bank of India (RBI).",
+        "te": "CRR అంటే బ్యాంకులు తమ వద్ద ఉన్న మొత్తం డిపాజిట్లలో తప్పనిసరిగా RBI వద్ద నగదు రూపంలో ఉంచాల్సిన శాతం.",
+        "hi": "CRR कुल जमा राशि का वह हिस्सा है जिसे हर बैंक को भारतीय रिज़र्व बैंक (RBI) के पास नकद के रूप में रखना होता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Where do commercial banks hold their CRR funds?",
+          "te": "బ్యాంకులు తమ CRR నిధులను ఎక్కడ ఉంచుతాయి?",
+          "hi": "बैंक अपना CRR पैसा किसके पास रखते हैं?"
+        },
+        "options": {
+          "en": [
+            "With the Reserve Bank of India (RBI)",
+            "In overseas stock markets",
+            "In cash at petrol pumps"
+          ],
+          "te": [
+            "రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా (RBI) వద్ద",
+            "విదేశీ స్టాక్ మార్కెట్లో",
+            "పెట్రోల్ బంకులలో"
+          ],
+          "hi": [
+            "भारतीय रिज़र्व बैंक (RBI) के पास",
+            "विदेशी शेयर बाजार में",
+            "पेट्रोल पंप पर"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_20",
+      "day_index": 20,
+      "category": "crr",
+      "title": {
+        "en": "Does CRR Earn Interest for Banks?",
+        "te": "CRR పై బ్యాంకులకు వడ్డీ వస్తుందా?",
+        "hi": "क्या बैंकों को CRR पर ब्याज मिलता है?"
+      },
+      "body": {
+        "en": "Banks do NOT earn interest on the cash reserves parked under CRR with RBI—it acts purely as a safety buffer for the banking system.",
+        "te": "CRR కింద RBI వద్ద ఉంచే నగదుపై బ్యాంకులకు ఎటువంటి వడ్డీ రాదు—ఇది బ్యాంకింగ్ వ్యవస్థ భద్రత కోసం మాత్రమే.",
+        "hi": "CRR के रूप में RBI के पास रखे नकद पर बैंकों को कोई ब्याज नहीं मिलता—यह केवल बैंकिंग सुरक्षा बफर है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Do banks earn interest on mandatory CRR deposits held with RBI?",
+          "te": "RBI వద్ద ఉంచే తప్పనిసరి CRR పై బ్యాంకులకు వడ్డీ లభిస్తుందా?",
+          "hi": "क्या RBI के पास रखे अनिवार्य CRR पर बैंकों को ब्याज मिलता है?"
+        },
+        "options": {
+          "en": [
+            "No, CRR earns zero interest",
+            "Yes, 25% interest per month",
+            "Only on Sundays"
+          ],
+          "te": [
+            "లేదు, CRR పై వడ్డీ రాదు",
+            "అవును, నెలకు 25%",
+            "కేవలం ఆదివారాల్లో మాత్రమే"
+          ],
+          "hi": [
+            "नहीं, CRR पर शून्य ब्याज मिलता है",
+            "हाँ, 25% मासिक",
+            "केवल रविवार को"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_21",
+      "day_index": 21,
+      "category": "crr",
+      "title": {
+        "en": "How CRR Protects Depositors",
+        "te": "CRR డిపాజిటర్లను ఎలా రక్షిస్తుంది?",
+        "hi": "CRR जमाकर्ताओं की सुरक्षा कैसे करता है?"
+      },
+      "body": {
+        "en": "Because banks cannot lend out 100% of deposits and must hold CRR with RBI, emergency liquidity stays protected when people withdraw cash.",
+        "te": "బ్యాంకులు డిపాజిట్లన్నింటినీ అప్పులుగా ఇవ్వకుండా కొంత భాగం RBI వద్ద ఉంచడం వల్ల అత్యవసర సమయాల్లో నగదు భద్రంగా ఉంటుంది.",
+        "hi": "बैंक सारा जमा पैसा उधार नहीं दे सकते क्योंकि CRR हिस्सा RBI के पास सुरक्षित रहता है, जिससे निकासी के समय तरलता बनी रहती है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What is the main safety purpose of CRR?",
+          "te": "CRR ప్రధాన భద్రతా ప్రయోజనం ఏమిటి?",
+          "hi": "CRR का मुख्य सुरक्षा उद्देश्य क्या है?"
+        },
+        "options": {
+          "en": [
+            "Ensures banks always maintain core cash reserves for stability",
+            "Forces farmers to buy tractors",
+            "Increases mobile recharge prices"
+          ],
+          "te": [
+            "బ్యాంకుల స్థిరత్వం కోసం కనీస నగదు నిల్వలను నిర్ధారించడం",
+            "రైతులతో ట్రాక్టర్లు కొనిపించడం",
+            "మొబైల్ రీఛార్జ్ ధరలు పెంచడం"
+          ],
+          "hi": [
+            "बैंकों की स्थिरता के लिए न्यूनतम नकद भंडार बनाए रखना",
+            "किसानों से ट्रैक्टर खरीदवाना",
+            "मोबाइल रिचार्ज महंगा करना"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_22",
+      "day_index": 22,
+      "category": "crr",
+      "title": {
+        "en": "When RBI Raises CRR",
+        "te": "RBI CRR ను పెంచినప్పుడు ఏమి జరుగుతుంది?",
+        "hi": "जब RBI CRR बढ़ाता है तो क्या होता है?"
+      },
+      "body": {
+        "en": "When RBI raises CRR, banks lock more cash with RBI and have slightly less money left to lend, helping control excess money supply.",
+        "te": "RBI CRR పెంచితే బ్యాంకులు ఎక్కువ నగదును RBI వద్ద ఉంచాల్సి వస్తుంది, తద్వారా అదనపు ద్రవ్య ప్రవాహం తగ్గుతుంది.",
+        "hi": "RBI द्वारा CRR बढ़ाने पर बैंकों को अधिक नकदी RBI के पास रखनी पड़ती है, जिससे बाजार में अतिरिक्त पैसा नियंत्रित होता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What happens to bank lending capacity if RBI raises CRR?",
+          "te": "RBI CRR పెంచితే బ్యాంకుల రుణ సామర్థ్యం ఏమవుతుంది?",
+          "hi": "यदि RBI CRR बढ़ाता है तो बैंकों की कर्ज देने की क्षमता पर क्या असर होता है?"
+        },
+        "options": {
+          "en": [
+            "Banks have slightly less surplus cash to lend",
+            "Banks get unlimited free cash",
+            "Loans become interest-free"
+          ],
+          "te": [
+            "బ్యాంకుల వద్ద రుణాలు ఇవ్వడానికి ఉన్న అదనపు నగదు కొంత తగ్గుతుంది",
+            "బ్యాంకులకు అపరిమిత ఉచిత నగదు వస్తుంది",
+            "రుణాలు వడ్డీ లేకుండా వస్తాయి"
+          ],
+          "hi": [
+            "बैंकों के पास कर्ज देने के लिए अतिरिक्त नकदी थोड़ी कम हो जाती है",
+            "बैंकों को असीमित मुफ्त पैसा मिलता है",
+            "लोन बिना ब्याज के हो जाते हैं"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_23",
+      "day_index": 23,
+      "category": "crr",
+      "title": {
+        "en": "CRR vs Your Personal Savings Balance",
+        "te": "CRR vs మీ వ్యక్తిగత పొదుపు ఖాతా బ్యాలెన్స్",
+        "hi": "CRR बनाम आपका निजी बचत खाता बैलेंस"
+      },
+      "body": {
+        "en": "CRR is calculated on a bank's total deposits (NDTL), NOT deducted from your personal passbook balance—your savings balance remains yours!",
+        "te": "CRR అనేది బ్యాంక్ మొత్తం డిపాజిట్లపై లెక్కిస్తారు తప్ప మీ ఖాతా నుండి డబ్బు కట్ చేయరు—మీ బ్యాలెన్స్ పూర్తిగా మీదే!",
+        "hi": "CRR की गणना बैंक की कुल जमा पर होती है; आपके व्यक्तिगत बचत खाते से कोई पैसा नहीं काटा जाता!"
+      },
+      "quiz": {
+        "question": {
+          "en": "Does CRR deduct money from a villager's personal savings account?",
+          "te": "CRR వల్ల గ్రామస్తుని వ్యక్తిగత పొదుపు ఖాతా నుండి డబ్బు కట్ అవుతుందా?",
+          "hi": "क्या CRR के कारण ग्राहक के निजी बचत खाते से पैसा कटता है?"
+        },
+        "options": {
+          "en": [
+            "No, your personal savings balance is untouched",
+            "Yes, 10% every Friday",
+            "Yes, when you visit an ATM"
+          ],
+          "te": [
+            "లేదు, మీ వ్యక్తిగత బ్యాలెన్స్ నుండి ఏమీ కట్ కాదు",
+            "అవును, ప్రతి శుక్రవారం 10%",
+            "ATM కు వెళ్ళినప్పుడు"
+          ],
+          "hi": [
+            "नहीं, आपके निजी खाते का बैलेंस बिल्कुल सुरक्षित रहता है",
+            "हाँ, हर शुक्रवार 10%",
+            "ATM जाने पर"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_24",
+      "day_index": 24,
+      "category": "crr",
+      "title": {
+        "en": "Who Decides CRR Percentage?",
+        "te": "CRR శాతాన్ని ఎవరు నిర్ణయిస్తారు?",
+        "hi": "CRR प्रतिशत कौन तय करता है?"
+      },
+      "body": {
+        "en": "The Reserve Bank of India (RBI) Monetary Policy Committee / RBI reviews and sets the CRR requirement for scheduled banks.",
+        "te": "షెడ్యూల్డ్ బ్యాంకుల కోసం CRR శాతాన్ని రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా (RBI) సమీక్షించి నిర్ణయిస్తుంది.",
+        "hi": "शेड्यूल्ड बैंकों के लिए CRR प्रतिशत भारतीय रिज़र्व बैंक (RBI) द्वारा तय किया जाता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Which institution adjusts India's CRR rate?",
+          "te": "భారతదేశంలో CRR రేటును ఏ సంస్థ మార్పు చేస్తుంది?",
+          "hi": "भारत में CRR दर में बदलाव कौन करता है?"
+        },
+        "options": {
+          "en": [
+            "Reserve Bank of India (RBI)",
+            "Local Electricity Board",
+            "Private Courier Companies"
+          ],
+          "te": [
+            "రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా (RBI)",
+            "విద్యుత్ బోర్డు",
+            "ప్రైవేట్ కొరియర్ సంస్థలు"
+          ],
+          "hi": [
+            "भारतीय रिज़र्व बैंक (RBI)",
+            "बिजली विभाग",
+            "निजी कूरियर कंपनियां"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_25",
+      "day_index": 25,
+      "category": "slr",
+      "title": {
+        "en": "What is Statutory Liquidity Ratio (SLR)?",
+        "te": "చట్టబద్ధమైన ద్రవ్య నిష్పత్తి (SLR) అంటే ఏమిటి?",
+        "hi": "वैधानिक तरलता अनुपात (SLR) क्या है?"
+      },
+      "body": {
+        "en": "SLR is the minimum percentage of deposits banks must hold themselves in safe liquid assets—cash, gold, or approved government securities—before lending.",
+        "te": "SLR అంటే బ్యాంకులు రుణాలు ఇవ్వడానికి ముందు తమ వద్దే నగదు, బంగారం లేదా ప్రభుత్వ సెక్యూరిటీల రూపంలో ఉంచుకోవాల్సిన కనీస శాతం.",
+        "hi": "SLR कुल जमा का वह न्यूनतम प्रतिशत है जिसे बैंकों को कर्ज देने से पहले अपने पास नकदी, सोने या सरकारी बॉन्ड के रूप में रखना होता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Which assets count toward a bank's SLR reserve?",
+          "te": "బ్యాంకు SLR నిల్వలో ఏ ఆస్తులు పరిగణిస్తారు?",
+          "hi": "बैंक के SLR भंडार में क्या शामिल होता है?"
+        },
+        "options": {
+          "en": [
+            "Cash, gold, and approved government securities",
+            "Unverified crypto tokens",
+            "Office furniture only"
+          ],
+          "te": [
+            "నగదు, బంగారం మరియు ప్రభుత్వ సెక్యూరిటీలు",
+            "నకిలీ క్రిప్టో కాయిన్లు",
+            "కేవలం ఆఫీసు ఫర్నిచర్"
+          ],
+          "hi": [
+            "नकदी, सोना और मान्यता प्राप्त सरकारी प्रतिभूतियां",
+            "अनजान क्रिप्टो टोकन",
+            "केवल ऑफिस फर्नीचर"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_26",
+      "day_index": 26,
+      "category": "slr",
+      "title": {
+        "en": "Difference Between CRR and SLR",
+        "te": "CRR మరియు SLR మధ్య తేడా",
+        "hi": "CRR और SLR में अंतर"
+      },
+      "body": {
+        "en": "Under CRR, cash is kept with RBI (earning no interest). Under SLR, banks keep liquid assets (mainly govt bonds/gold/cash) with themselves and earn bond interest.",
+        "te": "CRR నగదును RBI వద్ద ఉంచుతారు (వడ్డీ రాదు). SLR ఆస్తులను బ్యాంకులు తమ వద్దే ప్రభుత్వ బాండ్ల రూపంలో ఉంచి వడ్డీ పొందుతాయి.",
+        "hi": "CRR में पैसा नकद रूप में RBI के पास रहता है (शून्य ब्याज), जबकि SLR में बैंक अपने पास सरकारी बॉन्ड/सोना/नकदी रखते हैं।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Where are SLR assets maintained?",
+          "te": "SLR ఆస్తులను ఎక్కడ నిర్వహిస్తారు?",
+          "hi": "SLR संपत्तियां कहां रखी जाती हैं?"
+        },
+        "options": {
+          "en": [
+            "Maintained by the banks themselves in liquid form",
+            "Sent to telecom towers",
+            "Stored in customer pockets"
+          ],
+          "te": [
+            "బ్యాంకులే స్వయంగా ద్రవ్య రూపంలో నిర్వహిస్తాయి",
+            "టెలికాం టవర్లలో",
+            "కస్టమర్ జేబుల్లో"
+          ],
+          "hi": [
+            "बैंकों द्वारा स्वयं तरल रूप में रखी जाती हैं",
+            "टेलीकॉम टावर में",
+            "ग्राहकों की जेब में"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_27",
+      "day_index": 27,
+      "category": "slr",
+      "title": {
+        "en": "Why SLR Strengthens Bank Solvency",
+        "te": "SLR బ్యాంకుల బలాన్ని ఎలా పెంచుతుంది?",
+        "hi": "SLR बैंकों को मजबूत कैसे बनाता है?"
+      },
+      "body": {
+        "en": "Holding government-backed securities under SLR ensures banks stay solvent and prevents reckless over-lending of people's savings.",
+        "te": "SLR ద్వారా ప్రభుత్వ సెక్యూరిటీలు ఉంచుకోవడం వల్ల బ్యాంకులు ప్రజల పొదుపు మొత్తాన్ని నిర్లక్ష్యంగా అప్పుగా ఇవ్వకుండా స్థిరంగా ఉంటాయి.",
+        "hi": "SLR के तहत सरकारी प्रतिभूतियां रखने से बैंक लोगों की बचत को सुरक्षित रखते हैं और जरूरत से ज्यादा जोखिम नहीं उठाते।"
+      },
+      "quiz": {
+        "question": {
+          "en": "How does SLR protect ordinary bank depositors?",
+          "te": "సాధారణ బ్యాంకు ఖాతాదారులకు SLR ఎలా రక్షణ ఇస్తుంది?",
+          "hi": "SLR आम बैंक ग्राहकों की सुरक्षा कैसे करता है?"
+        },
+        "options": {
+          "en": [
+            "Prevents reckless lending and builds safe liquid reserves",
+            "Cancels debit cards",
+            "Doubles ATM withdrawal limits"
+          ],
+          "te": [
+            "నిర్లక్ష్యపు రుణాలను ఆపి సురక్షిత నిల్వలను ఉంచుతుంది",
+            "డెబిట్ కార్డులను రద్దు చేస్తుంది",
+            "ATM పరిమితిని రెట్టింపు చేస్తుంది"
+          ],
+          "hi": [
+            "अत्यधिक जोखिम वाले कर्ज रोककर सुरक्षित भंडार बनाता है",
+            "डेबिट कार्ड रद्द करता है",
+            "ATM सीमा दोगुनी करता है"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_28",
+      "day_index": 28,
+      "category": "slr",
+      "title": {
+        "en": "SLR Earn Returns via Government Securities",
+        "te": "ప్రభుత్వ బాండ్ల ద్వారా SLR పై రాబడి",
+        "hi": "सरकारी बॉन्ड के जरिए SLR से आय"
+      },
+      "body": {
+        "en": "Unlike CRR, banks earn regular interest on the government securities (G-Secs) they hold to satisfy SLR.",
+        "te": "CRR లాగా కాకుండా, SLR కోసం బ్యాంకులు ఉంచే ప్రభుత్వ బాండ్లపై వాటికి క్రమమైన వడ్డీ ఆదాయం వస్తుంది.",
+        "hi": "CRR के विपरीत, SLR के लिए रखे गए सरकारी बॉन्ड (G-Secs) पर बैंकों को नियमित ब्याज मिलता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Can banks earn returns on government bonds held for SLR?",
+          "te": "SLR కోసం ఉంచిన ప్రభుత్వ బాండ్లపై బ్యాంకులకు వడ్డీ వస్తుందా?",
+          "hi": "क्या SLR के लिए रखे सरकारी बॉन्ड पर बैंकों को ब्याज मिलता है?"
+        },
+        "options": {
+          "en": [
+            "Yes, government securities pay interest",
+            "No, they are taxed 100%",
+            "Only if borrowed from neighbours"
+          ],
+          "te": [
+            "అవును, ప్రభుత్వ బాండ్లపై వడ్డీ వస్తుంది",
+            "లేదు, 100% పన్ను పడుతుంది",
+            "పొరుగువారి నుండి అప్పు తీసుకుంటేనే"
+          ],
+          "hi": [
+            "हाँ, सरकारी प्रतिभूतियों पर ब्याज मिलता है",
+            "नहीं, उन पर 100% टैक्स लगता है",
+            "केवल पड़ोसियों से उधार लेने पर"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_29",
+      "day_index": 29,
+      "category": "slr",
+      "title": {
+        "en": "Lowering SLR Frees More Credit for Villages",
+        "te": "SLR తగ్గిస్తే గ్రామాలకు ఎక్కువ రుణ లభ్యత",
+        "hi": "SLR कम होने से गांवों के लिए अधिक ऋण उपलब्धता"
+      },
+      "body": {
+        "en": "When RBI lowers the SLR percentage, banks can deploy more funds into productive loans for agriculture, SHGs, and small businesses.",
+        "te": "RBI SLR శాతాన్ని తగ్గిస్తే, బ్యాంకుల వద్ద వ్యవసాయం, SHG మరియు చిన్న వ్యాపారాలకు రుణాలు ఇవ్వడానికి ఎక్కువ నిధులు ఉంటాయి.",
+        "hi": "जब RBI SLR कम करता है, तो बैंकों के पास खेती, SHG और छोटे व्यवसायों को कर्ज देने के लिए अधिक धन बचता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What happens when RBI reduces the SLR requirement?",
+          "te": "RBI SLR శాతాన్ని తగ్గిస్తే ఏమి జరుగుతుంది?",
+          "hi": "RBI द्वारा SLR घटाने पर क्या होता है?"
+        },
+        "options": {
+          "en": [
+            "Banks have more funds available to lend",
+            "Farmers cannot open accounts",
+            "UPI stops after 5 PM"
+          ],
+          "te": [
+            "బ్యాంకుల వద్ద రుణాలు ఇవ్వడానికి ఎక్కువ నిధులు అందుబాటులో ఉంటాయి",
+            "రైతులు ఖాతాలు తెరవలేరు",
+            "సాయంత్రం 5 తర్వాత UPI ఆగిపోతుంది"
+          ],
+          "hi": [
+            "बैंकों के पास कर्ज देने के लिए अधिक पैसा उपलब्ध होता है",
+            "किसान खाता नहीं खोल पाते",
+            "शाम 5 बजे के बाद UPI रुक जाता है"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_30",
+      "day_index": 30,
+      "category": "slr",
+      "title": {
+        "en": "SLR Helps Fund Public Infrastructure",
+        "te": "ప్రభుత్వ అభివృద్ధి పనులకు SLR తోడ్పాటు",
+        "hi": "सरकारी विकास कार्यों में SLR की भूमिका"
+      },
+      "body": {
+        "en": "Because banks purchase Government Securities for SLR, those funds support national development while giving banks ultra-safe assets.",
+        "te": "బ్యాంకులు SLR కోసం ప్రభుత్వ బాండ్లు కొనడం వల్ల దేశ అభివృద్ధికి నిధులు సమకూరడమే కాక బ్యాంకులకు సురక్షిత ఆస్తి లభిస్తుంది.",
+        "hi": "SLR के लिए बैंकों द्वारा सरकारी बॉन्ड खरीदने से देश के विकास कार्यों को धन मिलता है और बैंक के पास सुरक्षित संपत्ति रहती है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Why are Government Securities considered safe for SLR?",
+          "te": "SLR కోసం ప్రభుత్వ సెక్యూరిటీలు ఎందుకు సురక్షితమైనవిగా భావిస్తారు?",
+          "hi": "SLR के लिए सरकारी प्रतिभूतियों को सुरक्षित क्यों माना जाता है?"
+        },
+        "options": {
+          "en": [
+            "They are backed by the Government of India",
+            "They are traded on random WhatsApp groups",
+            "They have no records"
+          ],
+          "te": [
+            "వాటికి భారత ప్రభుత్వ హామీ ఉంటుంది",
+            "వాట్సాప్ గ్రూపులలో అమ్ముతారు",
+            "వాటికి రికార్డులు ఉండవు"
+          ],
+          "hi": [
+            "इन पर भारत सरकार की गारंटी होती है",
+            "ये व्हाट्सएप ग्रुप पर बेचे जाते हैं",
+            "इनका कोई रिकॉर्ड नहीं होता"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_31",
+      "day_index": 31,
+      "category": "upi",
+      "title": {
+        "en": "What is UPI?",
+        "te": "UPI అంటే ఏమిటి?",
+        "hi": "UPI क्या है?"
+      },
+      "body": {
+        "en": "Unified Payments Interface (UPI), built by NPCI, lets you send and receive money instantly 24x7 directly between bank accounts using a mobile phone.",
+        "te": "NPCI రూపొందించిన UPI ద్వారా మీ మొబైల్ ఫోన్‌తో 24 గంటలూ ఒక బ్యాంకు ఖాతా నుండి మరొక ఖాతాకు తక్షణమే డబ్బు పంపవచ్చు.",
+        "hi": "NPCI द्वारा बनाया गया UPI आपको मोबाइल से 24x7 सीधे बैंक खातों के बीच तुरंत पैसे भेजने और पाने की सुविधा देता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Which organization operates the UPI payment system in India?",
+          "te": "భారతదేశంలో UPI చెల్లింపు వ్యవస్థను ఏ సంస్థ నిర్వహిస్తుంది?",
+          "hi": "भारत में UPI भुगतान प्रणाली का संचालन कौन करता है?"
+        },
+        "options": {
+          "en": [
+            "NPCI (National Payments Corporation of India)",
+            "A private courier firm",
+            "State Electricity Board"
+          ],
+          "te": [
+            "NPCI (నేషనల్ పేమెంట్స్ కార్పొరేషన్ ఆఫ్ ఇండియా)",
+            "ప్రైవేట్ కొరియర్ కంపెనీ",
+            "రాష్ట్ర విద్యుత్ బోర్డు"
+          ],
+          "hi": [
+            "NPCI (भारतीय राष्ट्रीय भुगतान निगम)",
+            "निजी कूरियर कंपनी",
+            "राज्य बिजली बोर्ड"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_32",
+      "day_index": 32,
+      "category": "upi",
+      "title": {
+        "en": "UPI PIN Is Only for SENDING Money",
+        "te": "UPI PIN కేవలం డబ్బు పంపడానికి మాత్రమే!",
+        "hi": "UPI PIN केवल पैसे भेजने के लिए होता है!"
+      },
+      "body": {
+        "en": "You NEVER enter your UPI PIN to receive money into your account. Entering your UPI PIN ALWAYS sends money OUT of your bank.",
+        "te": "డబ్బు తీసుకోవడానికి ఎప్పుడూ UPI PIN కొట్టాల్సిన అవసరం లేదు. UPI PIN ఎంటర్ చేస్తే ఎల్లప్పుడూ మీ ఖాతా నుండి డబ్బు కట్ అవుతుంది!",
+        "hi": "पैसे प्राप्त करने के लिए कभी UPI PIN नहीं डालना होता। UPI PIN डालने से हमेशा आपके खाते से पैसे कटते हैं!"
+      },
+      "quiz": {
+        "question": {
+          "en": "Someone tells you to enter your UPI PIN to RECEIVE Rs 2,000. What is true?",
+          "te": "రూ. 2,000 పొందడానికి UPI PIN కొట్టమంటే నిజం ఏమిటి?",
+          "hi": "कोई आपसे 2,000 रुपये पाने के लिए UPI PIN डालने को कहे तो क्या सच है?"
+        },
+        "options": {
+          "en": [
+            "It is a scam—entering UPI PIN sends money out",
+            "UPI PIN is needed for receiving gifts",
+            "It doubles your balance"
+          ],
+          "te": [
+            "అది మోసం—UPI PIN కొడితే మీ ఖాతా నుండి డబ్బు పోతుంది",
+            "బహుమతులు రావడానికి PIN అవసరం",
+            "మీ బ్యాలెన్స్ రెట్టింపు అవుతుంది"
+          ],
+          "hi": [
+            "यह धोखाधड़ी है—UPI PIN डालने से आपका पैसा कट जाएगा",
+            "इनाम पाने के लिए PIN जरूरी है",
+            "आपका बैलेंस दोगुना होगा"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_33",
+      "day_index": 33,
+      "category": "upi",
+      "title": {
+        "en": "Check Receiver Name Before Entering UPI PIN",
+        "te": "UPI PIN కొట్టే ముందు పేరు తనిఖీ చేయండి",
+        "hi": "UPI PIN डालने से पहले प्राप्तकर्ता का नाम जांचें"
+      },
+      "body": {
+        "en": "Before typing your UPI PIN, always verify the exact verified recipient name and rupee amount shown on the screen.",
+        "te": "UPI PIN నమోదు చేసే ముందు స్క్రీన్‌పై కనిపించే అవతలి వ్యక్తి పేరు మరియు మొత్తాన్ని తప్పకుండా సరిచూసుకోండి.",
+        "hi": "UPI PIN डालने से पहले स्क्रीन पर दिखने वाले प्राप्तकर्ता के असली नाम और राशि की जांच जरूर करें।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What must you check right before entering your UPI PIN?",
+          "te": "UPI PIN కొట్టే ముందు వెంటనే ఏమి తనిఖీ చేయాలి?",
+          "hi": "UPI PIN डालने से ठीक पहले क्या जांचना जरूरी है?"
+        },
+        "options": {
+          "en": [
+            "Exact recipient name and payment amount",
+            "Phone wallpaper color",
+            "Weather forecast"
+          ],
+          "te": [
+            "అవతలి వ్యక్తి అసలు పేరు మరియు చెల్లించే మొత్తం",
+            "ఫోన్ వాల్‌పేపర్ రంగు",
+            "వాతావరణ వివరాలు"
+          ],
+          "hi": [
+            "प्राप्तकर्ता का सही नाम और भुगतान राशि",
+            "फोन वॉलपेपर",
+            "मौसम का हाल"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_34",
+      "day_index": 34,
+      "category": "upi",
+      "title": {
+        "en": "UPI 123PAY for Feature Phones",
+        "te": "సాధారణ (ఫీచర్) ఫోన్ల కోసం UPI 123PAY",
+        "hi": "साधारण (फीचर) फोन के लिए UPI 123PAY"
+      },
+      "body": {
+        "en": "Even without a smartphone or internet, RBI/NPCI UPI 123PAY lets feature-phone users pay via IVR voice calls or missed-call options.",
+        "te": "స్మార్ట్‌ఫోన్ లేదా ఇంటర్నెట్ లేకపోయినా, సాధారణ బటన్ ఫోన్‌లలో UPI 123PAY ద్వారా వాయిస్ కాల్/IVR సాయంతో చెల్లింపులు చేయవచ్చు.",
+        "hi": "बिना स्मार्टफोन या इंटरनेट के भी फीचर फोन पर UPI 123PAY (IVR कॉल/मिस्ड कॉल) से सुरक्षित भुगतान किया जा सकता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "How does UPI 123PAY help feature-phone users?",
+          "te": "సాధారణ ఫోన్ వాడేవారికి UPI 123PAY ఎలా ఉపయోగపడుతుంది?",
+          "hi": "फीचर फोन यूजर्स के लिए UPI 123PAY कैसे मदद करता है?"
+        },
+        "options": {
+          "en": [
+            "Enables UPI payments without internet or smartphone",
+            "Requires buying a laptop",
+            "Works only for international flights"
+          ],
+          "te": [
+            "ఇంటర్నెట్ లేదా స్మార్ట్‌ఫోన్ లేకుండానే UPI చెల్లింపులు చేస్తుంది",
+            "లాప్‌టాప్ కొనాల్సి ఉంటుంది",
+            "విదేశీ విమానాలకే పనిచేస్తుంది"
+          ],
+          "hi": [
+            "बिना इंटरनेट या स्मार्टफोन के UPI भुगतान की सुविधा देता है",
+            "लैपटॉप खरीदना जरूरी है",
+            "केवल विदेश यात्रा के लिए है"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_35",
+      "day_index": 35,
+      "category": "upi",
+      "title": {
+        "en": "UPI Lite for Small Daily Payments",
+        "te": "చిన్న రోజువారీ చెల్లింపులకు UPI Lite",
+        "hi": "छोटे रोज़मर्रा के भुगतान के लिए UPI Lite"
+      },
+      "body": {
+        "en": "UPI Lite acts like a small on-device wallet for quick low-value payments (like tea, vegetables, bus tickets) without cluttering your passbook.",
+        "te": "టీ, కూరగాయలు వంటి చిన్న చెల్లింపులను వేగంగా చేయడానికి UPI Lite వాలెట్ ఉపయోగపడుతుంది—ఇది పాస్‌బుక్‌ను నింపదు.",
+        "hi": "चाय, सब्जी जैसे छोटे भुगतान तेजी से करने के लिए UPI Lite उपयोगी है—इससे आपकी पासबुक छोटी एंट्रियों से नहीं भरती।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Why is UPI Lite useful for small daily purchases?",
+          "te": "రోజువారీ చిన్న ఖర్చులకు UPI Lite ఎందుకు ఉపయోగపడుతుంది?",
+          "hi": "छोटे रोज़ाना के खर्चों के लिए UPI Lite क्यों उपयोगी है?"
+        },
+        "options": {
+          "en": [
+            "Fast small payments without cluttering bank statements",
+            "Gives free gold coins",
+            "Replaces Aadhaar card"
+          ],
+          "te": [
+            "పాస్‌బుక్ నిండకుండా వేగవంతమైన చిన్న చెల్లింపులు చేస్తుంది",
+            "ఉచిత బంగారు నాణేలు ఇస్తుంది",
+            "ఆధార్ కార్డు స్థానంలో పనిచేస్తుంది"
+          ],
+          "hi": [
+            "पासबुक भरे बिना छोटे भुगतान तेजी से हो जाते हैं",
+            "मुफ्त सोना मिलता है",
+            "आधार कार्ड की जगह लेता है"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_36",
+      "day_index": 36,
+      "category": "upi",
+      "title": {
+        "en": "How to Report a Wrong or Fraudulent UPI Transaction",
+        "te": "తప్పుడు లేదా మోసపూరిత UPI లావాదేవీని ఎలా ఫిర్యాదు చేయాలి?",
+        "hi": "गलत या फ्रॉड UPI लेनदेन की शिकायत कैसे करें?"
+      },
+      "body": {
+        "en": "For UPI fraud, call 1930 immediately and report on cybercrime.gov.in; for technical debit-without-credit issues, raise a dispute inside your UPI app / NPCI UPI Help.",
+        "te": "UPI మోసం జరిగితే వెంటనే 1930 కు కాల్ చేయండి; డబ్బు కట్ అయి అవతలి వారికి చేరకపోతే మీ UPI యాప్ / NPCI లో ఫిర్యాదు చేయండి.",
+        "hi": "UPI फ्रॉड होने पर तुरंत 1930 पर कॉल करें और cybercrime.gov.in पर रिपोर्ट करें; तकनीकी त्रुटि पर अपने UPI ऐप या NPCI में शिकायत दर्ज करें।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What number should you dial immediately if money is stolen via UPI scam?",
+          "te": "UPI మోసం ద్వారా డబ్బు పోతే వెంటనే ఏ నంబర్‌కు కాల్ చేయాలి?",
+          "hi": "UPI ठगी से पैसा कटने पर तुरंत किस हेल्पलाइन पर कॉल करना चाहिए?"
+        },
+        "options": {
+          "en": [
+            "National Cyber Crime Helpline 1930",
+            "1000000",
+            "A number from a random Facebook comment"
+          ],
+          "te": [
+            "జాతీయ సైబర్ క్రైమ్ హెల్ప్‌లైన్ 1930",
+            "1000000",
+            "ఫేస్‌బుక్ కామెంట్‌లోని నంబర్"
+          ],
+          "hi": [
+            "राष्ट्रीय साइबर क्राइम हेल्पलाइन 1930",
+            "1000000",
+            "फेसबुक कमेंट में लिखा कोई नंबर"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_37",
+      "day_index": 37,
+      "category": "neft",
+      "title": {
+        "en": "What is NEFT?",
+        "te": "NEFT అంటే ఏమిటి?",
+        "hi": "NEFT क्या है?"
+      },
+      "body": {
+        "en": "National Electronic Funds Transfer (NEFT) is an RBI system for transferring money safely from one bank account to another across India in half-hourly batches.",
+        "te": "NEFT (నేషనల్ ఎలక్ట్రానిక్ ఫండ్స్ ట్రాన్స్‌ఫర్) అనేది దేశవ్యాప్తంగా ఒక బ్యాంకు ఖాతా నుండి మరొక ఖాతాకు సురక్షితంగా డబ్బు పంపే RBI విధానం.",
+        "hi": "NEFT (नेशनल इलेक्ट्रॉनिक फंड्स ट्रांसफर) देश भर में एक बैंक खाते से दूसरे खाते में सुरक्षित पैसा भेजने की RBI प्रणाली है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What does NEFT stand for?",
+          "te": "NEFT పూర్తి రూపం ఏమిటి?",
+          "hi": "NEFT का पूरा नाम क्या है?"
+        },
+        "options": {
+          "en": [
+            "National Electronic Funds Transfer",
+            "New Easy Fast Ticket",
+            "National Equity Fund Trust"
+          ],
+          "te": [
+            "నేషనల్ ఎలక్ట్రానిక్ ఫండ్స్ ట్రాన్స్‌ఫర్",
+            "న్యూ ఈజీ ఫాస్ట్ టికెట్",
+            "నేషనల్ ఈక్విటీ ఫండ్ ట్రస్ట్"
+          ],
+          "hi": [
+            "नेशनल इलेक्ट्रॉनिक फंड्स ट्रांसफर",
+            "न्यू ईजी फास्ट टिकट",
+            "नेशनल इक्विटी फंड ट्रस्ट"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_38",
+      "day_index": 38,
+      "category": "neft",
+      "title": {
+        "en": "NEFT Works 24x7 Online",
+        "te": "NEFT ఆన్‌లైన్‌లో 24x7 పనిచేస్తుంది",
+        "hi": "NEFT ऑनलाइन 24x7 काम करता है"
+      },
+      "body": {
+        "en": "Online NEFT transfers work 24 hours a day, 7 days a week, even on Sundays and bank holidays, in 30-minute settlement batches.",
+        "te": "ఆన్‌లైన్ NEFT సేవలు ఆదివారాలు, సెలవు దినాల్లో కూడా రోజుకు 24 గంటలు (అరగంటకో బ్యాచ్ చొప్పున) పనిచేస్తాయి.",
+        "hi": "ऑनलाइन NEFT सेवा रविवार और बैंक छुट्टियों सहित 24x7 उपलब्ध है और हर आधे घंटे के बैच में निपटान होता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "When can you initiate an online NEFT bank transfer?",
+          "te": "మీరు ఆన్‌లైన్ NEFT బదిలీని ఎప్పుడు చేయవచ్చు?",
+          "hi": "आप ऑनलाइन NEFT ट्रांसफर कब कर सकते हैं?"
+        },
+        "options": {
+          "en": [
+            "24x7, including Sundays and holidays",
+            "Only on Mondays 10-11 AM",
+            "Only once a year"
+          ],
+          "te": [
+            "24x7, ఆదివారాలు మరియు సెలవు దినాల్లో కూడా",
+            "కేవలం సోమవారం ఉదయం 10-11 గంటలకే",
+            "సంవత్సరానికి ఒక్కసారే"
+          ],
+          "hi": [
+            "24x7, रविवार और छुट्टियों में भी",
+            "केवल सोमवार सुबह 10-11 बजे",
+            "साल में केवल एक बार"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_39",
+      "day_index": 39,
+      "category": "neft",
+      "title": {
+        "en": "No Minimum or Maximum Cap in NEFT",
+        "te": "NEFT లో కనీస లేదా గరిష్ట పరిమితి లేదు",
+        "hi": "NEFT में कोई न्यूनतम या अधिकतम सीमा नहीं"
+      },
+      "body": {
+        "en": "RBI has no minimum or maximum rupee limit for NEFT transfers (though individual banks may set per-day online security caps).",
+        "te": "NEFT ద్వారా ఎంత చిన్న మొత్తమైనా (రూ. 1 నుండి) లేదా పెద్ద మొత్తమైనా పంపవచ్చు (బ్యాంకులు రోజువారీ ఆన్‌లైన్ పరిమితి పెట్టవచ్చు).",
+        "hi": "RBI की ओर से NEFT में कोई न्यूनतम या अधिकतम सीमा नहीं है (यद्यपि बैंक सुरक्षा के लिए दैनिक ऑनलाइन सीमा रख सकते हैं)।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What is the RBI minimum transfer amount for NEFT?",
+          "te": "NEFT కోసం RBI పెట్టిన కనీస మొత్తం ఎంత?",
+          "hi": "NEFT के लिए RBI की न्यूनतम सीमा क्या है?"
+        },
+        "options": {
+          "en": [
+            "No minimum amount limit (even Rs 1)",
+            "Rs 2 lakh minimum",
+            "Rs 50,000 minimum"
+          ],
+          "te": [
+            "కనీస పరిమితి లేదు (రూ. 1 కూడా పంపవచ్చు)",
+            "కనీసం రూ. 2 లక్షలు",
+            "కనీసం రూ. 50,000"
+          ],
+          "hi": [
+            "कोई न्यूनतम सीमा नहीं (1 रुपया भी)",
+            "न्यूनतम 2 लाख रुपये",
+            "न्यूनतम 50,000 रुपये"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_40",
+      "day_index": 40,
+      "category": "neft",
+      "title": {
+        "en": "Online NEFT for Savings Accounts Is Free",
+        "te": "సేవింగ్స్ ఖాతాలకు ఆన్‌లైన్ NEFT ఉచితం",
+        "hi": "बचत खातों के लिए ऑनलाइन NEFT मुफ्त है"
+      },
+      "body": {
+        "en": "Per RBI directions, banks do not charge fees on online NEFT transfers initiated by savings bank account holders.",
+        "te": "RBI ఆదేశాల ప్రకారం, సేవింగ్స్ ఖాతాదారులు ఆన్‌లైన్ ద్వారా చేసే NEFT బదిలీలకు బ్యాంకులు ఛార్జీలు వసూలు చేయవు.",
+        "hi": "RBI के निर्देशानुसार, बचत खाता धारकों द्वारा ऑनलाइन किए गए NEFT लेनदेन पर बैंक कोई शुल्क नहीं लेते।"
+      },
+      "quiz": {
+        "question": {
+          "en": "How much fee do banks charge savings account users for online NEFT?",
+          "te": "సేవింగ్స్ ఖాతాదారులకు ఆన్‌లైన్ NEFT పై ఎంత రుసుము ఉంటుంది?",
+          "hi": "बचत खाताधारकों से ऑनलाइन NEFT पर बैंक कितना शुल्क लेते हैं?"
+        },
+        "options": {
+          "en": [
+            "Zero fee (free online)",
+            "10% commission",
+            "Rs 500 flat fee"
+          ],
+          "te": [
+            "సున్నా రుసుము (ఉచితం)",
+            "10% కమీషన్",
+            "రూ. 500 ఫీజు"
+          ],
+          "hi": [
+            "शून्य शुल्क (मुफ्त)",
+            "10% कमीशन",
+            "500 रुपये शुल्क"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_41",
+      "day_index": 41,
+      "category": "neft",
+      "title": {
+        "en": "Details Needed for NEFT",
+        "te": "NEFT చేయడానికి కావాల్సిన వివరాలు",
+        "hi": "NEFT के लिए जरूरी जानकारी"
+      },
+      "body": {
+        "en": "To send money via NEFT, you need the beneficiary's Name, Bank Account Number, and the branch's 11-character IFSC code.",
+        "te": "NEFT ద్వారా డబ్బు పంపడానికి అవతలి వ్యక్తి పేరు, బ్యాంక్ ఖాతా నంబర్ మరియు 11 అక్షరాల IFSC కోడ్ అవసరం.",
+        "hi": "NEFT करने के लिए लाभार्थी का नाम, बैंक खाता संख्या और शाखा का 11 अक्षरों वाला IFSC कोड चाहिए होता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "How many characters are in an Indian bank IFSC code?",
+          "te": "భారతీయ బ్యాంక్ IFSC కోడ్‌లో ఎన్ని అక్షరాలు/అంకెలు ఉంటాయి?",
+          "hi": "भारतीय बैंक के IFSC कोड में कितने अक्षर/अंक होते हैं?"
+        },
+        "options": {
+          "en": [
+            "11 characters (e.g. SBIN0001234)",
+            "4 digits only",
+            "25 letters"
+          ],
+          "te": [
+            "11 అక్షరాలు/అంకెలు (ఉదా. SBIN0001234)",
+            "కేవలం 4 అంకెలు",
+            "25 అక్షరాలు"
+          ],
+          "hi": [
+            "11 अक्षर/अंक (जैसे SBIN0001234)",
+            "केवल 4 अंक",
+            "25 अक्षर"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_42",
+      "day_index": 42,
+      "category": "neft",
+      "title": {
+        "en": "Double-Check Account Number & IFSC",
+        "te": "ఖాతా నంబర్ మరియు IFSC ను రెండుసార్లు సరిచూసుకోండి",
+        "hi": "खाता नंबर और IFSC दो बार जांचें"
+      },
+      "body": {
+        "en": "Money sent by NEFT goes strictly by the Account Number and IFSC code—always double-check digits before confirming.",
+        "te": "NEFT డబ్బు పూర్తిగా ఖాతా నంబర్ మరియు IFSC ఆధారంగా వెళుతుంది—నిర్ధారించే ముందు అంకెలను రెండుసార్లు తనిఖీ చేయండి.",
+        "hi": "NEFT से पैसा केवल खाता संख्या और IFSC के आधार पर जाता है—भेजने से पहले अंकों की दो बार जांच करें।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What should you carefully double-check before confirming an NEFT transfer?",
+          "te": "NEFT నిర్ధారించే ముందు మీరు జాగ్రత్తగా ఏమి తనిఖీ చేయాలి?",
+          "hi": "NEFT की पुष्टि से पहले क्या ध्यान से जांचना चाहिए?"
+        },
+        "options": {
+          "en": [
+            "Recipient bank account number, IFSC code, and amount",
+            "Only the weather",
+            "Sender's shoe size"
+          ],
+          "te": [
+            "ఖాతా నంబర్, IFSC కోడ్ మరియు మొత్తం",
+            "వాతావరణం మాత్రమే",
+            "పంపేవారి పేరు మాత్రమే"
+          ],
+          "hi": [
+            "खाता नंबर, IFSC कोड और राशि",
+            "केवल मौसम",
+            "अन्य अनावश्यक विवरण"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_43",
+      "day_index": 43,
+      "category": "rtgs",
+      "title": {
+        "en": "What is RTGS?",
+        "te": "RTGS అంటే ఏమిటి?",
+        "hi": "RTGS क्या है?"
+      },
+      "body": {
+        "en": "Real Time Gross Settlement (RTGS) settles high-value bank transfers individually and instantaneously without waiting in batches.",
+        "te": "రియల్ టైమ్ గ్రాస్ సెటిల్‌మెంట్ (RTGS) అంటే పెద్ద మొత్తాల బదిలీలను బ్యాచ్‌ల కోసం ఆగకుండా తక్షణమే ఒక్కొక్కటిగా పూర్తి చేసే విధానం.",
+        "hi": "रियल टाइम ग्रॉस सेटलमेंट (RTGS) बड़ी राशि के लेनदेन को बिना बैच के इंतज़ार के तुरंत और अलग-अलग निपटाने की प्रणाली है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What does 'Real Time' in RTGS mean?",
+          "te": "RTGS లో 'రియల్ టైమ్' అంటే ఏమిటి?",
+          "hi": "RTGS में 'रियल टाइम' का क्या अर्थ है?"
+        },
+        "options": {
+          "en": [
+            "Instructions are processed instantaneously one-by-one",
+            "Money arrives next month",
+            "Only works in foreign currency"
+          ],
+          "te": [
+            "లావాదేవీలు వేచి ఉండకుండా తక్షణమే ప్రాసెస్ అవుతాయి",
+            "డబ్బు వచ్చే నెల వస్తుంది",
+            "కేవలం విదేశీ కరెన్సీలోనే పనిచేస్తుంది"
+          ],
+          "hi": [
+            "लेनदेन बिना देरी के तुरंत एक-एक करके पूरे होते हैं",
+            "पैसा अगले महीने आता है",
+            "केवल विदेशी मुद्रा में काम करता है"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_44",
+      "day_index": 44,
+      "category": "rtgs",
+      "title": {
+        "en": "Minimum Amount for RTGS Is Rs 2 Lakh",
+        "te": "RTGS కనీస మొత్తం రూ. 2 లక్షలు",
+        "hi": "RTGS के लिए न्यूनतम राशि 2 लाख रुपये"
+      },
+      "body": {
+        "en": "RTGS is specifically meant for high-value transfers: the minimum amount per transaction is Rs 2,00,000, with no upper limit.",
+        "te": "RTGS ముఖ్యంగా పెద్ద మొత్తాల కోసం: కనీస లావాదేవీ మొత్తం రూ. 2,00,000, గరిష్ట పరిమితి లేదు.",
+        "hi": "RTGS मुख्यतः बड़ी राशि के लिए है: इसमें न्यूनतम सीमा 2,00,000 रुपये है और कोई अधिकतम सीमा नहीं है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What is the minimum transfer amount required to use RTGS?",
+          "te": "RTGS ఉపయోగించడానికి కనీస బదిలీ మొత్తం ఎంత?",
+          "hi": "RTGS के लिए न्यूनतम कितनी राशि आवश्यक है?"
+        },
+        "options": {
+          "en": [
+            "Rs 2,00,000 (2 lakh)",
+            "Rs 100",
+            "Rs 5,000"
+          ],
+          "te": [
+            "రూ. 2,00,000 (2 లక్షలు)",
+            "రూ. 100",
+            "రూ. 5,000"
+          ],
+          "hi": [
+            "2,00,000 रुपये (2 लाख)",
+            "100 रुपये",
+            "5,000 रुपये"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_45",
+      "day_index": 45,
+      "category": "rtgs",
+      "title": {
+        "en": "Which System for Sending Rs 5,000 vs Rs 5 Lakh?",
+        "te": "రూ. 5,000 పంపాలా లేక రూ. 5 లక్షలు పంపాలా — ఏది వాడాలి?",
+        "hi": "5,000 रुपये बनाम 5 लाख रुपये भेजने का सही तरीका"
+      },
+      "body": {
+        "en": "Use UPI, IMPS, or NEFT for small amounts like Rs 5,000; RTGS is only available for amounts of Rs 2 lakh and above.",
+        "te": "రూ. 5,000 వంటి చిన్న మొత్తాలకు UPI, IMPS లేదా NEFT వాడండి; రూ. 2 లక్షలు అంతకంటే ఎక్కువైతే RTGS వాడవచ్చు.",
+        "hi": "5,000 रुपये जैसी छोटी राशि के लिए UPI, IMPS या NEFT चुनें; RTGS केवल 2 लाख रुपये या उससे अधिक के लिए है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Can you send Rs 5,000 using RTGS?",
+          "te": "మీరు RTGS ద్వారా రూ. 5,000 పంపగలరా?",
+          "hi": "क्या आप RTGS से 5,000 रुपये भेज सकते हैं?"
+        },
+        "options": {
+          "en": [
+            "No, RTGS minimum is Rs 2 lakh (use UPI/IMPS/NEFT instead)",
+            "Yes, for Re 1 too",
+            "Only via QR code"
+          ],
+          "te": [
+            "లేదు, RTGS కనీస మొత్తం రూ. 2 లక్షలు (బదులుగా UPI/IMPS/NEFT వాడండి)",
+            "అవును, రూ. 1 కూడా పంపవచ్చు",
+            "కేవలం QR కోడ్ ద్వారానే"
+          ],
+          "hi": [
+            "नहीं, RTGS की न्यूनतम सीमा 2 लाख है (UPI/IMPS/NEFT उपयोग करें)",
+            "हाँ, 1 रुपये भी",
+            "केवल QR से"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_46",
+      "day_index": 46,
+      "category": "rtgs",
+      "title": {
+        "en": "RTGS Is Also Available 24x7",
+        "te": "RTGS కూడా 24x7 అందుబాటులో ఉంది",
+        "hi": "RTGS भी 24x7 उपलब्ध है"
+      },
+      "body": {
+        "en": "RBI made RTGS operational 24x7 on all days of the year, making large business or property payments quick and safe anytime.",
+        "te": "RBI RTGS సేవలను సంవత్సరంలో అన్ని రోజులూ 24x7 అందుబాటులోకి తెచ్చింది.",
+        "hi": "RBI ने RTGS को साल के सभी दिनों में 24x7 उपलब्ध करा दिया है, जिससे बड़े भुगतान कभी भी हो सकते हैं।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Is online RTGS available on weekends?",
+          "te": "వారాంతాల్లో ఆన్‌లైన్ RTGS అందుబాటులో ఉంటుందా?",
+          "hi": "क्या सप्ताहांत में ऑनलाइन RTGS उपलब्ध रहता है?"
+        },
+        "options": {
+          "en": [
+            "Yes, RTGS operates 24x7x365",
+            "No, closed for 6 months a year",
+            "Only at midnight"
+          ],
+          "te": [
+            "అవును, RTGS 24x7x365 పనిచేస్తుంది",
+            "లేదు, సంవత్సరంలో 6 నెలలు మూసి ఉంటుంది",
+            "కేవలం అర్ధరాత్రి మాత్రమే"
+          ],
+          "hi": [
+            "हाँ, RTGS 24x7x365 काम करता है",
+            "नहीं, 6 महीने बंद रहता है",
+            "केवल आधी रात को"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_47",
+      "day_index": 47,
+      "category": "rtgs",
+      "title": {
+        "en": "RTGS Online Fee Waiver",
+        "te": "ఆన్‌లైన్ RTGS రుసుము మినహాయింపు",
+        "hi": "ऑनलाइन RTGS पर शुल्क छूट"
+      },
+      "body": {
+        "en": "RBI waived processing charges on RTGS transactions to encourage safe digital high-value payments instead of carrying large bundles of cash.",
+        "te": "పెద్ద మొత్తంలో నగదు తీసుకెళ్లే ప్రమాదాన్ని తగ్గించడానికి RBI ఆన్‌లైన్ RTGS పై ప్రాసెసింగ్ ఛార్జీలను రద్దు చేసింది.",
+        "hi": "नकद ले जाने के जोखिम को कम करने के लिए RBI ने RTGS पर अपने प्रोसेसिंग शुल्क हटा दिए हैं।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Why is RTGS safer than carrying Rs 3 lakh cash for tractor/land purchase?",
+          "te": "ట్రాక్టర్ లేదా భూమి కోసం రూ. 3 లక్షల నగదు తీసుకెళ్లడం కంటే RTGS ఎందుకు సురక్షితం?",
+          "hi": "3 लाख रुपये नकद ले जाने की तुलना में RTGS क्यों सुरक्षित है?"
+        },
+        "options": {
+          "en": [
+            "Bank-to-bank instant settlement with digital receipt and no theft risk",
+            "Cash turns invisible",
+            "You avoid knowing seller's name"
+          ],
+          "te": [
+            "దొంగతనం భయం లేకుండా డిజిటల్ రసీదుతో బ్యాంక్ నుండి బ్యాంకుకు తక్షణ బదిలీ",
+            "నగదు కనిపించకుండా పోతుంది",
+            "అమ్మకందారుని పేరు అవసరం లేదు"
+          ],
+          "hi": [
+            "चोरी के खतरे के बिना डिजिटल रसीद के साथ तुरंत बैंक-टू-बैंक ट्रांसफर",
+            "नकदी गायब हो जाती है",
+            "विक्रेता का नाम नहीं चाहिए"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_48",
+      "day_index": 48,
+      "category": "rtgs",
+      "title": {
+        "en": "UTR Number Tracks Every RTGS/NEFT Payment",
+        "te": "ప్రతి RTGS/NEFT కు ఉండే UTR నంబర్",
+        "hi": "हर RTGS/NEFT की पहचान UTR नंबर"
+      },
+      "body": {
+        "en": "After sending RTGS or NEFT, save the Unique Transaction Reference (UTR) number—it proves payment and helps banks trace transfers.",
+        "te": "RTGS లేదా NEFT చేసిన తర్వాత వచ్చే UTR (Unique Transaction Reference) నంబర్‌ను భద్రపరచుకోండి—అది చెల్లింపుకు సాక్ష్యం.",
+        "hi": "RTGS या NEFT करने के बाद मिलने वाला UTR नंबर संभाल कर रखें—यह भुगतान का प्रमाण होता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What is a UTR number used for?",
+          "te": "UTR నంబర్ దేనికి ఉపయోగపడుతుంది?",
+          "hi": "UTR नंबर किस काम आता है?"
+        },
+        "options": {
+          "en": [
+            "Tracking and proving an NEFT/RTGS bank transfer",
+            "Unlocking your SIM card",
+            "Checking electricity meter"
+          ],
+          "te": [
+            "NEFT/RTGS బదిలీని ట్రాక్ చేయడానికి మరియు నిరూపించడానికి",
+            "SIM కార్డ్ అన్‌లాక్ చేయడానికి",
+            "కరెంటు మీటర్ చూడటానికి"
+          ],
+          "hi": [
+            "NEFT/RTGS लेनदेन को ट्रैक और प्रमाणित करने के लिए",
+            "SIM अनलॉक करने के लिए",
+            "बिजली मीटर जांचने के लिए"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_49",
+      "day_index": 49,
+      "category": "imps",
+      "title": {
+        "en": "What is IMPS?",
+        "te": "IMPS అంటే ఏమిటి?",
+        "hi": "IMPS क्या है?"
+      },
+      "body": {
+        "en": "Immediate Payment Service (IMPS), run by NPCI, transfers funds instantly 24x7 between banks using account+IFSC or mobile+MMID.",
+        "te": "NPCI నడిపే IMPS (ఇమ్మీడియట్ పేమెంట్ సర్వీస్) ద్వారా ఖాతా+IFSC లేదా మొబైల్+MMID ఉపయోగించి 24x7 తక్షణమే డబ్బు పంపవచ్చు.",
+        "hi": "NPCI द्वारा संचालित IMPS से खाता+IFSC या मोबाइल+MMID के जरिए 24x7 तुरंत पैसे भेजे जा सकते हैं।"
+      },
+      "quiz": {
+        "question": {
+          "en": "How fast does an IMPS bank transfer typically complete?",
+          "te": "IMPS బ్యాంకు బదిలీ సాధారణంగా ఎంత వేగంగా పూర్తవుతుంది?",
+          "hi": "IMPS बैंक ट्रांसफर आम तौर पर कितनी तेजी से पूरा होता है?"
+        },
+        "options": {
+          "en": [
+            "Instantly within seconds, 24x7",
+            "After 7 working days",
+            "Only on bank holidays"
+          ],
+          "te": [
+            "కొన్ని సెకన్లలో తక్షణమే, 24x7",
+            "7 పని దినాల తర్వాత",
+            "కేవలం బ్యాంకు సెలవుల్లో మాత్రమే"
+          ],
+          "hi": [
+            "कुछ सेकंड में तुरंत, 24x7",
+            "7 कार्य दिवसों बाद",
+            "केवल बैंक छुट्टियों पर"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_50",
+      "day_index": 50,
+      "category": "imps",
+      "title": {
+        "en": "IMPS Transaction Limit",
+        "te": "IMPS లావాదేవీ పరిమితి",
+        "hi": "IMPS लेनदेन सीमा"
+      },
+      "body": {
+        "en": "NPCI supports IMPS transfers up to Rs 5 lakh per transaction (individual banks may have lower daily limits inside their app).",
+        "te": "NPCI ప్రకారం IMPS ద్వారా ఒక్కో లావాదేవీకి రూ. 5 లక్షల వరకు పంపవచ్చు (కొన్ని బ్యాంకులు తమ యాప్‌లో తక్కువ పరిమితి పెట్టవచ్చు).",
+        "hi": "NPCI के तहत IMPS की प्रति लेनदेन सीमा 5 लाख रुपये तक है (अलग-अलग बैंक अपने ऐप में कम सीमा तय कर सकते हैं)।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What is the maximum per-transaction limit for IMPS set by RBI/NPCI?",
+          "te": "RBI/NPCI ప్రకారం IMPS గరిష్ట లావాదేవీ పరిమితి ఎంత?",
+          "hi": "RBI/NPCI के अनुसार IMPS की अधिकतम सीमा कितनी है?"
+        },
+        "options": {
+          "en": [
+            "Rs 5 lakh per transaction",
+            "Rs 500 only",
+            "Rs 50 crore"
+          ],
+          "te": [
+            "ఒక్కో లావాదేవీకి రూ. 5 లక్షలు",
+            "కేవలం రూ. 500",
+            "రూ. 50 కోట్లు"
+          ],
+          "hi": [
+            "प्रति लेनदेन 5 लाख रुपये",
+            "केवल 500 रुपये",
+            "50 करोड़ रुपये"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_51",
+      "day_index": 51,
+      "category": "imps",
+      "title": {
+        "en": "IMPS vs NEFT — Key Difference",
+        "te": "IMPS vs NEFT — ముఖ్యమైన తేడా",
+        "hi": "IMPS और NEFT में मुख्य अंतर"
+      },
+      "body": {
+        "en": "IMPS settles in real time within seconds (good for urgent transfers up to Rs 5 lakh), while NEFT settles in 30-minute batches and has no upper limit.",
+        "te": "IMPS సెకన్లలో తక్షణమే పూర్తవుతుంది (రూ. 5 లక్షల వరకు అత్యవసర చెల్లింపులకు మేలు), NEFT 30 నిమిషాల బ్యాచ్‌లలో జరుగుతుంది.",
+        "hi": "IMPS कुछ सेकंड में तुरंत पूरा होता है (5 लाख तक के जरूरी भुगतान के लिए), जबकि NEFT 30 मिनट के बैच में होता है और कोई ऊपरी सीमा नहीं।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Which transfer mode is instant for an urgent Rs 25,000 payment without UPI?",
+          "te": "UPI లేకుండా అత్యవసరంగా రూ. 25,000 తక్షణమే పంపడానికి ఏది మేలు?",
+          "hi": "UPI के बिना तुरंत 25,000 रुपये भेजने के लिए कौन-सा विकल्प सही है?"
+        },
+        "options": {
+          "en": [
+            "IMPS",
+            "RTGS (minimum is Rs 2 lakh)",
+            "Paper cheque"
+          ],
+          "te": [
+            "IMPS",
+            "RTGS (కనీసం రూ. 2 లక్షలు ఉండాలి)",
+            "కాగితపు చెక్కు"
+          ],
+          "hi": [
+            "IMPS",
+            "RTGS (न्यूनतम 2 लाख जरूरी है)",
+            "कागज का चेक"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_52",
+      "day_index": 52,
+      "category": "imps",
+      "title": {
+        "en": "IMPS Using Account Number + IFSC (No Beneficiary Wait)",
+        "te": "ఖాతా + IFSC ద్వారా సులభమైన IMPS",
+        "hi": "खाता + IFSC से आसान IMPS"
+      },
+      "body": {
+        "en": "Many banks allow small quick IMPS transfers immediately, though newly added beneficiaries may have a short cooling period for your safety.",
+        "te": "మీ భద్రత కోసం కొత్త వ్యక్తిని జోడించినప్పుడు కొన్ని బ్యాంకులు కొద్దిసేపు పరిమితి పెట్టి ఆ తర్వాత పూర్తి IMPS అనుమతిస్తాయి.",
+        "hi": "सुरक्षा के लिए नया प्राप्तकर्ता जोड़ने पर कुछ बैंक शुरुआती घंटों में सीमित राशि के बाद पूरा IMPS ट्रांसफर शुरू करते हैं।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Why do banks put a cooling period or lower limit when you add a new payee?",
+          "te": "కొత్త వ్యక్తిని జోడించినప్పుడు బ్యాంకులు తాత్కాలిక పరిమితి ఎందుకు పెడతాయి?",
+          "hi": "नया प्राप्तकर्ता जोड़ने पर बैंक शुरुआती सीमा क्यों लगाते हैं?"
+        },
+        "options": {
+          "en": [
+            "To protect your account if someone tricks you in a hurry",
+            "To delete your account",
+            "Because internet runs out at night"
+          ],
+          "te": [
+            "తొందరపాటులో మోసపోకుండా మీ ఖాతాను కాపాడటానికి",
+            "మీ ఖాతా తొలగించడానికి",
+            "రాత్రిపూట ఇంటర్నెట్ ఆగిపోతుంది కాబట్టి"
+          ],
+          "hi": [
+            "जल्दबाजी में होने वाले फ्रॉड से आपके पैसे बचाने के लिए",
+            "खाता बंद करने के लिए",
+            "रात में इंटरनेट खत्म होने से"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_53",
+      "day_index": 53,
+      "category": "imps",
+      "title": {
+        "en": "IMPS Charges Vary by Bank Branch vs Mobile",
+        "te": "IMPS ఛార్జీలు బ్యాంకును బట్టి మారవచ్చు",
+        "hi": "IMPS शुल्क बैंक और माध्यम पर निर्भर"
+      },
+      "body": {
+        "en": "Many banks offer free online IMPS, while some charge a tiny slab fee (e.g. Rs 2 to Rs 15)—check your bank's official schedule of charges.",
+        "te": "చాలా బ్యాంకులు ఆన్‌లైన్ IMPS ను ఉచితంగా ఇస్తాయి, మరికొన్ని చిన్న ఛార్జీ వసూలు చేస్తాయి—మీ బ్యాంక్ అధికారిక ఛార్జీల పట్టిక చూడండి.",
+        "hi": "कई बैंक ऑनलाइन IMPS मुफ्त देते हैं जबकि कुछ बैंक छोटा शुल्क लेते हैं—अपनी बैंक की आधिकारिक शुल्क सूची देखें।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Where can you check whether your bank charges a small fee for IMPS?",
+          "te": "మీ బ్యాంకు IMPS పై ఛార్జీ వసూలు చేస్తుందో లేదో ఎక్కడ చూడాలి?",
+          "hi": "आपका बैंक IMPS पर शुल्क लेता है या नहीं, यह कहां देखें?"
+        },
+        "options": {
+          "en": [
+            "Your bank's official website or branch notice board",
+            "A random SMS link",
+            "A stranger on WhatsApp"
+          ],
+          "te": [
+            "మీ బ్యాంక్ అధికారిక వెబ్‌సైట్ లేదా శాఖ నోటీసు బోర్డు",
+            "తెలియని SMS లింక్",
+            "వాట్సాప్‌లో అపరిచితుడు"
+          ],
+          "hi": [
+            "बैंक की आधिकारिक वेबसाइट या शाखा के नोटिस बोर्ड पर",
+            "अनजान SMS लिंक पर",
+            "व्हाट्सएप पर किसी अजनबी से"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_54",
+      "day_index": 54,
+      "category": "imps",
+      "title": {
+        "en": "IMPS Supports Mobile + MMID Too",
+        "te": "మొబైల్ నంబర్ + MMID తో కూడా IMPS",
+        "hi": "मोबाइल + MMID से भी IMPS"
+      },
+      "body": {
+        "en": "Besides Account + IFSC, IMPS also works with a recipient's Mobile Number and 7-digit MMID issued by their bank.",
+        "te": "ఖాతా + IFSC తో పాటు, బ్యాంక్ ఇచ్చే 7 అంకెల MMID మరియు మొబైల్ నంబర్‌తో కూడా IMPS ద్వారా డబ్బు పంపవచ్చు.",
+        "hi": "खाता + IFSC के अलावा, बैंक द्वारा दिए गए 7 अंकों के MMID और मोबाइल नंबर से भी IMPS किया जा सकता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What is an MMID in IMPS?",
+          "te": "IMPS లో MMID అంటే ఏమిటి?",
+          "hi": "IMPS में MMID क्या है?"
+        },
+        "options": {
+          "en": [
+            "A 7-digit Mobile Money Identifier linked to a bank account",
+            "A movie ticket code",
+            "An ATM PIN"
+          ],
+          "te": [
+            "బ్యాంకు ఖాతాకు లింక్ అయిన 7 అంకెల మొబైల్ మనీ ఐడెంటిఫైయర్",
+            "సినిమా టికెట్ కోడ్",
+            "ATM పిన్"
+          ],
+          "hi": [
+            "बैंक खाते से जुड़ा 7 अंकों का मोबाइल मनी आइडेंटिफायर",
+            "मूवी टिकट कोड",
+            "ATM पिन"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_55",
+      "day_index": 55,
+      "category": "schemes",
+      "title": {
+        "en": "PM Jan Dhan Yojana Zero-Balance Benefit",
+        "te": "PM జన్ ధన్ యోజన జీరో-బ్యాలెన్స్ సౌకర్యం",
+        "hi": "पीएम जन धन योजना जीरो-बैलेंस लाभ"
+      },
+      "body": {
+        "en": "A PMJDY account has zero minimum balance penalty and includes a RuPay debit card plus Rs 2 lakh accidental cover (verify current RuPay rules).",
+        "te": "PMJDY ఖాతాలో కనీస నిల్వ లేకపోయినా జరిమానా ఉండదు, రూపే డెబిట్ కార్డ్ మరియు రూ. 2 లక్షల ప్రమాద బీమా లభిస్తుంది.",
+        "hi": "PMJDY खाते में न्यूनतम बैलेंस का जुर्माना नहीं लगता और रूपे डेबिट कार्ड के साथ 2 लाख रुपये का दुर्घटना बीमा मिलता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What happens if your PMJDY account balance is Rs 0?",
+          "te": "మీ PMJDY ఖాతాలో బ్యాలెన్స్ రూ. 0 ఉంటే ఏమి అవుతుంది?",
+          "hi": "यदि आपके PMJDY खाते में 0 रुपये बैलेंस हो तो क्या होगा?"
+        },
+        "options": {
+          "en": [
+            "No minimum balance penalty is charged",
+            "You must pay Rs 5,000 fine",
+            "Police arrest you"
+          ],
+          "te": [
+            "కనీస నిల్వ జరిమానా ఉండదు",
+            "రూ. 5,000 జరిమానా కట్టాలి",
+            "పోలీసులు అరెస్ట్ చేస్తారు"
+          ],
+          "hi": [
+            "न्यूनतम बैलेंस का कोई जुर्माना नहीं लगेगा",
+            "5,000 रुपये जुर्माना देना होगा",
+            "पुलिस पकड़ लेगी"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_56",
+      "day_index": 56,
+      "category": "schemes",
+      "title": {
+        "en": "PMSBY — Rs 20/year Accident Insurance",
+        "te": "PMSBY — ఏడాదికి రూ. 20 తో ప్రమాద బీమా",
+        "hi": "PMSBY — लगभग 20 रुपये वार्षिक में दुर्घटना बीमा"
+      },
+      "body": {
+        "en": "Pradhan Mantri Suraksha Bima Yojana (PMSBY) gives Rs 2 lakh accidental death/full disability cover at a tiny annual premium (approx Rs 20; verify latest).",
+        "te": "ప్రధాన మంత్రి సురక్షా బీమా యోజన (PMSBY) ఏడాదికి సుమారు రూ. 20 ప్రీమియంతో రూ. 2 లక్షల ప్రమాద బీమా రక్షణ ఇస్తుంది.",
+        "hi": "प्रधानमंत्री सुरक्षा बीमा योजना (PMSBY) लगभग 20 रुपये सालाना प्रीमियम पर 2 लाख रुपये का दुर्घटना बीमा कवर देती है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Who is eligible to enroll in PMSBY?",
+          "te": "PMSBY లో ఎవరు చేరవచ్చు?",
+          "hi": "PMSBY में कौन नामांकन कर सकता है?"
+        },
+        "options": {
+          "en": [
+            "Savings bank account holders aged 18 to 70 years",
+            "Only billionaires",
+            "Only children under 5"
+          ],
+          "te": [
+            "సేవింగ్స్ ఖాతా ఉన్న 18 నుండి 70 ఏళ్ల వారు",
+            "కేవలం కోటీశ్వరులు",
+            "5 ఏళ్ల లోపు పిల్లలు మాత్రమే"
+          ],
+          "hi": [
+            "18 से 70 वर्ष के बचत खाताधारक",
+            "केवल करोड़पति",
+            "केवल 5 वर्ष से कम बच्चे"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_57",
+      "day_index": 57,
+      "category": "schemes",
+      "title": {
+        "en": "PMJJBY Life Cover for Families",
+        "te": "కుటుంబ భద్రతకు PMJJBY జీవిత బీమా",
+        "hi": "परिवार की सुरक्षा के लिए PMJJBY जीवन बीमा"
+      },
+      "body": {
+        "en": "PMJJBY offers Rs 2 lakh life insurance for ages 18 to 50 with a savings account (annual premium approx Rs 436; verify current circular).",
+        "te": "18 నుండి 50 ఏళ్ల వయస్సు గలవారికి PMJJBY ద్వారా రూ. 2 లక్షల జీవిత బీమా రక్షణ లభిస్తుంది.",
+        "hi": "18 से 50 वर्ष के खाताधारकों के लिए PMJJBY किसी भी कारण मृत्यु पर 2 लाख रुपये का जीवन बीमा देता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What is the joining age bracket for PMJJBY?",
+          "te": "PMJJBY లో చేరడానికి వయోపరిమితి ఎంత?",
+          "hi": "PMJJBY में जुड़ने की आयु सीमा क्या है?"
+        },
+        "options": {
+          "en": [
+            "18 to 50 years",
+            "65 to 90 years",
+            "5 to 12 years"
+          ],
+          "te": [
+            "18 నుండి 50 సంవత్సరాలు",
+            "65 నుండి 90 సంవత్సరాలు",
+            "5 నుండి 12 సంవత్సరాలు"
+          ],
+          "hi": [
+            "18 से 50 वर्ष",
+            "65 से 90 वर्ष",
+            "5 से 12 वर्ष"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_58",
+      "day_index": 58,
+      "category": "schemes",
+      "title": {
+        "en": "Atal Pension Yojana Monthly Pension",
+        "te": "అటల్ పెన్షన్ యోజన (APY) నెలవారీ పెన్షన్",
+        "hi": "अटल पेंशन योजना (APY) से मासिक पेंशन"
+      },
+      "body": {
+        "en": "Joining APY between ages 18 and 40 helps build a guaranteed pension of Rs 1,000 to Rs 5,000 per month from age 60.",
+        "te": "18 నుండి 40 ఏళ్ల మధ్య APY లో చేరితే, 60 ఏళ్ల తర్వాత నెలకు రూ. 1,000 నుండి రూ. 5,000 వరకు గ్యారంటీ పెన్షన్ వస్తుంది.",
+        "hi": "18 से 40 वर्ष के बीच APY से जुड़ने पर 60 की उम्र के बाद 1,000 से 5,000 रुपये मासिक गारंटीड पेंशन मिलती है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "At what age does the monthly pension under Atal Pension Yojana start?",
+          "te": "అటల్ పెన్షన్ యోజనలో నెలవారీ పెన్షన్ ఏ వయస్సులో ప్రారంభమవుతుంది?",
+          "hi": "अटल पेंशन योजना में मासिक पेंशन किस आयु से शुरू होती है?"
+        },
+        "options": {
+          "en": [
+            "Age 60",
+            "Age 25",
+            "Age 10"
+          ],
+          "te": [
+            "60 సంవత్సరాలు",
+            "25 సంవత్సరాలు",
+            "10 సంవత్సరాలు"
+          ],
+          "hi": [
+            "60 वर्ष की आयु से",
+            "25 वर्ष",
+            "10 वर्ष"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_59",
+      "day_index": 59,
+      "category": "schemes",
+      "title": {
+        "en": "Kisan Credit Card (KCC) Saves Farmers From Moneylenders",
+        "te": "వడ్డీ వ్యాపారుల నుండి రైతులను కాపాడే KCC",
+        "hi": "साहूकारों से बचाने वाला किसान क्रेडिट कार्ड (KCC)"
+      },
+      "body": {
+        "en": "KCC gives farmers institutional crop and animal-husbandry credit at reasonable bank rates instead of high-interest private moneylenders.",
+        "te": "అధిక వడ్డీ వసూలు చేసే ప్రైవేట్ వడ్డీ వ్యాపారుల వద్ద కాకుండా బ్యాంకు ద్వారా తక్కువ వడ్డీకి పంట రుణాలు పొందడానికి KCC తోడ్పడుతుంది.",
+        "hi": "KCC किसानों को निजी साहूकारों के भारी ब्याज से बचाकर बैंक से सस्ती दर पर खेती व पशुपालन का ऋण दिलाता है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What can a Kisan Credit Card (KCC) be used for?",
+          "te": "కిసాన్ క్రెడిట్ కార్డ్ (KCC) దేనికి ఉపయోగపడుతుంది?",
+          "hi": "किसान क्रेडिट कार्ड (KCC) किस काम के लिए उपयोग होता है?"
+        },
+        "options": {
+          "en": [
+            "Crop cultivation, seeds, fertilizers, dairy, and fisheries expenses",
+            "Buying luxury sports cars",
+            "Crypto gambling"
+          ],
+          "te": [
+            "విత్తనాలు, ఎరువులు, పంట సాగు, పాడి మరియు మత్స్య ఖర్చులు",
+            "విలాసవంతమైన కార్లు కొనడానికి",
+            "క్రిప్టో జూదానికి"
+          ],
+          "hi": [
+            "बीज, खाद, खेती, डेयरी और मत्स्य पालन के खर्च",
+            "महंगी स्पोर्ट्स कार खरीदने",
+            "जुए के लिए"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_60",
+      "day_index": 60,
+      "category": "schemes",
+      "title": {
+        "en": "MUDRA Loans Have Three Tiers + No Middlemen",
+        "te": "ముద్రా రుణాల 3 దశలు — మధ్యవర్తులు లేరు",
+        "hi": "मुद्रा लोन के 3 स्तर — कोई दलाल नहीं"
+      },
+      "body": {
+        "en": "MUDRA offers Shishu (up to Rs 50k), Kishor (Rs 50k-5L), and Tarun (Rs 5L-10L+) without third-party collateral—apply directly at bank/JanSamarth.",
+        "te": "ముద్రాలో శిశు (రూ. 50వేలు), కిశోర్ (రూ. 5 లక్షల వరకు), తరుణ్ (రూ. 10 లక్షల వరకు) ఉంటాయి. మధ్యవర్తులకు కమీషన్ ఇవ్వకండి.",
+        "hi": "मुद्रा योजना में शिशु (50 हजार तक), किशोर (5 लाख तक) और तरुण (10 लाख+ तक) ऋण बिना गारंटी मिलते हैं—सीधे बैंक में आवेदन करें।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Which MUDRA category covers small starter loans up to Rs 50,000?",
+          "te": "రూ. 50,000 వరకు చిన్న ప్రారంభ రుణాలు ఏ ముద్రా విభాగంలోకి వస్తాయి?",
+          "hi": "50,000 रुपये तक का शुरुआती मुद्रा लोन किस श्रेणी में आता है?"
+        },
+        "options": {
+          "en": [
+            "Shishu",
+            "Tarun",
+            "Kishor"
+          ],
+          "te": [
+            "శిశు (Shishu)",
+            "తరుణ్ (Tarun)",
+            "కిశోర్ (Kishor)"
+          ],
+          "hi": [
+            "शिशु (Shishu)",
+            "तरुण (Tarun)",
+            "किशोर (Kishor)"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_61",
+      "day_index": 61,
+      "category": "safety",
+      "title": {
+        "en": "Golden Rule: Never Share OTP, PIN, or CVV",
+        "te": "బంగారు నియమం: OTP, PIN లేదా CVV ఎప్పుడూ చెప్పకండి",
+        "hi": "सुनहरा नियम: कभी OTP, PIN या CVV साझा न करें"
+      },
+      "body": {
+        "en": "No bank manager, RBI officer, or police caller ever needs your OTP, ATM PIN, UPI PIN, or CVV—not even to 'verify' or 'cancel' a payment.",
+        "te": "ఏ బ్యాంకు మేనేజర్, RBI అధికారి లేదా పోలీసు ఎప్పుడూ మీ OTP, PIN లేదా CVV అడగరు—పేమెంట్ ఆపడానికి కూడా అడగరు.",
+        "hi": "कोई भी बैंक मैनेजर, RBI अधिकारी या पुलिस कभी आपका OTP, PIN या CVV नहीं मांगते—लेनदेन रद्द करने के लिए भी नहीं।"
+      },
+      "quiz": {
+        "question": {
+          "en": "If a caller says 'Tell me your OTP to stop a fraud debit', what should you do?",
+          "te": "'మోసపూరిత డెబిట్ ఆపడానికి OTP చెప్పండి' అంటే ఏమి చేయాలి?",
+          "hi": "यदि कोई कहे 'फ्रॉड रोकने के लिए OTP बताएं', तो क्या करें?"
+        },
+        "options": {
+          "en": [
+            "Hang up immediately, share nothing, and call your bank's official number yourself",
+            "Read the OTP quickly",
+            "Forward the SMS to them"
+          ],
+          "te": [
+            "వెంటనే కాల్ కట్ చేసి, బ్యాంక్ అధికారిక నంబర్‌కు మీరే ఫోన్ చేయండి",
+            "వెంటనే OTP చెప్పండి",
+            "SMS ఫార్వార్డ్ చేయండి"
+          ],
+          "hi": [
+            "तुरंत कॉल काटें, कुछ न बताएं और खुद अपने बैंक के आधिकारिक नंबर पर कॉल करें",
+            "जल्दी OTP बता दें",
+            "SMS फॉरवर्ड कर दें"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_62",
+      "day_index": 62,
+      "category": "safety",
+      "title": {
+        "en": "Helpline 1930 & cybercrime.gov.in",
+        "te": "సైబర్ మోసాల హెల్ప్‌లైన్ 1930 & cybercrime.gov.in",
+        "hi": "साइबर क्राइम हेल्पलाइन 1930 और cybercrime.gov.in"
+      },
+      "body": {
+        "en": "In India, calling 1930 or reporting on cybercrime.gov.in within the first 'golden hour' after cyber fraud helps freeze stolen money before it is withdrawn.",
+        "te": "సైబర్ మోసం జరిగిన వెంటనే 1930 కు కాల్ చేసి లేదా cybercrime.gov.in లో ఫిర్యాదు చేస్తే పోయిన డబ్బును బ్యాంకులో ఫ్రీజ్ చేసే అవకాశం ఉంటుంది.",
+        "hi": "ठगी होने के तुरंत बाद 1930 पर कॉल करने या cybercrime.gov.in पर रिपोर्ट करने से पैसा निकलने से पहले फ्रीज होने की संभावना बढ़ जाती है।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Why is reporting cyber financial fraud immediately on 1930 so important?",
+          "te": "సైబర్ ఆర్థిక మోసం జరిగిన వెంటనే 1930 కు ఎందుకు ఫిర్యాదు చేయాలి?",
+          "hi": "आर्थिक साइबर ठगी के तुरंत बाद 1930 पर शिकायत करना क्यों जरूरी है?"
+        },
+        "options": {
+          "en": [
+            "Early reporting helps freeze stolen money in fraudster accounts",
+            "It gives you lottery points",
+            "It changes your phone wallpaper"
+          ],
+          "te": [
+            "వెంటనే ఫిర్యాదు చేస్తే మోసగాళ్ల ఖాతాలో డబ్బు ఫ్రీజ్ చేయవచ్చు",
+            "లాటరీ పాయింట్లు వస్తాయి",
+            "ఫోన్ వాల్‌పేపర్ మారుతుంది"
+          ],
+          "hi": [
+            "तुरंत रिपोर्ट करने से ठग के खाते में पैसा फ्रीज करने में मदद मिलती है",
+            "लॉटरी पॉइंट मिलते हैं",
+            "फोन वॉलपेपर बदलता है"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_63",
+      "day_index": 63,
+      "category": "safety",
+      "title": {
+        "en": "Beware Lookalike Bank Websites",
+        "te": "నకిలీ (అచ్చం బ్యాంకు లాంటి) వెబ్‌సైట్ల పట్ల జాగ్రత్త",
+        "hi": "मिलती-जुलती नकली बैंक वेबसाइटों से सावधान"
+      },
+      "body": {
+        "en": "Scammers create fake URLs like 'sb1-verify.xyz' or 'hdfcbamk.com'. Always type the official bank address yourself instead of tapping SMS links.",
+        "te": "మోసగాళ్లు 'sb1-verify.xyz' వంటి నకిలీ లింకులు తయారు చేస్తారు. SMS లింక్ నొక్కకుండా బ్యాంకు వెబ్‌సైట్‌ను మీరే టైప్ చేయండి.",
+        "hi": "ठग 'sb1-verify.xyz' जैसी नकली वेबसाइट बनाते हैं। हमेशा आधिकारिक बैंक पता खुद टाइप करें।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Which website address is clearly suspicious for SBI?",
+          "te": "SBI కోసం వీటిలో స్పష్టంగా అనుమానాస్పదమైన వెబ్‌సైట్ ఏది?",
+          "hi": "SBI के लिए इनमें से कौन-सा वेब पता स्पष्ट रूप से संदिग्ध है?"
+        },
+        "options": {
+          "en": [
+            "http://sbi-kyc-update.xyz",
+            "https://sbi.co.in",
+            "https://www.rbi.org.in"
+          ],
+          "te": [
+            "http://sbi-kyc-update.xyz",
+            "https://sbi.co.in",
+            "https://www.rbi.org.in"
+          ],
+          "hi": [
+            "http://sbi-kyc-update.xyz",
+            "https://sbi.co.in",
+            "https://www.rbi.org.in"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_64",
+      "day_index": 64,
+      "category": "safety",
+      "title": {
+        "en": "Never Install Screen-Sharing Apps for Banking Help",
+        "te": "బ్యాంకింగ్ సహాయం కోసం స్క్రీన్-షేరింగ్ యాప్‌లు వేసుకోకండి",
+        "hi": "बैंकिंग मदद के लिए स्क्रीन-शेयरिंग ऐप कभी न डालें"
+      },
+      "body": {
+        "en": "Apps like AnyDesk or TeamViewer allow strangers to see your OTPs and tap buttons on your phone remotely.",
+        "te": "AnyDesk లేదా TeamViewer వంటి యాప్‌లు వేసుకుంటే అపరిచితులు మీ ఫోన్ స్క్రీన్ చూసి మీ OTP లను దొంగిలించగలరు.",
+        "hi": "AnyDesk या TeamViewer जैसे ऐप से अनजान लोग आपके फोन की स्क्रीन और OTP देख सकते हैं।"
+      },
+      "quiz": {
+        "question": {
+          "en": "A caller says 'Install AnyDesk so I can refund your money'. What is the truth?",
+          "te": "'మీ డబ్బు రిఫండ్ చేయడానికి AnyDesk వేసుకోండి' అని ఒకరు చెబితే నిజం ఏమిటి?",
+          "hi": "कोई कहे 'रिफंड के लिए AnyDesk इंस्टॉल करें' तो क्या सच है?"
+        },
+        "options": {
+          "en": [
+            "It is a scam to steal control of your phone and bank app",
+            "Every bank requires AnyDesk",
+            "It charges your phone battery"
+          ],
+          "te": [
+            "మీ ఫోన్ మరియు బ్యాంక్ యాప్‌పై నియంత్రణ తీసుకోవడానికి అది మోసం",
+            "ప్రతి బ్యాంకు AnyDesk అడుగుతుంది",
+            "ఫోన్ బ్యాటరీ ఛార్జ్ అవుతుంది"
+          ],
+          "hi": [
+            "यह आपके फोन और बैंक ऐप पर कब्जा करने का स्कैम है",
+            "हर बैंक AnyDesk मांगता है",
+            "फोन की बैटरी चार्ज होती है"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_65",
+      "day_index": 65,
+      "category": "safety",
+      "title": {
+        "en": "Check ATM Card Slot & Hide Keypad",
+        "te": "ATM కార్డ్ స్లాట్ తనిఖీ చేసి, కీప్యాడ్ కప్పి పిన్ కొట్టండి",
+        "hi": "ATM में कार्ड स्लॉट जांचें और हाथ से कीपैड ढकें"
+      },
+      "body": {
+        "en": "At an ATM, check that no loose plastic skimmer covers the card slot, and always shield the keypad with your other hand while typing your PIN.",
+        "te": "ATM వద్ద కార్డ్ పెట్టే చోట ఏవైనా అనుమానాస్పద పరికరాలు ఉన్నాయో చూసి, PIN కొట్టేటప్పుడు చేతితో కప్పి ఉంచండి.",
+        "hi": "ATM में कार्ड स्लॉट पर कोई संदिग्ध डिवाइस न हो यह जांचें, और पिन डालते समय दूसरे हाथ से कीपैड ढकें।"
+      },
+      "quiz": {
+        "question": {
+          "en": "What is a good habit when using an ATM?",
+          "te": "ATM ఉపయోగించేటప్పుడు పాటించాల్సిన మంచి అలవాటు ఏమిటి?",
+          "hi": "ATM का उपयोग करते समय कौन-सी आदत सबसे सुरक्षित है?"
+        },
+        "options": {
+          "en": [
+            "Cover the keypad with your hand and never take help from strangers",
+            "Ask the stranger behind you to type your PIN",
+            "Write your PIN on the card"
+          ],
+          "te": [
+            "కీప్యాడ్‌ను చేతితో కప్పి పిన్ కొట్టడం, అపరిచితుల సాయం తీసుకోకపోవడం",
+            "వెనుక ఉన్న వారిని PIN కొట్టమనడం",
+            "కార్డు పైనే PIN రాయడం"
+          ],
+          "hi": [
+            "हाथ से कीपैड ढकें और अनजान व्यक्ति की मदद न लें",
+            "पीछे खड़े व्यक्ति से पिन डलवाना",
+            "कार्ड पर पिन लिखना"
+          ]
+        },
+        "correct_index": 0
+      }
+    },
+    {
+      "id": "tip_66",
+      "day_index": 66,
+      "category": "safety",
+      "title": {
+        "en": "Verify Bank Helpline Numbers Only From Official Sources",
+        "te": "అధికారిక వనరుల నుండే బ్యాంకు హెల్ప్‌లైన్ నంబర్లు తీసుకోండి",
+        "hi": "बैंक हेल्पलाइन नंबर केवल आधिकारिक स्रोत से लें"
+      },
+      "body": {
+        "en": "Never call random numbers found on internet search ads or maps—use the number printed on your official bank passbook, debit card back, or verified bank website.",
+        "te": "గూగుల్ సెర్చ్ ప్రకటనల్లో కనిపించే నంబర్లకు కాల్ చేయకండి—మీ పాస్‌బుక్ లేదా డెబిట్ కార్డు వెనుక ఉన్న అధికారిక నంబర్‌నే వాడండి.",
+        "hi": "इंटरनेट सर्च विज्ञापनों में मिले नंबरों पर कॉल न करें—हमेशा अपनी पासबुक, डेबिट कार्ड के पीछे या आधिकारिक वेबसाइट का नंबर उपयोग करें।"
+      },
+      "quiz": {
+        "question": {
+          "en": "Where is the safest place to find your bank's customer care number?",
+          "te": "మీ బ్యాంకు కస్టమర్ కేర్ నంబర్ పొందడానికి అత్యంత సురక్షితమైన చోటు ఏది?",
+          "hi": "अपने बैंक का कस्टमर केयर नंबर पाने की सबसे सुरक्षित जगह क्या है?"
+        },
+        "options": {
+          "en": [
+            "Your physical passbook, back of debit card, or official bank website",
+            "Sponsored search ads or random social posts",
+            "An SMS from an unknown mobile number"
+          ],
+          "te": [
+            "మీ పాస్‌బుక్, డెబిట్ కార్డు వెనుక భాగం లేదా అధికారిక బ్యాంక్ వెబ్‌సైట్",
+            "సెర్చ్ ప్రకటనలు లేదా సోషల్ మీడియా పోస్టులు",
+            "తెలియని మొబైల్ SMS"
+          ],
+          "hi": [
+            "आपकी पासबुक, डेबिट कार्ड का पिछला हिस्सा या आधिकारिक बैंक वेबसाइट",
+            "सर्च विज्ञापन या अनजान सोशल पोस्ट",
+            "अनजान नंबर से आया SMS"
+          ]
+        },
+        "correct_index": 0
+      }
+    }
+  ]
+}

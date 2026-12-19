@@ -1,0 +1,243 @@
+{
+  "_verify_comment": "verify before release: Verify every domain, official URL, and helpline against official RBI / bank disclosures before production release.",
+  "categories": [
+    "public_sector",
+    "private",
+    "small_finance",
+    "regional_rural",
+    "regulators"
+  ],
+  "banks": [
+    {
+      "id": "sbi",
+      "name": "State Bank of India (SBI)",
+      "short_code": "SBI",
+      "category": "public_sector",
+      "domain": "sbi.co.in",
+      "official_url": "https://sbi.co.in",
+      "helpline_note": "Verify official toll-free numbers on sbi.co.in only — never trust random search results.",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release: official primary SBI portal domain"
+    },
+    {
+      "id": "bob",
+      "name": "Bank of Baroda",
+      "short_code": "BOB",
+      "category": "public_sector",
+      "domain": "bankofbaroda.in",
+      "official_url": "https://www.bankofbaroda.in",
+      "helpline_note": "Check official customer care only inside bankofbaroda.in.",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release"
+    },
+    {
+      "id": "pnb",
+      "name": "Punjab National Bank (PNB)",
+      "short_code": "PNB",
+      "category": "public_sector",
+      "domain": "pnbindia.in",
+      "official_url": "https://www.pnbindia.in",
+      "helpline_note": "Check official customer care only inside pnbindia.in.",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release"
+    },
+    {
+      "id": "canara",
+      "name": "Canara Bank",
+      "short_code": "CNB",
+      "category": "public_sector",
+      "domain": "canarabank.com",
+      "official_url": "https://canarabank.com",
+      "helpline_note": "Check official customer care only inside canarabank.com.",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release"
+    },
+    {
+      "id": "union_bank",
+      "name": "Union Bank of India",
+      "short_code": "UBI",
+      "category": "public_sector",
+      "domain": "unionbankofindia.co.in",
+      "official_url": "https://www.unionbankofindia.co.in",
+      "helpline_note": "Check official customer care only inside unionbankofindia.co.in.",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release"
+    },
+    {
+      "id": "indian_bank",
+      "name": "Indian Bank",
+      "short_code": "INDB",
+      "category": "public_sector",
+      "domain": "indianbank.in",
+      "official_url": "https://www.indianbank.in",
+      "helpline_note": "Check official customer care only inside indianbank.in.",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release"
+    },
+    {
+      "id": "hdfc",
+      "name": "HDFC Bank",
+      "short_code": "HDFC",
+      "category": "private",
+      "domain": "hdfcbank.com",
+      "official_url": "https://www.hdfcbank.com",
+      "helpline_note": "Check official customer care only inside hdfcbank.com.",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release"
+    },
+    {
+      "id": "icici",
+      "name": "ICICI Bank",
+      "short_code": "ICICI",
+      "category": "private",
+      "domain": "icicibank.com",
+      "official_url": "https://www.icicibank.com",
+      "helpline_note": "Check official customer care only inside icicibank.com.",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release"
+    },
+    {
+      "id": "axis",
+      "name": "Axis Bank",
+      "short_code": "AXIS",
+      "category": "private",
+      "domain": "axisbank.com",
+      "official_url": "https://www.axisbank.com",
+      "helpline_note": "Check official customer care only inside axisbank.com.",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release"
+    },
+    {
+      "id": "kotak",
+      "name": "Kotak Mahindra Bank",
+      "short_code": "KMB",
+      "category": "private",
+      "domain": "kotak.com",
+      "official_url": "https://www.kotak.com",
+      "helpline_note": "Check official customer care only inside kotak.com.",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release"
+    },
+    {
+      "id": "esaf",
+      "name": "ESAF Small Finance Bank",
+      "short_code": "ESAF",
+      "category": "small_finance",
+      "domain": "esafbank.com",
+      "official_url": "https://www.esafbank.com",
+      "helpline_note": "Verify official branch & micro-banking details on esafbank.com.",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release"
+    },
+    {
+      "id": "ujjivan",
+      "name": "Ujjivan Small Finance Bank",
+      "short_code": "USFB",
+      "category": "small_finance",
+      "domain": "ujjivansfb.in",
+      "official_url": "https://www.ujjivansfb.in",
+      "helpline_note": "Verify official branch & customer care details on ujjivansfb.in.",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release"
+    },
+    {
+      "id": "equitas",
+      "name": "Equitas Small Finance Bank",
+      "short_code": "EQB",
+      "category": "small_finance",
+      "domain": "equitasbank.com",
+      "official_url": "https://www.equitasbank.com",
+      "helpline_note": "Verify official customer care details on equitasbank.com.",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release"
+    },
+    {
+      "id": "apgvb",
+      "name": "Andhra Pradesh Grameena Vikas Bank",
+      "short_code": "APGVB",
+      "category": "regional_rural",
+      "domain": "apgvbank.in",
+      "official_url": "https://www.apgvbank.in",
+      "helpline_note": "Regional Rural Bank (verify any state-level RRB consolidation updates via NABARD/SBI).",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release: RRB domains may update after state RRB amalgamation"
+    },
+    {
+      "id": "tgb",
+      "name": "Telangana Grameena Bank",
+      "short_code": "TGB",
+      "category": "regional_rural",
+      "domain": "tgbhyd.in",
+      "official_url": "https://www.tgbhyd.in",
+      "helpline_note": "Regional Rural Bank serving Telangana (verify latest domain via NABARD).",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release: RRB domains may update after state RRB amalgamation"
+    },
+    {
+      "id": "baroda_up",
+      "name": "Baroda UP Bank",
+      "short_code": "BUPB",
+      "category": "regional_rural",
+      "domain": "barodaupbank.in",
+      "official_url": "https://www.barodaupbank.in",
+      "helpline_note": "Regional Rural Bank sponsored by Bank of Baroda (verify latest domain via NABARD).",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release"
+    },
+    {
+      "id": "rbi",
+      "name": "Reserve Bank of India (RBI)",
+      "short_code": "RBI",
+      "category": "regulators",
+      "domain": "rbi.org.in",
+      "official_url": "https://www.rbi.org.in",
+      "helpline_note": "Central bank & banking regulator. Ombudsman portal: cms.rbi.org.in.",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release"
+    },
+    {
+      "id": "npci",
+      "name": "National Payments Corporation of India (NPCI)",
+      "short_code": "NPCI",
+      "category": "regulators",
+      "domain": "npci.org.in",
+      "official_url": "https://www.npci.org.in",
+      "helpline_note": "Operates UPI, RuPay, IMPS, AEPS. Check official UPI grievance tools here.",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release"
+    },
+    {
+      "id": "pmjdy",
+      "name": "PM Jan Dhan Yojana Official Portal",
+      "short_code": "PMJDY",
+      "category": "regulators",
+      "domain": "pmjdy.gov.in",
+      "official_url": "https://pmjdy.gov.in",
+      "helpline_note": "Official Government of India financial inclusion portal.",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release"
+    },
+    {
+      "id": "cybercrime",
+      "name": "National Cyber Crime Reporting Portal",
+      "short_code": "1930",
+      "category": "regulators",
+      "domain": "cybercrime.gov.in",
+      "official_url": "https://cybercrime.gov.in",
+      "helpline_note": "Call National Cyber Crime Helpline 1930 immediately for financial fraud.",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release"
+    },
+    {
+      "id": "nabard",
+      "name": "NABARD (Agriculture & Rural Development)",
+      "short_code": "NABARD",
+      "category": "regulators",
+      "domain": "nabard.org",
+      "official_url": "https://www.nabard.org",
+      "helpline_note": "Apex institution for rural credit, RRBs, and SHG-Bank Linkage.",
+      "verify_before_release": true,
+      "_verify_comment": "verify before release"
+    }
+  ]
+}
